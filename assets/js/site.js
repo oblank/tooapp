@@ -3,40 +3,24 @@
 (function () {
   'use strict';
 
-  /* ── Language Toggle ─────────────────────────────────────── */
-  const html = document.documentElement;
-
-  function getLang() {
-    return localStorage.getItem('lang') || html.getAttribute('data-lang') || 'zh';
-  }
-
-  function setLang(lang) {
-    html.setAttribute('data-lang', lang);
-    html.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : 'en');
-    localStorage.setItem('lang', lang);
-    updateTextNodes(lang);
-  }
-
-  function updateTextNodes(lang) {
-    const key = 'data-' + lang;
-    document.querySelectorAll('[data-zh][data-en]').forEach(function (el) {
-      const text = el.getAttribute(key);
-      if (text !== null) el.innerHTML = text;
+  /* ── Language switch ─────────────────────────────────────────
+     The site now ships real, separately-indexable /en/ pages, so the toggle
+     navigates to the counterpart URL instead of swapping text in place.
+     English pages carry an explicit href back to Chinese; Chinese pages fall
+     back to computing the /en/ URL from the current path. */
+  const toggle = document.querySelector('.lang-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.location.href = toggle.getAttribute('href') || counterpartUrl();
     });
   }
 
-  const toggleBtn = document.querySelector('.lang-toggle');
-  if (toggleBtn) {
-    toggleBtn.addEventListener('click', function () {
-      const next = getLang() === 'zh' ? 'en' : 'zh';
-      setLang(next);
-    });
-  }
-
-  // Apply persisted language on load
-  const persisted = localStorage.getItem('lang');
-  if (persisted && persisted !== html.getAttribute('data-lang')) {
-    setLang(persisted);
+  function counterpartUrl() {
+    const path = window.location.pathname;
+    if (path.indexOf('/en/') === 0) return path.slice(3) || '/';
+    if (path === '/' || path === '') return '/en/';
+    return '/en' + path;
   }
 
   /* ── FAQ Accordion ───────────────────────────────────────── */

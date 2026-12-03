@@ -349,7 +349,7 @@ ARTICLES = [
             ["点数状况把麻将从「解一手牌」升级为「打一场比赛」。",
              "Score situations upgrade mahjong from \"solving one hand\" to \"playing a whole match\"."],
             ["带着顺位目标打牌，你的决策会更有全局感。",
-             "Playing with placement goals gives your decisions a全局, big-picture feel."],
+             "Playing with placement goals gives your decisions a holistic, big-picture feel."],
         ],
     },
     {
@@ -691,7 +691,7 @@ ARTICLES = [
             {"h": ["结合点数状况", "Factor in the score"],
              "p": [
                  ["领先时倾向引，落后时倾向押。点数状况会显著改变风险偏好，是押引判断的调节器。",
-                  "Lean fold when ahead, push when behind. Score situations sharply shift risk appetite — the调节 of push/fold."],
+                  "Lean fold when ahead, push when behind. Score situations sharply shift risk appetite — the balance of push/fold."],
              ]},
         ],
         "tip": ["押引没有标准答案，只有「当前局面下的最优期望」。多做对照复盘，判断会越来越准。",

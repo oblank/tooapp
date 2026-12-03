@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>Tenpai and Declaration: One Tile from Winning</title>
+  <meta name="description" content="Mahjong tenpai and declaration rules: definition of ready, pros and cons of declaring, variant differences.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/en/articles/mahjong-tenpai-ready.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tenpai-ready.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tenpai-ready.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tenpai-ready.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/en/articles/mahjong-tenpai-ready.html">
+  <meta property="og:title" content="Tenpai and Declaration: One Tile from Winning">
+  <meta property="og:description" content="Mahjong tenpai and declaration rules: definition of ready, pros and cons of declaring, variant differences.">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/mahjong-ai/icon.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tenpai and Declaration: One Tile from Winning">
+  <meta name="twitter:description" content="Mahjong tenpai and declaration rules: definition of ready, pros and cons of declaring, variant differences.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/mahjong-ai/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#FF9F0A">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Tenpai and Declaration: One Tile from Winning",
+  "description": "Mahjong tenpai and declaration rules: definition of ready, pros and cons of declaring, variant differences.",
+  "url": "https://tooapp.com/en/articles/mahjong-tenpai-ready.html",
+  "datePublished": "2026-11-15",
+  "dateModified": "2026-11-15",
+  "inLanguage": "en",
+  "articleSection": "Rules & Basics",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #FF9F0A 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #FF9F0A;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #FF9F0A 8%, var(--surface));
+      border-left: 4px solid #FF9F0A;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #FF9F0A;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en/" class="logo" aria-label="Too Apps home">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/en/#apps">All Apps</a>
+      <a href="/en/articles/">Mahjong Articles</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+    </nav>
+    <a class="lang-toggle" href="https://tooapp.com/articles/mahjong-tenpai-ready.html" hreflang="zh-Hans" aria-label="切换到中文 / Switch to Chinese">
+      <span>中文</span>
+    </a>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/en/articles/">Mahjong Articles</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">Tenpai and Declaration: One Tile from Winning</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow">Rules · Ready</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span>Tenpai and Declaration: One Tile from Winning</span>
+    </h1>
+    <p class="article-hero-summary">Ready — should you declare it? The benefits and risks of announcing tenpai, across variants.</p>
+    <p class="article-meta">By Yuhao Deng · November 2026</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/mahjong-ai/icon.jpg" alt="Mahjong AI app icon" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">Mahjong AI</p>
+        <p class="app-callout-desc">AI-powered mahjong assistant that analyzes your hand in real time. Level up on iPhone and iPad.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6758575182" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="Download Mahjong AI on the App Store">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span>Free Download</span>
+          </a>
+          <a href="/en/apps/mahjong-ai.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p>"Tenpai" is being one tile from winning. Some variants let you "declare", publicly announcing you're ready.</p>
+
+      <h2 >Tenpai: judgement and tile count</h2>
+
+      <p>When ready you wait for certain winning tiles. More waiting tiles means easier wins; waiting on honors or edge tiles is usually narrower and harder.</p>
+
+      <h2 >Declaring: riichi-style rules</h2>
+
+      <p>In riichi, declaring is "riichi": you stake a stick and lock your hand in exchange for a bonus and self-draw gain. Regional players should note their own declaration rules.</p>
+
+      <h2 >Pros and cons of declaring</h2>
+
+      <p>Declaring raises value and signals pressure, but locks your hand so you can't change waits, and reveals your direction, amplifying risk.</p>
+
+      <div class="tip-box">
+        <p class="tip-label" >Practical Tip</p>
+        <p >You can still change waits before declaring. When your wait is too narrow, switching to a wider one is a common advanced move.</p>
+      </div>
+
+      <h2 >Recommended Tool: Mahjong AI</h2>
+
+      <p>Want to turn these ideas into real skill? <a href='/en/apps/mahjong-ai.html'>Mahjong AI</a> helps you apply them at the table.</p>
+
+      <ul>
+        <li ><strong>Real-time hand analysis:</strong> shows the optimal discard direction for your hand instantly.</li>
+        <li ><strong>Multiple rulesets:</strong> covers standard Chinese, Cantonese, Sichuan and more regional variants.</li>
+        <li ><strong>Danger-tile warnings:</strong> flags risky discards from opponents' patterns to cut how often you deal in.</li>
+        <li ><strong>Clean and simple:</strong> Apple-style interface with dark mode support that stays out of your way.</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/mahjong-ai/icon.jpg" alt="Mahjong AI app icon" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">Mahjong AI</p>
+        <p class="app-callout-desc">Download Mahjong AI for free and make every game a real training session.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6758575182" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="Download Mahjong AI on the App Store">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span>Download on App Store</span>
+          </a>
+          <a href="/en/apps/mahjong-ai.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+      <p>Tenpai is the offence/defence threshold: push or fold, depending on the situation.</p>
+
+      <p>Drilling fast estimation of waiting tiles is the most direct way to raise your win rate.</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en/" class="logo" aria-label="Too Apps home">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline">Indie crafted · Made with care</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/articles/">Mahjong Articles</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+      <a href="/en/apps/noteit.html">Noteit</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+    </nav>
+    <p class="footer-legal">
+      <span>© 2026 Yuhao Deng. All rights reserved.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

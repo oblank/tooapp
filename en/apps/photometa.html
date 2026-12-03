@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>片语 PhotoMeta — Photo EXIF Frame &amp; Caption App</title>
+  <meta name="description" content="PhotoMeta turns EXIF metadata and your words into beautifully framed photo cards on iOS and macOS.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/en/apps/photometa.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/photometa.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/photometa.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/photometa.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tooapp.com/en/apps/photometa.html">
+  <meta property="og:title" content="片语 PhotoMeta — Photo EXIF Frame &amp; Caption App">
+  <meta property="og:description" content="PhotoMeta turns EXIF metadata and your words into beautifully framed photo cards on iOS and macOS.">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/photometa/icon.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="片语 PhotoMeta — Photo EXIF Frame &amp; Caption App">
+  <meta name="twitter:description" content="PhotoMeta turns EXIF metadata and your words into beautifully framed photo cards on iOS and macOS.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/photometa/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PhotoMeta",
+    "alternateName": "PhotoMeta",
+    "description": "Reads EXIF metadata from your photos and arranges it with your captions into carefully designed frames, ready to export and share.",
+    "url": "https://tooapp.com/en/apps/photometa.html",
+    "downloadUrl": "https://apps.apple.com/cn/app/id6809475233",
+    "operatingSystem": "iOS 26.5+",
+    "applicationCategory": "PhotographyApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Yuhao Deng",
+      "alternateName": "oBlank",
+      "url": "https://tooapp.com/"
+    },
+    "screenshot": [
+      "https://tooapp.com/assets/img/apps/photometa/screenshot-1.jpg",
+      "https://tooapp.com/assets/img/apps/photometa/screenshot-2.jpg",
+      "https://tooapp.com/assets/img/apps/photometa/screenshot-3.jpg",
+      "https://tooapp.com/assets/img/apps/photometa/screenshot-4.jpg",
+      "https://tooapp.com/assets/img/apps/photometa/screenshot-5.jpg",
+      "https://tooapp.com/assets/img/apps/photometa/screenshot-6.jpg"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    /* ── App Page Specific ─── */
+    .app-hero {
+      padding-block: var(--sp-20);
+      background: linear-gradient(160deg, color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%, var(--surface) 100%);
+    }
+    .app-hero-inner {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      gap: var(--sp-8);
+    }
+    .app-hero-icon {
+      width: 120px;
+      height: 120px;
+      border-radius: 26px;
+      box-shadow: var(--shadow-lg);
+      flex-shrink: 0;
+      object-fit: cover;
+      display: block;
+    }
+    .app-hero-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .app-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-4);
+    }
+    .app-hero-desc {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: 52ch;
+    }
+    .section-screenshots { background: var(--surface-raised); }
+    .screenshot-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: var(--sp-4);
+      margin-top: var(--sp-8);
+    }
+    .screenshot-frame {
+      aspect-ratio: 9/19.5;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .screenshot-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .section-features { background: var(--surface); }
+    .feature-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: var(--sp-4);
+      margin-top: var(--sp-8);
+    }
+    .feature-item {
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      padding: var(--sp-4);
+      background: var(--surface-raised);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+    }
+    .feature-emoji { font-size: 1.5rem; line-height: 1; flex-shrink: 0; margin-top: 2px; }
+    .feature-text h4 { font-size: var(--size-sm); font-weight: 700; margin-bottom: var(--sp-1); }
+    .feature-text p { font-size: var(--size-xs); color: var(--text-secondary); max-width: none; }
+    .section-usecases { background: var(--surface-raised); }
+    .usecase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: var(--sp-6);
+      margin-top: var(--sp-8);
+    }
+    .usecase-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: var(--sp-6);
+      border: 1px solid var(--border-subtle);
+    }
+    .usecase-icon { font-size: 2rem; margin-bottom: var(--sp-3); line-height: 1; }
+    .usecase-title { font-size: var(--size-base); font-weight: 700; margin-bottom: var(--sp-2); }
+    .usecase-desc { font-size: var(--size-sm); color: var(--text-secondary); max-width: none; }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 600px) {
+      .app-hero-inner { grid-template-columns: 1fr; }
+      .app-hero-icon { width: 88px; height: 88px; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en/" class="logo" aria-label="Too Apps home">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/en/#apps">All Apps</a>
+      <a href="/en/#why">Why Us</a>
+      <a href="/en/#faq">FAQ</a>
+    </nav>
+    <a class="lang-toggle" href="https://tooapp.com/apps/photometa.html" hreflang="zh-Hans" aria-label="切换到中文 / Switch to Chinese"><span>中文</span></a>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/en/#apps">Apps</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">片语 PhotoMeta</span>
+  </nav>
+</div>
+
+<!-- ===================== APP HERO ===================== -->
+<section class="app-hero" aria-labelledby="app-hero-heading">
+  <div class="container app-hero-inner">
+    <img class="app-hero-icon" src="/assets/img/apps/photometa/icon.jpg" alt="片语 PhotoMeta app icon" loading="lazy">
+    <div>
+      <p class="app-hero-eyebrow">EXIF · Photo Frames · Caption Templates</p>
+      <h1 id="app-hero-heading" class="app-hero-title">
+        <span>PhotoMeta — Let Every Photo Tell Its Own Story</span>
+      </h1>
+      <p class="app-hero-desc">Photos don't speak, yet they remember so much. PhotoMeta reads EXIF — camera, lens, aperture, shutter, ISO — and sets it together with your title and mood into carefully designed templates, ready to export and share.</p>
+      <div class="cta-group">
+        <a href="https://apps.apple.com/cn/app/id6809475233" class="btn btn-store btn-large" target="_blank" rel="noopener" aria-label="Download 片语 PhotoMeta on the App Store">
+          <svg class="icon-apple" viewbox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></svg>
+          <span>Free Download</span>
+        </a>
+        <a href="https://apps.apple.com/cn/app/id6809475233" class="qr-download qr-download--hero" target="_blank" rel="noopener" aria-label="Scan to download 片语 PhotoMeta">
+          <span class="qr-download-code" aria-hidden="true">
+            <img src="/assets/img/apps/photometa/download-qr.png" alt="" class="qr-download-image" loading="lazy">
+          </span>
+          <span>Scan QR</span>
+        </a>
+        <span style="font-size:var(--size-xs);color:var(--text-tertiary);">iOS 26.5+ · iPhone / iPad / Mac</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SCREENSHOTS ===================== -->
+<section class="section-screenshots" aria-labelledby="screenshots-heading">
+  <div class="container">
+    <h2 id="screenshots-heading" class="section-title">
+      <span>Screenshots</span>
+    </h2>
+    <p class="section-sub">Real screenshots from the App Store showing templates, EXIF layout, and export results.</p>
+    <div class="screenshot-gallery" role="list">
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/photometa/screenshot-1.jpg" alt="片语 PhotoMeta screenshot 1" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/photometa/screenshot-2.jpg" alt="片语 PhotoMeta screenshot 2" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/photometa/screenshot-3.jpg" alt="片语 PhotoMeta screenshot 3" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/photometa/screenshot-4.jpg" alt="片语 PhotoMeta screenshot 4" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/photometa/screenshot-5.jpg" alt="片语 PhotoMeta screenshot 5" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/photometa/screenshot-6.jpg" alt="片语 PhotoMeta screenshot 6" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="section-features" aria-labelledby="features-heading">
+  <div class="container">
+    <h2 id="features-heading" class="section-title">
+      <span>Key Features</span>
+    </h2>
+    <p class="section-sub">A photo framing tool built around EXIF reading, template layout, and high-quality export.</p>
+    <ul class="feature-list" role="list">
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🖼️</span>
+        <div class="feature-text">
+          <h4>Handcrafted Templates</h4>
+          <p>Classic white border, film look, minimal whitespace, deep-tone textures — with more added over time.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">📷</span>
+        <div class="feature-text">
+          <h4>Precise EXIF Display</h4>
+          <p>Camera, lens, aperture, shutter, ISO — each field can be shown or hidden independently.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🏷️</span>
+        <div class="feature-text">
+          <h4>Camera Brand Logos</h4>
+          <p>Automatically detects camera brand from EXIF and applies its logo, with manual override available.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">✍️</span>
+        <div class="feature-text">
+          <h4>Titles &amp; Moods</h4>
+          <p>Freely combine title glyphs, text colors, and alignment. Ships with Source Han Serif for Chinese.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">✂️</span>
+        <div class="feature-text">
+          <h4>Built-in Editing Tools</h4>
+          <p>Crop, blur, and mosaic tools built in — perfect for last-mile touch-ups before export.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">📤</span>
+        <div class="feature-text">
+          <h4>Batch Export</h4>
+          <p>Process multiple photos at once. VIP unlocks unlimited imports and watermark-free export.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">💻</span>
+        <div class="feature-text">
+          <h4>Mac Files Import</h4>
+          <p>On Mac, import directly from Files (Finder) — photos in any folder are one click away.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🧩</span>
+        <div class="feature-text">
+          <h4>Collage Editor</h4>
+          <p>An upgraded collage editor to combine multiple photos into a single story card.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== USE CASES ===================== -->
+<section class="section-usecases" aria-labelledby="usecases-heading">
+  <div class="container">
+    <h2 id="usecases-heading" class="section-title">
+      <span>Who Is It For?</span>
+    </h2>
+    <p class="section-sub">Built for photographers and anyone who documents life with care.</p>
+    <div class="usecase-grid">
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">📸</div>
+        <h3 class="usecase-title">Photography Enthusiasts</h3>
+        <p class="usecase-desc">Share photos with camera, lens, aperture, and shutter details attached for more professional discussion.</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">🎞️</div>
+        <h3 class="usecase-title">Film &amp; Vintage Lovers</h3>
+        <p class="usecase-desc">Film-style and deep-tone templates give your photos a timeless, nostalgic feel.</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">📖</div>
+        <h3 class="usecase-title">Life Journalers</h3>
+        <p class="usecase-desc">Add titles and moods beneath your photos, turning each one into a moment worth revisiting.</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">🚀</div>
+        <h3 class="usecase-title">Social Creators</h3>
+        <p class="usecase-desc">One-tap export of polished cards for Xiaohongshu, Moments, or Instagram — your photos, elevated.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="section-faq" aria-labelledby="faq-heading">
+  <div class="container faq-container">
+    <h2 id="faq-heading" class="section-title">
+      <span>FAQ</span>
+    </h2>
+    <dl class="faq-list">
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Is PhotoMeta free?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>Free to download. VIP unlocks unlimited imports and watermark-free export. See the App Store listing for current pricing.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Which devices are supported?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>Available on iPhone, iPad, and Mac (Apple Silicon), requiring iOS 26.5 / macOS 26.5 or later.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Can I import photos from Finder on Mac?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>Yes. The Mac version imports directly from Files (Finder) — photos in any folder can be opened without going through the Photos library.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Can I customize which EXIF fields are shown?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>Yes. Camera, lens, aperture, shutter, ISO and more can each be toggled independently. Camera and lens are hidden by default for a cleaner look.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Are my photos uploaded to a server?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>No. All EXIF parsing, template layout, and export happen on-device — your photos never leave your device.</p>
+        </dd>
+      </div>
+
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="section-cta-banner" aria-labelledby="cta-heading">
+  <div class="container cta-banner-inner">
+    <h2 id="cta-heading">Let Every Photo Tell Its Own Story</h2>
+    <p>Download PhotoMeta for free and turn EXIF and your words into beautifully framed photo cards.</p>
+    <a href="https://apps.apple.com/cn/app/id6809475233" class="btn btn-primary btn-large" target="_blank" rel="noopener" aria-label="Download 片语 PhotoMeta on the App Store">
+      <svg class="icon-apple" viewbox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></svg>
+      <span>Download on App Store</span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en/" class="logo" aria-label="Too Apps home">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline">Indie crafted · Made with care</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="/en/apps/noteit.html">Noteit</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+      <a href="/en/apps/fitpretty.html">FitPretty</a>
+      <a href="/en/apps/photometa.html">PhotoMeta</a>
+    </nav>
+    <p class="footer-legal">
+      <span>© 2026 Yuhao Deng. All rights reserved.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

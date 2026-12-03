@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>知了 — Smart RSS Reader App</title>
+  <meta name="description" content="Smart RSS reader with AI summaries to aggregate the best global content efficiently. Goodbye, information overload.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/en/apps/rss-reader.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/rss-reader.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/rss-reader.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/rss-reader.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tooapp.com/en/apps/rss-reader.html">
+  <meta property="og:title" content="知了 — Smart RSS Reader App">
+  <meta property="og:description" content="Smart RSS reader with AI summaries to aggregate the best global content efficiently. Goodbye, information overload.">
+  <meta property="og:image" content="https://tooapp.com/assets/img/og-rss-reader.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="知了 — Smart RSS Reader App">
+  <meta name="twitter:description" content="Smart RSS reader with AI summaries to aggregate the best global content efficiently. Goodbye, information overload.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/og-rss-reader.png">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Zhile RSS Reader",
+    "alternateName": "Zhile RSS Reader",
+    "description": "Smart RSS reader with AI summaries to aggregate and read the best global content efficiently.",
+    "url": "https://tooapp.com/en/apps/rss-reader.html",
+    "downloadUrl": "https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4",
+    "operatingSystem": "iOS 16+, macOS 13+",
+    "applicationCategory": "NewsApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Yuhao Deng",
+      "alternateName": "oBlank",
+      "url": "https://tooapp.com/"
+    },
+    "screenshot": "https://tooapp.com/assets/img/rss-reader-screenshot.png"
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    /* ── App Page Specific ─── */
+    .app-hero {
+      padding-block: var(--sp-20);
+      background: linear-gradient(160deg, color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%, var(--surface) 100%);
+    }
+    .app-hero-inner {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      gap: var(--sp-8);
+    }
+    .app-hero-icon {
+      width: 120px;
+      height: 120px;
+      border-radius: 26px;
+      box-shadow: var(--shadow-lg);
+      flex-shrink: 0;
+      object-fit: cover;
+      display: block;
+    }
+    .app-hero-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .app-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-4);
+    }
+    .app-hero-desc {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: 52ch;
+    }
+    .section-screenshots { background: var(--surface-raised); }
+    .screenshot-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: var(--sp-4);
+      margin-top: var(--sp-8);
+    }
+    .screenshot-frame {
+      aspect-ratio: 9/19.5;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .screenshot-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .screenshot-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-2);
+      padding: var(--sp-4);
+      text-align: center;
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+    }
+    .screenshot-placeholder .icon { font-size: 2rem; }
+    .section-features { background: var(--surface); }
+    .feature-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: var(--sp-4);
+      margin-top: var(--sp-8);
+    }
+    .feature-item {
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      padding: var(--sp-4);
+      background: var(--surface-raised);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+    }
+    .feature-emoji { font-size: 1.5rem; line-height: 1; flex-shrink: 0; margin-top: 2px; }
+    .feature-text h4 { font-size: var(--size-sm); font-weight: 700; margin-bottom: var(--sp-1); }
+    .feature-text p { font-size: var(--size-xs); color: var(--text-secondary); max-width: none; }
+    .section-usecases { background: var(--surface-raised); }
+    .usecase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: var(--sp-6);
+      margin-top: var(--sp-8);
+    }
+    .usecase-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: var(--sp-6);
+      border: 1px solid var(--border-subtle);
+    }
+    .usecase-icon { font-size: 2rem; margin-bottom: var(--sp-3); line-height: 1; }
+    .usecase-title { font-size: var(--size-base); font-weight: 700; margin-bottom: var(--sp-2); }
+    .usecase-desc { font-size: var(--size-sm); color: var(--text-secondary); max-width: none; }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 600px) {
+      .app-hero-inner { grid-template-columns: 1fr; }
+      .app-hero-icon { width: 88px; height: 88px; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en/" class="logo" aria-label="Too Apps home">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/en/#apps">All Apps</a>
+      <a href="/en/#why">Why Us</a>
+      <a href="/en/#faq">FAQ</a>
+    </nav>
+    <a class="lang-toggle" href="https://tooapp.com/apps/rss-reader.html" hreflang="zh-Hans" aria-label="切换到中文 / Switch to Chinese"><span>中文</span></a>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/en/#apps">Apps</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">知了 RSS</span>
+  </nav>
+</div>
+
+<!-- ===================== APP HERO ===================== -->
+<section class="app-hero" aria-labelledby="app-hero-heading">
+  <div class="container app-hero-inner">
+    <img class="app-hero-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 app icon" loading="lazy">
+    <div>
+      <p class="app-hero-eyebrow">RSS · Smart Reading · Content Aggregation</p>
+      <h1 id="app-hero-heading" class="app-hero-title">
+        <span>知了 — Read the World Smarter</span>
+      </h1>
+      <p class="app-hero-desc">Smart RSS reader that aggregates the world's best content. AI summaries help you absorb what matters — say goodbye to information overload and rediscover deep reading.</p>
+      <div class="cta-group">
+        <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store btn-large" target="_blank" rel="noopener" aria-label="Download 知了 on the App Store">
+          <svg class="icon-apple" viewbox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></svg>
+          <span>Free Download</span>
+        </a>
+        <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="qr-download qr-download--hero" target="_blank" rel="noopener" aria-label="Scan to download 知了">
+          <span class="qr-download-code" aria-hidden="true">
+            <img src="/assets/img/apps/rss-reader/download-qr.png" alt="" class="qr-download-image" loading="lazy">
+          </span>
+          <span>Scan QR</span>
+        </a>
+        <span style="font-size:var(--size-xs);color:var(--text-tertiary);">iOS 16+ · macOS 13+</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SCREENSHOTS ===================== -->
+<section class="section-screenshots" aria-labelledby="screenshots-heading">
+  <div class="container">
+    <h2 id="screenshots-heading" class="section-title">
+      <span>Screenshots</span>
+    </h2>
+    <p class="section-sub">A clean, focused reading interface that puts content front and center.</p>
+    <div class="screenshot-gallery" role="list">
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/rss-reader/screenshot-1.png" alt="RSS Reader screenshot 1" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/rss-reader/screenshot-2.png" alt="RSS Reader screenshot 2" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/rss-reader/screenshot-3.png" alt="RSS Reader screenshot 3" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/rss-reader/screenshot-4.png" alt="RSS Reader screenshot 4" loading="lazy"></div>
+      <div class="screenshot-frame" role="listitem"><img class="screenshot-image" src="/assets/img/apps/rss-reader/screenshot-5.png" alt="RSS Reader screenshot 5" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="section-features" aria-labelledby="features-heading">
+  <div class="container">
+    <h2 id="features-heading" class="section-title">
+      <span>Key Features</span>
+    </h2>
+    <p class="section-sub">Every feature built for the efficient, curious reader.</p>
+    <ul class="feature-list" role="list">
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🤖</span>
+        <div class="feature-text">
+          <h4>AI Article Summaries</h4>
+          <p>One-tap article summaries save reading time and help you decide what's worth reading deeply.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">📡</span>
+        <div class="feature-text">
+          <h4>Universal RSS Support</h4>
+          <p>Full support for RSS and Atom formats, compatible with all major content platforms and blogs.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">📂</span>
+        <div class="feature-text">
+          <h4>Feed Grouping</h4>
+          <p>Group feeds by topic, language, or priority — build your personal information channel.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🌙</span>
+        <div class="feature-text">
+          <h4>Immersive Reading Mode</h4>
+          <p>Strip ads and distractions for a clean, focused reading experience with beautiful typography.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">⬇️</span>
+        <div class="feature-text">
+          <h4>Offline Reading</h4>
+          <p>Auto-cached articles ensure uninterrupted reading in airplane mode or without internet.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">☁️</span>
+        <div class="feature-text">
+          <h4>Multi-device Sync</h4>
+          <p>Sync feeds, read status, and favorites across all your devices — seamlessly continue anywhere.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🔔</span>
+        <div class="feature-text">
+          <h4>Smart Push Notifications</h4>
+          <p>Set notifications for key feeds — be the first to know when important content drops.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <span class="feature-emoji" aria-hidden="true">🔎</span>
+        <div class="feature-text">
+          <h4>Full-text Search</h4>
+          <p>Search all cached articles instantly — find that piece you remember but can't locate.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== USE CASES ===================== -->
+<section class="section-usecases" aria-labelledby="usecases-heading">
+  <div class="container">
+    <h2 id="usecases-heading" class="section-title">
+      <span>Who Uses 知了?</span>
+    </h2>
+    <p class="section-sub">For every reader who wants to take back control from the information noise.</p>
+    <div class="usecase-grid">
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">💻</div>
+        <h3 class="usecase-title">Tech Professionals</h3>
+        <p class="usecase-desc">Subscribe to Hacker News, TechCrunch, and more. Use AI summaries to stay on top of tech trends.</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">📈</div>
+        <h3 class="usecase-title">Investors &amp; Researchers</h3>
+        <p class="usecase-desc">Aggregate finance news and industry reports. AI summaries save research time and capture market signals.</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">✍️</div>
+        <h3 class="usecase-title">Content Creators</h3>
+        <p class="usecase-desc">Subscribe to top blogs for content inspiration and bookmark great articles as creative material.</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon" aria-hidden="true">🎓</div>
+        <h3 class="usecase-title">Academic Researchers</h3>
+        <p class="usecase-desc">Subscribe to journal RSS feeds and use AI summaries to quickly filter relevant research.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="section-faq" aria-labelledby="faq-heading">
+  <div class="container faq-container">
+    <h2 id="faq-heading" class="section-title">
+      <span>FAQ</span>
+    </h2>
+    <dl class="faq-list">
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Which RSS formats does 知了 support?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>Supports RSS 2.0, RSS 1.0, and Atom formats — compatible with almost all blogs, news sites, and podcast platforms.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Is the AI summary feature paid?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>A monthly free AI summary quota is included. Heavy users can purchase the premium tier for unlimited summaries.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Can I import feeds from another RSS reader?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>Supports OPML import/export for easy migration from Feedly, Inoreader, and others — no need to re-add your feeds.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Which platforms are supported?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>知了 supports iOS 16+, iPadOS 16+, and macOS 13+ with cross-platform sync for feeds and read progress.</p>
+        </dd>
+      </div>
+
+      <div class="faq-item">
+        <dt>
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>How does offline reading work?</span>
+            <svg class="faq-chevron" viewbox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></svg>
+          </button>
+        </dt>
+        <dd class="faq-answer" hidden>
+          <p>知了 automatically caches full article text on refresh — no manual action needed. Read cached content anywhere, even without internet.</p>
+        </dd>
+      </div>
+
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="section-cta-banner" aria-labelledby="cta-heading">
+  <div class="container cta-banner-inner">
+    <h2 id="cta-heading">Rediscover the Joy of Deep Reading</h2>
+    <p>Download 知了 for free — beat information overload and make reading meaningful again.</p>
+    <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-primary btn-large" target="_blank" rel="noopener" aria-label="Download 知了 on the App Store">
+      <svg class="icon-apple" viewbox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></svg>
+      <span>Download on App Store</span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en/" class="logo" aria-label="Too Apps home">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline">Indie crafted · Made with care</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="/en/apps/noteit.html">Noteit</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+      <a href="/en/apps/fitpretty.html">FitPretty</a>
+      <a href="/en/apps/photometa.html">PhotoMeta</a>
+      <a href="/en/articles/rss-reader-for-information-overload.html">Related Article</a>
+    </nav>
+    <p class="footer-legal">
+      <span>© 2026 Yuhao Deng. All rights reserved.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

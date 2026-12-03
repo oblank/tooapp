@@ -8,18 +8,38 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/"/>
-    <xhtml:link rel="alternate" hreflang="en"      href="https://tooapp.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/"/>
   </url>
 
   <url>
     <loc>https://tooapp.com/en/</loc>
-    <lastmod>2026-06-23</lastmod>
+    <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/"/>
-    <xhtml:link rel="alternate" hreflang="en"      href="https://tooapp.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/"/>
   </url>
 
   <url>
@@ -27,6 +47,19 @@
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/noteit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/noteit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/noteit.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/apps/noteit.html</loc>
+    <lastmod>2026-06-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/noteit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/noteit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/noteit.html"/>
   </url>
 
   <url>
@@ -34,6 +67,19 @@
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/rss-reader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/apps/rss-reader.html</loc>
+    <lastmod>2026-06-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/rss-reader.html"/>
   </url>
 
   <url>
@@ -41,6 +87,19 @@
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/mahjong-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/mahjong-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/mahjong-ai.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/apps/mahjong-ai.html</loc>
+    <lastmod>2026-06-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/mahjong-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/mahjong-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/mahjong-ai.html"/>
   </url>
 
   <url>
@@ -48,6 +107,19 @@
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/fitpretty.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/fitpretty.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/fitpretty.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/apps/fitpretty.html</loc>
+    <lastmod>2026-06-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/fitpretty.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/fitpretty.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/fitpretty.html"/>
   </url>
 
   <url>
@@ -55,6 +127,2099 @@
     <lastmod>2026-10-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/photometa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/photometa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/photometa.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/apps/photometa.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/apps/photometa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/apps/photometa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/apps/photometa.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/ai-journal-app-for-reflection.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ai-journal-app-for-reflection.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ai-journal-app-for-reflection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ai-journal-app-for-reflection.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/ai-journal-app-for-reflection.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ai-journal-app-for-reflection.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ai-journal-app-for-reflection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ai-journal-app-for-reflection.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-reader-for-information-overload.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-reader-for-information-overload.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-reader-for-information-overload.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-reader-for-information-overload.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-reader-for-information-overload.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-reader-for-information-overload.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-reader-for-information-overload.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-reader-for-information-overload.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-assistant-practice-guide.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/fitness-app-for-body-transformation.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/fitness-app-for-body-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/fitness-app-for-body-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/fitness-app-for-body-transformation.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/fitness-app-for-body-transformation.html</loc>
+    <lastmod>2026-06-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/fitness-app-for-body-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/fitness-app-for-body-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/fitness-app-for-body-transformation.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-learn-mahjong-beginner-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/how-to-learn-mahjong-beginner-guide.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-learn-mahjong-beginner-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-beginner-common-mistakes.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-beginner-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-beginner-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-beginner-common-mistakes.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-beginner-common-mistakes.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-beginner-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-beginner-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-beginner-common-mistakes.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-how-many-tiles-players.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-how-many-tiles-players.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-how-many-tiles-players.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-how-many-tiles-players.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-how-many-tiles-players.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-how-many-tiles-players.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-how-many-tiles-players.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-how-many-tiles-players.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-basic-terms-glossary.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-basic-terms-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-basic-terms-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-basic-terms-glossary.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-basic-terms-glossary.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-basic-terms-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-basic-terms-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-basic-terms-glossary.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-how-to-score-beginner.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-how-to-score-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-how-to-score-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-how-to-score-beginner.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-how-to-score-beginner.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-how-to-score-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-how-to-score-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-how-to-score-beginner.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-three-player-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-three-player-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-three-player-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-three-player-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-three-player-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-three-player-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-three-player-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-three-player-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-beginner-practice-plan.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-beginner-practice-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-beginner-practice-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-beginner-practice-plan.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-beginner-practice-plan.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-beginner-practice-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-beginner-practice-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-beginner-practice-plan.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-app-recommendation.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-app-recommendation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-app-recommendation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-app-recommendation.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-app-recommendation.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-app-recommendation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-app-recommendation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-app-recommendation.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-brain-training.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-brain-training.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-brain-training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-brain-training.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-brain-training.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-brain-training.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-brain-training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-brain-training.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-vs-poker-difference.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-vs-poker-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-vs-poker-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-vs-poker-difference.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-vs-poker-difference.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-vs-poker-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-vs-poker-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-vs-poker-difference.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-first-game-walkthrough.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-first-game-walkthrough.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-first-game-walkthrough.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-first-game-walkthrough.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-first-game-walkthrough.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-first-game-walkthrough.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-first-game-walkthrough.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-first-game-walkthrough.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-how-to-read-tiles-beginner.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-how-to-read-tiles-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-how-to-read-tiles-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-how-to-read-tiles-beginner.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-how-to-read-tiles-beginner.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-how-to-read-tiles-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-how-to-read-tiles-beginner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-how-to-read-tiles-beginner.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-tile-composition.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tile-composition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tile-composition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tile-composition.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-tile-composition.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tile-composition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tile-composition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tile-composition.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-seats-winds-dealer.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-seats-winds-dealer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-seats-winds-dealer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-seats-winds-dealer.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-seats-winds-dealer.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-seats-winds-dealer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-seats-winds-dealer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-seats-winds-dealer.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-draw-discard-flow.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-draw-discard-flow.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-draw-discard-flow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-draw-discard-flow.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-draw-discard-flow.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-draw-discard-flow.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-draw-discard-flow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-draw-discard-flow.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-winning-hand-basics.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-winning-hand-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-winning-hand-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-winning-hand-basics.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-winning-hand-basics.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-winning-hand-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-winning-hand-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-winning-hand-basics.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-concealed-vs-open.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-concealed-vs-open.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-concealed-vs-open.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-concealed-vs-open.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-concealed-vs-open.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-concealed-vs-open.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-concealed-vs-open.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-concealed-vs-open.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-chow-pung-kong.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-chow-pung-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-chow-pung-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-chow-pung-kong.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-chow-pung-kong.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-chow-pung-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-chow-pung-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-chow-pung-kong.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-kong-types.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kong-types.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kong-types.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kong-types.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-kong-types.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kong-types.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kong-types.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kong-types.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-tenpai-ready.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tenpai-ready.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tenpai-ready.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tenpai-ready.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-tenpai-ready.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tenpai-ready.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tenpai-ready.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tenpai-ready.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-fan-points-basics.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-fan-points-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-fan-points-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-fan-points-basics.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-fan-points-basics.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-fan-points-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-fan-points-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-fan-points-basics.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-setup-dice-wall.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-setup-dice-wall.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-setup-dice-wall.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-setup-dice-wall.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-setup-dice-wall.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-setup-dice-wall.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-setup-dice-wall.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-setup-dice-wall.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-flower-tiles.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-flower-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-flower-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-flower-tiles.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-flower-tiles.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-flower-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-flower-tiles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-flower-tiles.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-special-winning-hands.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-special-winning-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-special-winning-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-special-winning-hands.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-special-winning-hands.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-special-winning-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-special-winning-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-special-winning-hands.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-draw-game-exhaustive.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-draw-game-exhaustive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-draw-game-exhaustive.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-draw-game-exhaustive.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-draw-game-exhaustive.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-draw-game-exhaustive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-draw-game-exhaustive.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-draw-game-exhaustive.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-settlement-payment.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-settlement-payment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-settlement-payment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-settlement-payment.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-settlement-payment.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-settlement-payment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-settlement-payment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-settlement-payment.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-forbidden-actions.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-forbidden-actions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-forbidden-actions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-forbidden-actions.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-forbidden-actions.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-forbidden-actions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-forbidden-actions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-forbidden-actions.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-turn-order-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-turn-order-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-turn-order-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-turn-order-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-turn-order-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-turn-order-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-turn-order-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-turn-order-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-self-draw-vs-discard.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-self-draw-vs-discard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-self-draw-vs-discard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-self-draw-vs-discard.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-self-draw-vs-discard.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-self-draw-vs-discard.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-self-draw-vs-discard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-self-draw-vs-discard.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-seven-pairs-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-seven-pairs-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-seven-pairs-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-seven-pairs-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-seven-pairs-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-seven-pairs-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-seven-pairs-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-seven-pairs-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-chinese-official-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-chinese-official-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-chinese-official-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-chinese-official-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-chinese-official-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-chinese-official-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-chinese-official-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-chinese-official-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-cantonese-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-cantonese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-cantonese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-cantonese-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-cantonese-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-cantonese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-cantonese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-cantonese-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-sichuan-bloody-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-sichuan-bloody-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-sichuan-bloody-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-sichuan-bloody-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-sichuan-bloody-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-sichuan-bloody-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-sichuan-bloody-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-sichuan-bloody-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-shanghai-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-shanghai-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-shanghai-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-shanghai-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-shanghai-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-shanghai-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-shanghai-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-shanghai-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-hongkong-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-hongkong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-hongkong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-hongkong-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-hongkong-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-hongkong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-hongkong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-hongkong-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-taiwanese-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-taiwanese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-taiwanese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-taiwanese-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-taiwanese-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-taiwanese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-taiwanese-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-taiwanese-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-hubei-hongzhong-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-hubei-hongzhong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-hubei-hongzhong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-hubei-hongzhong-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-hubei-hongzhong-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-hubei-hongzhong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-hubei-hongzhong-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-hubei-hongzhong-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-changsha-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-changsha-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-changsha-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-changsha-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-changsha-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-changsha-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-changsha-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-changsha-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-rules-intro.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-rules-intro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-rules-intro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-rules-intro.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-rules-intro.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-rules-intro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-rules-intro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-rules-intro.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-kansai-kanto-difference.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kansai-kanto-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kansai-kanto-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kansai-kanto-difference.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-kansai-kanto-difference.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kansai-kanto-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kansai-kanto-difference.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kansai-kanto-difference.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-american-nmjl.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-american-nmjl.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-american-nmjl.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-american-nmjl.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-american-nmjl.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-american-nmjl.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-american-nmjl.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-american-nmjl.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-southeast-asia.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-southeast-asia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-southeast-asia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-southeast-asia.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-southeast-asia.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-southeast-asia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-southeast-asia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-southeast-asia.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-wuhan-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wuhan-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wuhan-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wuhan-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-wuhan-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wuhan-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wuhan-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wuhan-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-shenyang-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-shenyang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-shenyang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-shenyang-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-shenyang-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-shenyang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-shenyang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-shenyang-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-tianjin-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tianjin-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tianjin-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tianjin-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-tianjin-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tianjin-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tianjin-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tianjin-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-japanese-riichi-variants.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-japanese-riichi-variants.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-japanese-riichi-variants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-japanese-riichi-variants.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-japanese-riichi-variants.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-japanese-riichi-variants.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-japanese-riichi-variants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-japanese-riichi-variants.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-guangdong-push-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-guangdong-push-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-guangdong-push-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-guangdong-push-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-guangdong-push-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-guangdong-push-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-guangdong-push-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-guangdong-push-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-zhejiang-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-zhejiang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-zhejiang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-zhejiang-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-zhejiang-rules.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-zhejiang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-zhejiang-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-zhejiang-rules.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-pinghu-tanyao.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-pinghu-tanyao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-pinghu-tanyao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-pinghu-tanyao.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-pinghu-tanyao.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-pinghu-tanyao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-pinghu-tanyao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-pinghu-tanyao.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-pure-mixed-one-suit.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-pure-mixed-one-suit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-pure-mixed-one-suit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-pure-mixed-one-suit.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-pure-mixed-one-suit.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-pure-mixed-one-suit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-pure-mixed-one-suit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-pure-mixed-one-suit.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-ittsu-straight.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ittsu-straight.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ittsu-straight.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ittsu-straight.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-ittsu-straight.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ittsu-straight.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ittsu-straight.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ittsu-straight.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-all-triplets.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-all-triplets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-all-triplets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-all-triplets.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-all-triplets.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-all-triplets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-all-triplets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-all-triplets.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-seven-pairs-scores.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-seven-pairs-scores.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-seven-pairs-scores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-seven-pairs-scores.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-seven-pairs-scores.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-seven-pairs-scores.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-seven-pairs-scores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-seven-pairs-scores.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-kong-flower-win.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kong-flower-win.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kong-flower-win.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kong-flower-win.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-kong-flower-win.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kong-flower-win.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kong-flower-win.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kong-flower-win.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-robbing-kong.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-robbing-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-robbing-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-robbing-kong.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-robbing-kong.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-robbing-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-robbing-kong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-robbing-kong.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-last-tile-win.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-last-tile-win.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-last-tile-win.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-last-tile-win.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-last-tile-win.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-last-tile-win.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-last-tile-win.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-last-tile-win.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-daisangen.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-daisangen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-daisangen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-daisangen.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-daisangen.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-daisangen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-daisangen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-daisangen.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-daisuushi.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-daisuushi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-daisuushi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-daisuushi.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-daisuushi.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-daisuushi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-daisuushi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-daisuushi.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-multi-sided-wait.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-multi-sided-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-multi-sided-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-multi-sided-wait.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-multi-sided-wait.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-multi-sided-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-multi-sided-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-multi-sided-wait.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-edge-closed-pair-wait.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-edge-closed-pair-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-edge-closed-pair-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-edge-closed-pair-wait.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-edge-closed-pair-wait.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-edge-closed-pair-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-edge-closed-pair-wait.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-edge-closed-pair-wait.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-shanten-concepts.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-shanten-concepts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-shanten-concepts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-shanten-concepts.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-shanten-concepts.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-shanten-concepts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-shanten-concepts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-shanten-concepts.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-good-bad-shape.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-good-bad-shape.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-good-bad-shape.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-good-bad-shape.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-good-bad-shape.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-good-bad-shape.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-good-bad-shape.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-good-bad-shape.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-wait-tile-counting.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wait-tile-counting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wait-tile-counting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wait-tile-counting.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-wait-tile-counting.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wait-tile-counting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wait-tile-counting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wait-tile-counting.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-flush-hand-building.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-flush-hand-building.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-flush-hand-building.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-flush-hand-building.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-flush-hand-building.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-flush-hand-building.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-flush-hand-building.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-flush-hand-building.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-sequence-vs-triplet.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-sequence-vs-triplet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-sequence-vs-triplet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-sequence-vs-triplet.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-sequence-vs-triplet.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-sequence-vs-triplet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-sequence-vs-triplet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-sequence-vs-triplet.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-lone-tiles-floating.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-lone-tiles-floating.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-lone-tiles-floating.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-lone-tiles-floating.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-lone-tiles-floating.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-lone-tiles-floating.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-lone-tiles-floating.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-lone-tiles-floating.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-kokushi-musou.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kokushi-musou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kokushi-musou.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kokushi-musou.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-kokushi-musou.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-kokushi-musou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-kokushi-musou.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-kokushi-musou.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-chuuren-nine-gates.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-chuuren-nine-gates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-chuuren-nine-gates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-chuuren-nine-gates.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-chuuren-nine-gates.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-chuuren-nine-gates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-chuuren-nine-gates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-chuuren-nine-gates.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-opening-hand-direction.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-opening-hand-direction.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-opening-hand-direction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-opening-hand-direction.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-opening-hand-direction.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-opening-hand-direction.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-opening-hand-direction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-opening-hand-direction.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-tile-efficiency.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tile-efficiency.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tile-efficiency.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tile-efficiency.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-tile-efficiency.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tile-efficiency.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tile-efficiency.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tile-efficiency.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-safe-discard-suji.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-safe-discard-suji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-safe-discard-suji.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-safe-discard-suji.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-safe-discard-suji.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-safe-discard-suji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-safe-discard-suji.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-safe-discard-suji.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-danger-tile-reading.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-danger-tile-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-danger-tile-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-danger-tile-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-danger-tile-reading.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-danger-tile-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-danger-tile-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-danger-tile-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-open-vs-concealed-speed.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-open-vs-concealed-speed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-open-vs-concealed-speed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-open-vs-concealed-speed.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-open-vs-concealed-speed.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-open-vs-concealed-speed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-open-vs-concealed-speed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-open-vs-concealed-speed.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-reading-opponents.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-reading-opponents.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-reading-opponents.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-reading-opponents.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-reading-opponents.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-reading-opponents.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-reading-opponents.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-reading-opponents.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-wait-selection.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wait-selection.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wait-selection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wait-selection.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-wait-selection.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wait-selection.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wait-selection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wait-selection.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-attack-defense-judgment.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-attack-defense-judgment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-attack-defense-judgment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-attack-defense-judgment.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-attack-defense-judgment.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-attack-defense-judgment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-attack-defense-judgment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-attack-defense-judgment.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-score-situation-strategy.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-score-situation-strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-score-situation-strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-score-situation-strategy.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-score-situation-strategy.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-score-situation-strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-score-situation-strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-score-situation-strategy.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-common-efficiency-mistakes.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-common-efficiency-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-common-efficiency-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-common-efficiency-mistakes.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-common-efficiency-mistakes.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-common-efficiency-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-common-efficiency-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-common-efficiency-mistakes.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-yaku-overview.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-yaku-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-yaku-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-yaku-overview.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-yaku-overview.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-yaku-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-yaku-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-yaku-overview.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-timing.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-timing.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-timing.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-timing.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-furiten-rule.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-furiten-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-furiten-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-furiten-rule.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-furiten-rule.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-furiten-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-furiten-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-furiten-rule.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-dora-value.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-dora-value.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-dora-value.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-dora-value.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-dora-value.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-dora-value.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-dora-value.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-dora-value.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-dan-points.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-dan-points.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-dan-points.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-dan-points.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-dan-points.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-dan-points.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-dan-points.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-dan-points.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-concealed-focus.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-concealed-focus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-concealed-focus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-concealed-focus.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-concealed-focus.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-concealed-focus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-concealed-focus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-concealed-focus.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-defense-basics.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-defense-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-defense-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-defense-basics.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-defense-basics.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-defense-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-defense-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-defense-basics.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-riichi-push-fold.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-push-fold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-push-fold.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-push-fold.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-riichi-push-fold.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-riichi-push-fold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-riichi-push-fold.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-riichi-push-fold.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-origin-history.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-origin-history.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-origin-history.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-origin-history.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-origin-history.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-origin-history.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-origin-history.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-origin-history.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-wind-dragon-meaning.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wind-dragon-meaning.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wind-dragon-meaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wind-dragon-meaning.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-wind-dragon-meaning.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-wind-dragon-meaning.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-wind-dragon-meaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-wind-dragon-meaning.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-number-symbolism.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-number-symbolism.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-number-symbolism.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-number-symbolism.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-number-symbolism.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-number-symbolism.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-number-symbolism.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-number-symbolism.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-introduced-to-japan.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-introduced-to-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-introduced-to-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-introduced-to-japan.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-introduced-to-japan.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-introduced-to-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-introduced-to-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-introduced-to-japan.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-etiquette-taboos.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-etiquette-taboos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-etiquette-taboos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-etiquette-taboos.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-etiquette-taboos.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-etiquette-taboos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-etiquette-taboos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-etiquette-taboos.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-tile-names-chinese-english.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tile-names-chinese-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tile-names-chinese-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tile-names-chinese-english.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-tile-names-chinese-english.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-tile-names-chinese-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-tile-names-chinese-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-tile-names-chinese-english.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-ai-how-it-plays.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-how-it-plays.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-how-it-plays.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-how-it-plays.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-ai-how-it-plays.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-how-it-plays.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-how-it-plays.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-how-it-plays.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-ai-imperfect-info.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-imperfect-info.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-imperfect-info.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-imperfect-info.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-ai-imperfect-info.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-imperfect-info.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-imperfect-info.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-imperfect-info.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-review-with-ai.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-review-with-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-review-with-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-review-with-ai.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-review-with-ai.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-review-with-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-review-with-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-review-with-ai.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-ai-assistant-benefits.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-assistant-benefits.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-assistant-benefits.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-assistant-benefits.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-ai-assistant-benefits.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-assistant-benefits.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-assistant-benefits.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-assistant-benefits.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-ai-vs-human-players.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-vs-human-players.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-vs-human-players.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-vs-human-players.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-ai-vs-human-players.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-ai-vs-human-players.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-ai-vs-human-players.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-ai-vs-human-players.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-world-championship.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-world-championship.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-world-championship.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-world-championship.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-world-championship.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-world-championship.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-world-championship.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-world-championship.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-sport-rules-competition.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-sport-rules-competition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-sport-rules-competition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-sport-rules-competition.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-sport-rules-competition.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-sport-rules-competition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-sport-rules-competition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-sport-rules-competition.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/mahjong-online-platforms-guide.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-online-platforms-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-online-platforms-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-online-platforms-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/mahjong-online-platforms-guide.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-online-platforms-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-online-platforms-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-online-platforms-guide.html"/>
   </url>
 
   <url>
@@ -69,741 +2234,6 @@
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/ai-journal-app-for-reflection.html</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/rss-reader-for-information-overload.html</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-assistant-practice-guide.html</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/fitness-app-for-body-transformation.html</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-beginner-common-mistakes.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-how-many-tiles-players.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-basic-terms-glossary.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-how-to-score-beginner.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-three-player-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-beginner-practice-plan.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-app-recommendation.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-brain-training.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-vs-poker-difference.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-first-game-walkthrough.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-how-to-read-tiles-beginner.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-tile-composition.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-seats-winds-dealer.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-draw-discard-flow.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-winning-hand-basics.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-concealed-vs-open.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-chow-pung-kong.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-kong-types.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-tenpai-ready.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-fan-points-basics.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-setup-dice-wall.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-flower-tiles.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-special-winning-hands.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-draw-game-exhaustive.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-settlement-payment.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-forbidden-actions.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-turn-order-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-self-draw-vs-discard.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-seven-pairs-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-chinese-official-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-cantonese-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-sichuan-bloody-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-shanghai-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-hongkong-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-taiwanese-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-hubei-hongzhong-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-changsha-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-rules-intro.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-kansai-kanto-difference.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-american-nmjl.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-southeast-asia.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-wuhan-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-shenyang-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-tianjin-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-japanese-riichi-variants.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-guangdong-push-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-zhejiang-rules.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-pinghu-tanyao.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-pure-mixed-one-suit.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-ittsu-straight.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-all-triplets.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-seven-pairs-scores.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-kong-flower-win.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-robbing-kong.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-last-tile-win.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-daisangen.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-daisuushi.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-multi-sided-wait.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-edge-closed-pair-wait.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-shanten-concepts.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-good-bad-shape.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-wait-tile-counting.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-flush-hand-building.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-sequence-vs-triplet.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-lone-tiles-floating.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-kokushi-musou.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-chuuren-nine-gates.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-opening-hand-direction.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-tile-efficiency.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-safe-discard-suji.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-danger-tile-reading.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-open-vs-concealed-speed.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-reading-opponents.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-wait-selection.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-attack-defense-judgment.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-score-situation-strategy.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-common-efficiency-mistakes.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-yaku-overview.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-timing.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-furiten-rule.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-dora-value.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-dan-points.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-concealed-focus.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-defense-basics.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-riichi-push-fold.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-origin-history.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-wind-dragon-meaning.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-number-symbolism.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-introduced-to-japan.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-etiquette-taboos.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-tile-names-chinese-english.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-ai-how-it-plays.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-ai-imperfect-info.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-review-with-ai.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-ai-assistant-benefits.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-ai-vs-human-players.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-world-championship.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-sport-rules-competition.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/articles/mahjong-online-platforms-guide.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 
 </urlset>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>Mahjong AI Assistant Practice Guide</title>
+  <meta name="description" content="Want to improve your mahjong game? Learn how AI tile analysis and real-time suggestions accelerate your progress. Try Mahjong AI.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html">
+  <meta property="og:title" content="Mahjong AI Assistant Practice Guide">
+  <meta property="og:description" content="Want to improve your mahjong game? Learn how AI tile analysis and real-time suggestions accelerate your progress. Try Mahjong AI.">
+  <meta property="og:image" content="https://tooapp.com/assets/img/og-mahjong-ai.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mahjong AI Assistant Practice Guide">
+  <meta name="twitter:description" content="Want to improve your mahjong game? Learn how AI tile analysis and real-time suggestions accelerate your progress. Try Mahjong AI.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/og-mahjong-ai.png">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#FF9F0A">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Mahjong AI Assistant Practice Guide",
+    "description": "Want to improve your mahjong game? Learn how AI tile analysis and real-time suggestions accelerate your progress. Try Mahjong AI.",
+    "url": "https://tooapp.com/en/articles/mahjong-assistant-practice-guide.html",
+    "datePublished": "2026-06-23",
+    "dateModified": "2026-06-23",
+    "author": {
+      "@type": "Person",
+      "name": "Yuhao Deng",
+      "alternateName": "oBlank",
+      "url": "https://tooapp.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Too Apps",
+      "url": "https://tooapp.com/"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    /* ── Article Page Specific ─── */
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #FF9F0A 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #FF9F0A;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #FF9F0A 8%, var(--surface));
+      border-left: 4px solid #FF9F0A;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #FF9F0A;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en/" class="logo" aria-label="Too Apps home">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/en/#apps">All Apps</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+    </nav>
+    <a class="lang-toggle" href="https://tooapp.com/articles/mahjong-assistant-practice-guide.html" hreflang="zh-Hans" aria-label="切换到中文 / Switch to Chinese"><span>中文</span></a>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span>Articles</span>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">Mahjong AI Practice Guide</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow">Mahjong · AI · Advanced Skills</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span>Mahjong AI Assistant Practice Guide</span>
+    </h1>
+    <p class="article-hero-summary">Do you review your games after each session? Use AI to analyze tiles in real time, identify optimal plays, and improve faster than simply playing more.</p>
+    <p class="article-meta">By Yuhao Deng · June 2026</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <div class="app-callout-icon app-icon--orange" role="img" aria-label="Mahjong AI app icon"></div>
+      <div class="app-callout-body">
+        <p class="app-callout-name">Mahjong AI</p>
+        <p class="app-callout-desc">AI-powered mahjong assistant that analyzes your tiles in real time. Level up your game on iPhone and iPad.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6758575182" class="btn btn-store" target="_blank" rel="noopener" aria-label="Download Mahjong AI on the App Store">
+            <svg class="icon-apple" viewbox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></svg>
+            <span>Free Download</span>
+          </a>
+          <a href="/en/apps/mahjong-ai.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+
+      <h2>Why 'Playing More' Doesn't Equal 'Getting Better'</h2>
+
+      <p>Many mahjong players fall into a trap: the more they play, the better they'll get. In reality, if you repeat the same flawed strategies every game, you're just reinforcing bad habits. Real improvement requires effective review and analysis.</p>
+
+      <p>Professional card and tile game players spend over 70% of their training on review and study — not live games. An AI assistant gives everyday players access to this kind of professional-level analysis.</p>
+
+      <h2>How Does AI Analyze a Mahjong Hand?</h2>
+
+      <h3>1. Real-Time Win Probability Calculation</h3>
+
+      <p>AI can calculate your current hand's win probability in milliseconds, comparing how different discard choices affect subsequent odds. When you're torn between two tiles to discard, you now have data to guide the decision.</p>
+
+      <h3>2. Dangerous Tile Detection</h3>
+
+      <p>Based on opponents' discard histories, AI can infer which tiles benefit them, reducing your risk of dealing them the winning tile. This inferential capability normally requires years of experience — AI does the complex reasoning for you.</p>
+
+      <h3>3. Strategic Path Suggestions</h3>
+
+      <p>Should you aim for a high-scoring hand or a quick, safe win? AI recommends the optimal strategy based on your current tiles and the game situation. Beginners learn rapidly; experienced players discover approaches they'd never considered.</p>
+
+      <div class="tip-box">
+        <p class="tip-label">Practice Tip</p>
+        <p>After each game, spend 3 minutes reviewing key decision points with AI: 'Which round did I make the wrong play?' 'How much would my win probability improve with a different discard?' Targeted review like this is 10x more effective than blindly playing more.</p>
+      </div>
+
+      <h2>From Beginner to Advanced: Three Practice Stages</h2>
+
+      <h3>Stage 1: Build Basic Tile Sense (1–2 Weeks)</h3>
+
+      <p>Follow AI's real-time suggestions each game without making independent judgments. The goal is to develop a sense — through extensive observation — for which tile combinations have value and which leads to faster wins. AI is your sparring partner, not a crutch.</p>
+
+      <h3>Stage 2: Make Your Own Decisions, Verify with AI (Weeks 3–4)</h3>
+
+      <p>Make your own discard decision first, then check AI's suggestion and compare the difference. Focus on moments where your choice diverges from AI's — these divergence points are exactly your growth opportunities.</p>
+
+      <h3>Stage 3: Independent Play, Regular Review (Long-term)</h3>
+
+      <p>Play a full game independently, then use AI for a post-game review, focusing on deep analysis of 2–3 key decision points. This closely mirrors how professional players train.</p>
+
+      <h2>Recommendation: Mahjong AI — Your Personal Mahjong Coach</h2>
+
+      <p><a href="/en/apps/mahjong-ai.html">Mahjong AI</a> is an AI assistant app designed for mahjong enthusiasts on iPhone and iPad. It wraps complex tile analysis into a clean, accessible interface so everyone can enjoy the benefits of AI-powered practice.</p>
+
+      <ul>
+        <li><strong>Real-time hand analysis:</strong> Instantly calculates the optimal discard direction — no more playing on instinct alone.</li>
+        <li><strong>Multiple ruleset support:</strong> Supports standard and regional mahjong variants, covering most players' needs.</li>
+        <li><strong>Danger tile warnings:</strong> Smart alerts based on opponents' discard patterns to reduce how often you deal the winning tile.</li>
+        <li><strong>Clean interface:</strong> Follows Apple design standards with full dark mode support — nothing distracts from the game.</li>
+      </ul>
+
+      <!-- Bottom CTA callout -->
+      <div class="app-callout" style="margin-top: var(--sp-12);">
+        <div class="app-callout-icon app-icon--orange" role="img" aria-label="Mahjong AI app icon"></div>
+        <div class="app-callout-body">
+          <p class="app-callout-name">Mahjong AI</p>
+          <p class="app-callout-desc">Download Mahjong AI for free. Make every game a training session and become the strongest player at your table, faster.</p>
+          <div class="cta-group">
+            <a href="https://apps.apple.com/cn/app/id6758575182" class="btn btn-store" target="_blank" rel="noopener" aria-label="Download Mahjong AI on the App Store">
+              <svg class="icon-apple" viewbox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></svg>
+              <span>Download on App Store</span>
+            </a>
+            <a href="/en/apps/mahjong-ai.html" class="btn btn-card-detail">View Mahjong AI Details</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>Final Thoughts</h2>
+
+      <p>Mahjong is a game that takes a lifetime to master, but with an AI assistant, the journey can be faster and more purposeful. Whether you're a beginner or an experienced player hitting a plateau, <a href="/en/apps/mahjong-ai.html">Mahjong AI</a> is your most capable practice partner.</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en/" class="logo" aria-label="Too Apps home">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline">Indie crafted · Made with care</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/apps/noteit.html">Noteit</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+      <a href="/en/apps/fitpretty.html">FitPretty</a>
+    </nav>
+    <p class="footer-legal">
+      <span>© 2026 Yuhao Deng. All rights reserved.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
