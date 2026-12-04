@@ -100,10 +100,6 @@ def rewrite_href(href: str) -> str:
     """Point a Chinese in-site link at its /en/ twin; leave the rest untouched."""
     if not href:
         return href
-    # App Store developer page: the English twin links to the US storefront,
-    # while the Chinese page keeps /cn/ (see index.html's header + footer CTAs).
-    if href.startswith("https://apps.apple.com/cn/developer/"):
-        return "https://apps.apple.com/us/" + href[len("https://apps.apple.com/cn/"):]
     if href.startswith(("http://", "https://", "mailto:", "#", "//")):
         return href
     if href.startswith("/assets/") or href.startswith("/feed.xml"):
@@ -117,6 +113,35 @@ def rewrite_href(href: str) -> str:
     if href.startswith("/"):
         return "/en" + href
     return href
+
+
+# ── App Store localization ──────────────────────────────────────────────
+# English twins point at the US storefront; the Chinese pages keep /cn/. App
+# slugs differ per storefront (Noteit, PhotoMeta, …), so app links are mapped
+# by their numeric id rather than by swapping the /cn/ prefix. A single regex
+# pass over the finished document handles both <a href> and the JSON-LD
+# downloadUrl, which lives inside a raw <script> block that the parser skips.
+US_STORE = {
+    "1659178001": "https://apps.apple.com/us/app/noteit-ai-journal-notes-diary/id1659178001",
+    "1525056652": "https://apps.apple.com/us/app/"
+                  "%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652",
+    "6758575182": "https://apps.apple.com/us/app/mahjong-ai-mahjong-assistant/id6758575182",
+    "6654895919": "https://apps.apple.com/us/app/fitpretty/id6654895919",
+    "6809475233": "https://apps.apple.com/us/app/photometa-photo-cards/id6809475233",
+}
+STORE_URL_RE = re.compile(
+    r"https://apps\.apple\.com/cn/(?:developer/[^\"'\s<>]+|app/[^\"'\s<>]+)"
+)
+
+
+def us_store_url(url: str) -> str:
+    """US twin of an App Store /cn/ URL; any other URL is returned unchanged."""
+    if url.startswith("https://apps.apple.com/cn/developer/"):
+        return "https://apps.apple.com/us/" + url[len("https://apps.apple.com/cn/"):]
+    m = re.match(r"https://apps\.apple\.com/cn/app/(?:[^/]+/)?id(\d+)", url)
+    if m and m.group(1) in US_STORE:
+        return US_STORE[m.group(1)] + url[m.end():]  # keep any ?uo=4 tail
+    return url
 
 
 # ── Attribute translation ───────────────────────────────────────────────
@@ -298,6 +323,10 @@ def build_page(page: dict) -> str:
     parser.feed(src)
     parser.close()
     doc = parser.result()
+
+    # Store links in the English twin go to the US storefront (covers the <a>
+    # buttons and the JSON-LD downloadUrl alike).
+    doc = STORE_URL_RE.sub(lambda m: us_store_url(m.group(0)), doc)
 
     # JSON-LD: flip the language, repoint the page's own url at the /en/ twin,
     # and replace any still-Chinese headline/description (and the app name, when

@@ -27,6 +27,8 @@ SITE = "https://tooapp.com"
 PUBLISHED = "2026-11-15"
 
 APP_STORE = "https://apps.apple.com/cn/app/id6758575182"
+# English pages link to the US storefront (same app, localized slug).
+APP_STORE_EN = "https://apps.apple.com/us/app/mahjong-ai-mahjong-assistant/id6758575182"
 APP_PAGE = "/apps/mahjong-ai.html"
 APP_ICON = "/assets/img/apps/mahjong-ai/icon.jpg"
 OG_IMAGE = SITE + APP_ICON
@@ -316,6 +318,7 @@ def footer(lang: str, zh_url: str) -> str:
 
 
 def app_callout(desc_zh: str, desc_en: str, btn_zh: str, btn_en: str, lang: str, detail: bool = True) -> str:
+    store = APP_STORE_EN if lang == "en" else APP_STORE
     if lang == "en":
         detail_link = (
             f'\n          <a href="/en/apps/mahjong-ai.html" class="btn btn-card-detail">Learn More</a>'
@@ -327,7 +330,7 @@ def app_callout(desc_zh: str, desc_en: str, btn_zh: str, btn_en: str, lang: str,
         <p class="app-callout-name">Mahjong AI</p>
         <p class="app-callout-desc">{desc_en}</p>
         <div class="cta-group">
-          <a href="{APP_STORE}" class="btn btn-store" target="_blank" rel="noopener"
+          <a href="{store}" class="btn btn-store" target="_blank" rel="noopener"
              aria-label="Download Mahjong AI on the App Store">
             {APPLE_SVG}
             <span>{btn_en}</span>
@@ -347,7 +350,7 @@ def app_callout(desc_zh: str, desc_en: str, btn_zh: str, btn_en: str, lang: str,
         <p class="app-callout-name">Mahjong AI</p>
         <p class="app-callout-desc" data-zh="{attr(desc_zh)}" data-en="{attr(desc_en)}">{desc_zh}</p>
         <div class="cta-group">
-          <a href="{APP_STORE}" class="btn btn-store" target="_blank" rel="noopener"
+          <a href="{store}" class="btn btn-store" target="_blank" rel="noopener"
              aria-label="在 App Store 下载 Mahjong AI">
             {APPLE_SVG}
             <span data-zh="{attr(btn_zh)}" data-en="{attr(btn_en)}">{btn_zh}</span>
