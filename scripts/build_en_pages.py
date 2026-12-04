@@ -100,6 +100,10 @@ def rewrite_href(href: str) -> str:
     """Point a Chinese in-site link at its /en/ twin; leave the rest untouched."""
     if not href:
         return href
+    # App Store developer page: the English twin links to the US storefront,
+    # while the Chinese page keeps /cn/ (see index.html's header + footer CTAs).
+    if href.startswith("https://apps.apple.com/cn/developer/"):
+        return "https://apps.apple.com/us/" + href[len("https://apps.apple.com/cn/"):]
     if href.startswith(("http://", "https://", "mailto:", "#", "//")):
         return href
     if href.startswith("/assets/") or href.startswith("/feed.xml"):
