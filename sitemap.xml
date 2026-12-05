@@ -23,26 +23,6 @@
   </url>
 
   <url>
-    <loc>https://tooapp.com/articles/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/"/>
-  </url>
-
-  <url>
-    <loc>https://tooapp.com/en/articles/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/"/>
-  </url>
-
-  <url>
     <loc>https://tooapp.com/apps/noteit.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -220,6 +200,26 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/fitness-app-for-body-transformation.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/fitness-app-for-body-transformation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/fitness-app-for-body-transformation.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/"/>
   </url>
 
   <url>
@@ -2220,6 +2220,1006 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/mahjong-online-platforms-guide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/mahjong-online-platforms-guide.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/mahjong-online-platforms-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/what-is-rss-reader.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/what-is-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/what-is-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/what-is-rss-reader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/what-is-rss-reader.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/what-is-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/what-is-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/what-is-rss-reader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/why-use-rss-reader-2026.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/why-use-rss-reader-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/why-use-rss-reader-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/why-use-rss-reader-2026.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/why-use-rss-reader-2026.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/why-use-rss-reader-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/why-use-rss-reader-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/why-use-rss-reader-2026.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-vs-social-algorithm.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-vs-social-algorithm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-vs-social-algorithm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-vs-social-algorithm.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-vs-social-algorithm.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-vs-social-algorithm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-vs-social-algorithm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-vs-social-algorithm.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/how-to-add-first-feed.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-add-first-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-add-first-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-add-first-feed.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/how-to-add-first-feed.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-add-first-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-add-first-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-add-first-feed.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/import-opml-migrate-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/import-opml-migrate-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/import-opml-migrate-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/import-opml-migrate-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/import-opml-migrate-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/import-opml-migrate-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/import-opml-migrate-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/import-opml-migrate-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-beginners-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-beginners-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-beginners-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-beginners-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-beginners-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-beginners-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-beginners-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-beginners-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/how-to-choose-rss-reader.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-choose-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-choose-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-choose-rss-reader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/how-to-choose-rss-reader.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-choose-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-choose-rss-reader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-choose-rss-reader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/ai-article-summary.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ai-article-summary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ai-article-summary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ai-article-summary.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/ai-article-summary.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ai-article-summary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ai-article-summary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ai-article-summary.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/full-text-search.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/full-text-search.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/full-text-search.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/full-text-search.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/full-text-search.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/full-text-search.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/full-text-search.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/full-text-search.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/immersive-reading-mode.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/immersive-reading-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/immersive-reading-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/immersive-reading-mode.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/immersive-reading-mode.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/immersive-reading-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/immersive-reading-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/immersive-reading-mode.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/feed-grouping.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/feed-grouping.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/feed-grouping.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/feed-grouping.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/feed-grouping.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/feed-grouping.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/feed-grouping.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/feed-grouping.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/smart-push-notifications.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/smart-push-notifications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/smart-push-notifications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/smart-push-notifications.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/smart-push-notifications.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/smart-push-notifications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/smart-push-notifications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/smart-push-notifications.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/offline-cache-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/offline-cache-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/offline-cache-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/offline-cache-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/offline-cache-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/offline-cache-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/offline-cache-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/offline-cache-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/dark-mode-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/dark-mode-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/dark-mode-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/dark-mode-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/dark-mode-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/dark-mode-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/dark-mode-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/dark-mode-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/reading-font-and-layout.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/reading-font-and-layout.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/reading-font-and-layout.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/reading-font-and-layout.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/reading-font-and-layout.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/reading-font-and-layout.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/reading-font-and-layout.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/reading-font-and-layout.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/information-overload-self-rescue.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/information-overload-self-rescue.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/information-overload-self-rescue.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/information-overload-self-rescue.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/information-overload-self-rescue.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/information-overload-self-rescue.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/information-overload-self-rescue.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/information-overload-self-rescue.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/digital-minimalism-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/digital-minimalism-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/digital-minimalism-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/digital-minimalism-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/digital-minimalism-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/digital-minimalism-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/digital-minimalism-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/digital-minimalism-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/build-personal-news-feed.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/build-personal-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/build-personal-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/build-personal-news-feed.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/build-personal-news-feed.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/build-personal-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/build-personal-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/build-personal-news-feed.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/daily-reading-routine.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/daily-reading-routine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/daily-reading-routine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/daily-reading-routine.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/daily-reading-routine.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/daily-reading-routine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/daily-reading-routine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/daily-reading-routine.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/speed-reading-triage.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/speed-reading-triage.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/speed-reading-triage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/speed-reading-triage.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/speed-reading-triage.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/speed-reading-triage.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/speed-reading-triage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/speed-reading-triage.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/save-and-organize-articles.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/save-and-organize-articles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/save-and-organize-articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/save-and-organize-articles.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/save-and-organize-articles.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/save-and-organize-articles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/save-and-organize-articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/save-and-organize-articles.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/read-later-habit.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/read-later-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/read-later-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/read-later-habit.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/read-later-habit.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/read-later-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/read-later-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/read-later-habit.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/reduce-phone-screen-time.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/reduce-phone-screen-time.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/reduce-phone-screen-time.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/reduce-phone-screen-time.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/reduce-phone-screen-time.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/reduce-phone-screen-time.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/reduce-phone-screen-time.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/reduce-phone-screen-time.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-tech-professionals.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-tech-professionals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-tech-professionals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-tech-professionals.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-tech-professionals.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-tech-professionals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-tech-professionals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-tech-professionals.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-investors.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-investors.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-investors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-investors.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-investors.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-investors.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-investors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-investors.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-content-creators.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-content-creators.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-content-creators.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-content-creators.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-content-creators.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-content-creators.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-content-creators.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-content-creators.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-academic-researchers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-academic-researchers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-academic-researchers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-academic-researchers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-academic-researchers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-academic-researchers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-academic-researchers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-academic-researchers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-podcast-listeners.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-podcast-listeners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-podcast-listeners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-podcast-listeners.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-podcast-listeners.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-podcast-listeners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-podcast-listeners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-podcast-listeners.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-news-readers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-news-readers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-news-readers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-news-readers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-news-readers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-news-readers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-news-readers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-news-readers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-product-managers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-product-managers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-product-managers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-product-managers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-product-managers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-product-managers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-product-managers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-product-managers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-indie-developers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-indie-developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-indie-developers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-indie-developers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-indie-developers.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-indie-developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-indie-developers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-indie-developers.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/rss-for-students.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-students.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-students.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-students.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/rss-for-students.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-students.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-students.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-students.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/best-tech-blogs-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/best-tech-blogs-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/best-tech-blogs-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/best-tech-blogs-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/best-tech-blogs-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/best-tech-blogs-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/best-tech-blogs-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/best-tech-blogs-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/finance-news-rss-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/finance-news-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/finance-news-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/finance-news-rss-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/finance-news-rss-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/finance-news-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/finance-news-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/finance-news-rss-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/podcast-rss-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/podcast-rss-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/podcast-rss-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/podcast-rss-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/podcast-rss-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/podcast-rss-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/podcast-rss-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/podcast-rss-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/academic-journal-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/academic-journal-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/academic-journal-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/academic-journal-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/academic-journal-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/academic-journal-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/academic-journal-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/academic-journal-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/indie-blog-rss-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/indie-blog-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/indie-blog-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/indie-blog-rss-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/indie-blog-rss-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/indie-blog-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/indie-blog-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/indie-blog-rss-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/design-product-rss-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/design-product-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/design-product-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/design-product-rss-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/design-product-rss-feeds.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/design-product-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/design-product-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/design-product-rss-feeds.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/news-rss-feeds-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/news-rss-feeds-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/news-rss-feeds-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/news-rss-feeds-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/news-rss-feeds-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/news-rss-feeds-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/news-rss-feeds-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/news-rss-feeds-guide.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/track-website-updates-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/track-website-updates-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/track-website-updates-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/track-website-updates-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/track-website-updates-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/track-website-updates-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/track-website-updates-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/track-website-updates-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/sync-across-devices.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/sync-across-devices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/sync-across-devices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/sync-across-devices.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/sync-across-devices.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/sync-across-devices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/sync-across-devices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/sync-across-devices.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/ipad-mac-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ipad-mac-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ipad-mac-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ipad-mac-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/ipad-mac-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ipad-mac-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ipad-mac-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ipad-mac-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/offline-commute-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/offline-commute-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/offline-commute-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/offline-commute-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/offline-commute-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/offline-commute-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/offline-commute-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/offline-commute-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/icloud-sync-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/icloud-sync-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/icloud-sync-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/icloud-sync-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/icloud-sync-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/icloud-sync-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/icloud-sync-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/icloud-sync-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/apple-ecosystem-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/apple-ecosystem-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/apple-ecosystem-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/apple-ecosystem-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/apple-ecosystem-reading.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/apple-ecosystem-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/apple-ecosystem-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/apple-ecosystem-reading.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/zhile-vs-feedly.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/zhile-vs-feedly.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/zhile-vs-feedly.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/zhile-vs-feedly.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/zhile-vs-feedly.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/zhile-vs-feedly.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/zhile-vs-feedly.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/zhile-vs-feedly.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/zhile-vs-inoreader.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/zhile-vs-inoreader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/zhile-vs-inoreader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/zhile-vs-inoreader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/zhile-vs-inoreader.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/zhile-vs-inoreader.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/zhile-vs-inoreader.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/zhile-vs-inoreader.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/zhile-vs-reeder.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/zhile-vs-reeder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/zhile-vs-reeder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/zhile-vs-reeder.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/zhile-vs-reeder.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/zhile-vs-reeder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/zhile-vs-reeder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/zhile-vs-reeder.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/free-vs-premium-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/free-vs-premium-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/free-vs-premium-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/free-vs-premium-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/free-vs-premium-rss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/free-vs-premium-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/free-vs-premium-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/free-vs-premium-rss.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/articles/best-rss-reader-ios.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/best-rss-reader-ios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/best-rss-reader-ios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/best-rss-reader-ios.html"/>
+  </url>
+
+  <url>
+    <loc>https://tooapp.com/en/articles/best-rss-reader-ios.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/best-rss-reader-ios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/best-rss-reader-ios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/best-rss-reader-ios.html"/>
   </url>
 
   <url>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>What Are AI Article Summaries For? Triage First, Read Deeply Next</title>
+  <meta name="description" content="How AI article summaries help you read efficiently: generate key points in one tap, judge value fast, and invest time only in what matters.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/en/articles/ai-article-summary.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/ai-article-summary.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/ai-article-summary.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/ai-article-summary.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/en/articles/ai-article-summary.html">
+  <meta property="og:title" content="What Are AI Article Summaries For? Triage First, Read Deeply Next">
+  <meta property="og:description" content="How AI article summaries help you read efficiently: generate key points in one tap, judge value fast, and invest time only in what matters.">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Are AI Article Summaries For? Triage First, Read Deeply Next">
+  <meta name="twitter:description" content="How AI article summaries help you read efficiently: generate key points in one tap, judge value fast, and invest time only in what matters.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Are AI Article Summaries For? Triage First, Read Deeply Next",
+  "description": "How AI article summaries help you read efficiently: generate key points in one tap, judge value fast, and invest time only in what matters.",
+  "url": "https://tooapp.com/en/articles/ai-article-summary.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "en",
+  "articleSection": "Core Features",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #5E5CE6 8%, var(--surface));
+      border-left: 4px solid #5E5CE6;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en/" class="logo" aria-label="Too Apps home">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/en/#apps">All Apps</a>
+      <a href="/en/articles/">Articles</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+    </nav>
+    <a class="lang-toggle" href="https://tooapp.com/articles/ai-article-summary.html" hreflang="zh-Hans" aria-label="切换到中文 / Switch to Chinese">
+      <span>中文</span>
+    </a>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/en/articles/">Articles</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">What Are AI Article Summaries For? Triage First, Read Deeply Next</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow">Core Features · AI Summaries</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span>What Are AI Article Summaries For? Triage First, Read Deeply Next</span>
+    </h1>
+    <p class="article-hero-summary">The more you subscribe to, the less you finish. AI summaries give you the gist first, so you can judge in seconds whether a piece deserves your time.</p>
+    <p class="article-meta">By Yuhao Deng · December 2026</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS reader app icon" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了 RSS Reader</p>
+        <p class="app-callout-desc">知了 is a smart RSS reader with AI summaries that helps you absorb what matters. For iPhone, iPad and Mac.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/us/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="Download 知了 on the App Store">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span>Free Download</span>
+          </a>
+          <a href="/en/apps/rss-reader.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p>The real bottleneck of RSS isn't gathering — it's digesting. When you follow dozens of feeds and see hundreds of updates a day, reading each in full is impossible; unread counts pile up until you stop looking.</p>
+
+      <p>AI summaries move the "read or not" decision from after-you-finish to within seconds. They don't think for you, but they help you spend attention where it's worth it.</p>
+
+      <h2 >Summarise first, then decide</h2>
+
+      <p>Before opening a long article, read its three-to-five key points. If it interests you, expand and read; if not, mark it read and move on. This triage rhythm can compress scanning a day's information into ten-odd minutes.</p>
+
+      <p>It's especially good for news and industry updates where you only need to know what happened, reserving full reading for the deep pieces that deserve it.</p>
+
+      <h2 >Summaries reveal value and density</h2>
+
+      <p>A good summary isn't mechanical truncation — it extracts the central argument, key data and conclusions. From it you learn not just "what it says" but "how dense it is", which tells you how much time to invest.</p>
+
+      <h2 >Combine with search and bookmarks for a knowledge loop</h2>
+
+      <p>When you hit something valuable, summarise then bookmark it, and find it later with full-text search. For writing or research, your bookmarks become a material bank. Summaries speed up the entrance; bookmarks and search secure the exit.</p>
+
+      <div class="tip-box">
+        <p class="tip-label" >Practical Tip</p>
+        <p >Make "read the summary first" your default. Even saving twenty minutes a day adds up to ten hours a month.</p>
+      </div>
+
+      <h2 >Recommended Tool: 知了</h2>
+
+      <p>Want to turn these methods into a daily habit? <a href='/en/apps/rss-reader.html'>知了</a> helps you put them to work.</p>
+
+      <ul>
+        <li ><strong>AI article summaries:</strong> generate the key points in one tap and decide what is worth reading deeply.</li>
+        <li ><strong>Universal RSS support:</strong> works with RSS 2.0, Atom and the sources you already follow — blogs, news and podcasts.</li>
+        <li ><strong>Immersive reading with offline cache:</strong> clean typography without ads, cached automatically so you can read in airplane mode.</li>
+        <li ><strong>Multi-device sync:</strong> feeds, read status and favourites stay in sync across iPhone, iPad and Mac.</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS reader app icon" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了 RSS Reader</p>
+        <p class="app-callout-desc">Download 知了 for free and make reading focused and efficient again.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/us/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="Download 知了 on the App Store">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span>Download on App Store</span>
+          </a>
+          <a href="/en/apps/rss-reader.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+      <p>The point of AI summaries isn't to read less — it's to read more of what truly matters in limited time.</p>
+
+      <p>Open 知了 and try generating a summary for a long article — you'll immediately see what it saves.</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en/" class="logo" aria-label="Too Apps home">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline">Indie crafted · Made with care</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/articles/">Articles</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+      <a href="/en/apps/noteit.html">Noteit</a>
+    </nav>
+    <p class="footer-legal">
+      <span>© 2026 Yuhao Deng. All rights reserved.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

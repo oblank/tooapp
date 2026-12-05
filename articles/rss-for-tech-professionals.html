@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>给科技从业者的信息流：用 RSS 跟上行业节奏 | An Information Stream for Tech Professionals: Keep Up via RSS</title>
+  <meta name="description" content="科技从业者如何用 RSS 跟进技术动态：订阅 Hacker News、技术博客与开源项目，用摘要快速过滤行业信息。 | How tech professionals use RSS to follow tech trends: subscribe to Hacker News, engineering blogs and open-source projects, filtering with summaries.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/articles/rss-for-tech-professionals.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/rss-for-tech-professionals.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/rss-for-tech-professionals.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/rss-for-tech-professionals.html">
+  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/articles/rss-for-tech-professionals.html">
+  <meta property="og:title" content="给科技从业者的信息流：用 RSS 跟上行业节奏 | An Information Stream for Tech Professionals: Keep Up via RSS">
+  <meta property="og:description" content="科技从业者如何用 RSS 跟进技术动态：订阅 Hacker News、技术博客与开源项目，用摘要快速过滤行业信息。">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="给科技从业者的信息流：用 RSS 跟上行业节奏 | An Information Stream for Tech Professionals: Keep Up via RSS">
+  <meta name="twitter:description" content="科技从业者如何用 RSS 跟进技术动态：订阅 Hacker News、技术博客与开源项目，用摘要快速过滤行业信息。">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "给科技从业者的信息流：用 RSS 跟上行业节奏",
+  "description": "科技从业者如何用 RSS 跟进技术动态：订阅 Hacker News、技术博客与开源项目，用摘要快速过滤行业信息。",
+  "url": "https://tooapp.com/articles/rss-for-tech-professionals.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "zh-Hans",
+  "articleSection": "场景与人群",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #5E5CE6 8%, var(--surface));
+      border-left: 4px solid #5E5CE6;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Too Apps 首页">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+    </nav>
+    <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
+      <span class="lang-zh" aria-hidden="true">EN</span>
+      <span class="lang-en" aria-hidden="true">中文</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/" data-zh="首页" data-en="Home">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page" data-zh="给科技从业者的信息流：用 RSS 跟上行业节奏" data-en="An Information Stream for Tech Professionals: Keep Up via RSS">给科技从业者的信息流：用 RSS 跟上行业节奏</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow" data-zh="场景与人群 · 科技" data-en="Use Cases · Tech">场景与人群 · 科技</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span data-zh="给科技从业者的信息流：用 RSS 跟上行业节奏" data-en="An Information Stream for Tech Professionals: Keep Up via RSS">给科技从业者的信息流：用 RSS 跟上行业节奏</span>
+    </h1>
+    <p class="article-hero-summary" data-zh="技术、产品、开源动态变化太快，靠零散刷根本跟不上。一套订阅流，每天十分钟掌握要害。" data-en="Tech, product and open-source move too fast to track by random scrolling. One subscription feed keeps you current in ten minutes a day.">技术、产品、开源动态变化太快，靠零散刷根本跟不上。一套订阅流，每天十分钟掌握要害。</p>
+    <p class="article-meta" data-zh="作者：oBlank · 2026年12月" data-en="By Yuhao Deng · December 2026">作者：oBlank · 2026年12月</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了</p>
+        <p class="app-callout-desc" data-zh="知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。" data-en="知了 is a smart RSS reader with AI summaries that helps you absorb what matters. For iPhone, iPad and Mac.">知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载知了">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="免费下载" data-en="Free Download">免费下载</span>
+          </a>
+          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p data-zh="技术圈的信息特点是「快、碎、杂」——新框架、新版本、行业并购，一天不跟进就可能错过关键变化。靠社交平台零散刷，既费时又容易漏。" data-en="Tech information is fast, fragmented and noisy — new frameworks, releases, acquisitions. Miss a day and you might miss a key shift. Random scrolling on social platforms is both time-consuming and leaky.">技术圈的信息特点是「快、碎、杂」——新框架、新版本、行业并购，一天不跟进就可能错过关键变化。靠社交平台零散刷，既费时又容易漏。</p>
+
+      <p data-zh="RSS 把散落各处的技术来源收进一个列表，让你用最小的成本保持行业敏感度。" data-en="RSS pulls scattered tech sources into one list, keeping you industry-aware at minimal cost.">RSS 把散落各处的技术来源收进一个列表，让你用最小的成本保持行业敏感度。</p>
+
+      <h2 data-zh="订阅高质量技术来源" data-en="Subscribe to high-quality tech sources">订阅高质量技术来源</h2>
+
+      <p data-zh="把 Hacker News、你关注语言的官方博客、几个靠谱的工程团队博客加进来。质量优先于数量——十个精挑细选的来源，胜过三十个泛泛而谈的。" data-en="Add Hacker News, the official blogs of the languages you use and a few reliable engineering-team blogs. Quality over quantity — ten carefully chosen sources beat thirty generic ones.">把 Hacker News、你关注语言的官方博客、几个靠谱的工程团队博客加进来。质量优先于数量——十个精挑细选的来源，胜过三十个泛泛而谈的。</p>
+
+      <h2 data-zh="用摘要过滤「值得细看」的动态" data-en="Filter what&#x27;s worth a closer look with summaries">用摘要过滤「值得细看」的动态</h2>
+
+      <p data-zh="技术资讯大多是「知道就好」，少数才需要深读。用 AI 摘要先扫一遍，把时间留给真正需要动手研究的发布说明和技术深度文。" data-en="Most tech news is &quot;good to know&quot;; only a few need deep reading. Scan with AI summaries first, saving time for release notes and deep technical pieces that require hands-on study.">技术资讯大多是「知道就好」，少数才需要深读。用 AI 摘要先扫一遍，把时间留给真正需要动手研究的发布说明和技术深度文。</p>
+
+      <h2 data-zh="跟进开源项目与版本更新" data-en="Follow open-source projects and releases">跟进开源项目与版本更新</h2>
+
+      <p data-zh="用 RSS 订阅你依赖的开源项目的发布页，新版本、安全补丁和破坏性变更会第一时间出现。对所有切换更新鲜度的开发者，这是低成本高回报的习惯。" data-en="Subscribe to the release pages of open-source projects you depend on, so new versions, security patches and breaking changes surface immediately. For any developer tracking freshness, it&#x27;s a low-cost, high-return habit.">用 RSS 订阅你依赖的开源项目的发布页，新版本、安全补丁和破坏性变更会第一时间出现。对所有切换更新鲜度的开发者，这是低成本高回报的习惯。</p>
+
+      <div class="tip-box">
+        <p class="tip-label" data-zh="实战提示" data-en="Practical Tip">实战提示</p>
+        <p data-zh="给「必读」分组只留三五个来源：你所用技术的官方博客、一个行业资讯站、一两个深度技术博客。" data-en="Keep only three to five sources in your must-read group: the official blog of your core tech, one industry news site, and one or two deep technical blogs.">给「必读」分组只留三五个来源：你所用技术的官方博客、一个行业资讯站、一两个深度技术博客。</p>
+      </div>
+
+      <h2 data-zh="推荐工具：知了" data-en="Recommended Tool: 知了">推荐工具：知了</h2>
+
+      <p data-zh="想把上面的方法变成日常习惯？本文提到的思路，&lt;a href=&#x27;/apps/rss-reader.html&#x27;&gt;知了&lt;/a&gt; 都能帮你落地。" data-en="Want to turn these methods into a daily habit? &lt;a href=&#x27;/apps/rss-reader.html&#x27;&gt;知了&lt;/a&gt; helps you put them to work.">想把上面的方法变成日常习惯？本文提到的思路，<a href='/apps/rss-reader.html'>知了</a> 都能帮你落地。</p>
+
+      <ul>
+        <li data-zh="&lt;strong&gt;AI 文章摘要：&lt;/strong&gt;一键生成要点，先判断是否值得深读，再决定投入多少时间。" data-en="&lt;strong&gt;AI article summaries:&lt;/strong&gt; generate the key points in one tap and decide what is worth reading deeply."><strong>AI 文章摘要：</strong>一键生成要点，先判断是否值得深读，再决定投入多少时间。</li>
+        <li data-zh="&lt;strong&gt;全平台 RSS 支持：&lt;/strong&gt;兼容 RSS 2.0、Atom 与主流平台，博客、新闻、播客一网打尽。" data-en="&lt;strong&gt;Universal RSS support:&lt;/strong&gt; works with RSS 2.0, Atom and the sources you already follow — blogs, news and podcasts."><strong>全平台 RSS 支持：</strong>兼容 RSS 2.0、Atom 与主流平台，博客、新闻、播客一网打尽。</li>
+        <li data-zh="&lt;strong&gt;沉浸式阅读与离线缓存：&lt;/strong&gt;纯净排版去广告，刷新即自动缓存，飞行模式也能读。" data-en="&lt;strong&gt;Immersive reading with offline cache:&lt;/strong&gt; clean typography without ads, cached automatically so you can read in airplane mode."><strong>沉浸式阅读与离线缓存：</strong>纯净排版去广告，刷新即自动缓存，飞行模式也能读。</li>
+        <li data-zh="&lt;strong&gt;多端同步：&lt;/strong&gt;订阅源、已读状态与收藏在 iPhone、iPad、Mac 之间无缝同步。" data-en="&lt;strong&gt;Multi-device sync:&lt;/strong&gt; feeds, read status and favourites stay in sync across iPhone, iPad and Mac."><strong>多端同步：</strong>订阅源、已读状态与收藏在 iPhone、iPad、Mac 之间无缝同步。</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了</p>
+        <p class="app-callout-desc" data-zh="免费下载知了，让阅读重新变得专注而高效。" data-en="Download 知了 for free and make reading focused and efficient again.">免费下载知了，让阅读重新变得专注而高效。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载知了">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="在 App Store 下载" data-en="Download on App Store">在 App Store 下载</span>
+          </a>
+          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+
+      <p data-zh="保持技术敏感度，靠的不是刷得更勤，而是订阅得更准、过滤得更快。" data-en="Staying technically sharp isn&#x27;t about scrolling more, but subscribing more precisely and filtering faster.">保持技术敏感度，靠的不是刷得更勤，而是订阅得更准、过滤得更快。</p>
+
+      <p data-zh="用知了搭起你的技术信息流，让行业动态每天主动找上门。" data-en="Build your tech feed with 知了, so industry news comes to you each day.">用知了搭起你的技术信息流，让行业动态每天主动找上门。</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo" aria-label="Too Apps 首页">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline" data-zh="独立开发 · 用心打磨" data-en="Indie crafted · Made with care">独立开发 · 用心打磨</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+      <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+    </nav>
+    <p class="footer-legal">
+      <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

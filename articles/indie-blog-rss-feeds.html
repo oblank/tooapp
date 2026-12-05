@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>独立博客的黄金时代：用 RSS 找回真实的声音 | The Golden Age of Indie Blogs: Find Real Voices via RSS</title>
+  <meta name="description" content="如何用 RSS 发现与订阅独立博客：找回个人写作的真实声音，建立不被算法左右的阅读来源。 | How to discover and subscribe to indie blogs with RSS: recover the real voice of personal writing and build sources not ruled by algorithms.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/articles/indie-blog-rss-feeds.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/indie-blog-rss-feeds.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/indie-blog-rss-feeds.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/indie-blog-rss-feeds.html">
+  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/articles/indie-blog-rss-feeds.html">
+  <meta property="og:title" content="独立博客的黄金时代：用 RSS 找回真实的声音 | The Golden Age of Indie Blogs: Find Real Voices via RSS">
+  <meta property="og:description" content="如何用 RSS 发现与订阅独立博客：找回个人写作的真实声音，建立不被算法左右的阅读来源。">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="独立博客的黄金时代：用 RSS 找回真实的声音 | The Golden Age of Indie Blogs: Find Real Voices via RSS">
+  <meta name="twitter:description" content="如何用 RSS 发现与订阅独立博客：找回个人写作的真实声音，建立不被算法左右的阅读来源。">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "独立博客的黄金时代：用 RSS 找回真实的声音",
+  "description": "如何用 RSS 发现与订阅独立博客：找回个人写作的真实声音，建立不被算法左右的阅读来源。",
+  "url": "https://tooapp.com/articles/indie-blog-rss-feeds.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "zh-Hans",
+  "articleSection": "订阅源指南",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #5E5CE6 8%, var(--surface));
+      border-left: 4px solid #5E5CE6;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Too Apps 首页">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+    </nav>
+    <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
+      <span class="lang-zh" aria-hidden="true">EN</span>
+      <span class="lang-en" aria-hidden="true">中文</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/" data-zh="首页" data-en="Home">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page" data-zh="独立博客的黄金时代：用 RSS 找回真实的声音" data-en="The Golden Age of Indie Blogs: Find Real Voices via RSS">独立博客的黄金时代：用 RSS 找回真实的声音</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow" data-zh="订阅源指南 · 独立博客" data-en="Feeds · Indie Blogs">订阅源指南 · 独立博客</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span data-zh="独立博客的黄金时代：用 RSS 找回真实的声音" data-en="The Golden Age of Indie Blogs: Find Real Voices via RSS">独立博客的黄金时代：用 RSS 找回真实的声音</span>
+    </h1>
+    <p class="article-hero-summary" data-zh="算法推荐让你只看得到热门。RSS 让你重新订阅那些真正在认真写字的个人博客。" data-en="Algorithms show you only what&#x27;s popular. RSS lets you resubscribe to the personal blogs that are actually written with care.">算法推荐让你只看得到热门。RSS 让你重新订阅那些真正在认真写字的个人博客。</p>
+    <p class="article-meta" data-zh="作者：oBlank · 2026年12月" data-en="By Yuhao Deng · December 2026">作者：oBlank · 2026年12月</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了</p>
+        <p class="app-callout-desc" data-zh="知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。" data-en="知了 is a smart RSS reader with AI summaries that helps you absorb what matters. For iPhone, iPad and Mac.">知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载知了">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="免费下载" data-en="Free Download">免费下载</span>
+          </a>
+          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p data-zh="在算法主导的今天，最动人的文字往往来自个人博客——那些不为流量、只为表达而写的人。" data-en="In an algorithm-driven age, the most moving writing often comes from personal blogs — people writing to express, not for traffic.">在算法主导的今天，最动人的文字往往来自个人博客——那些不为流量、只为表达而写的人。</p>
+
+      <p data-zh="RSS 让你绕开推荐流，直接订阅这些作者，读到的是完整、真实、未经筛选的内容。" data-en="RSS lets you bypass the recommendation stream and subscribe to these authors directly, reading complete, real, unfiltered work.">RSS 让你绕开推荐流，直接订阅这些作者，读到的是完整、真实、未经筛选的内容。</p>
+
+      <h2 data-zh="从哪里发现独立博客" data-en="Where to discover indie blogs">从哪里发现独立博客</h2>
+
+      <p data-zh="技术社区、个人网站的友情链接、博客聚合榜单，都是发现独立博客的好去处。遇到喜欢的，第一时间找它的 RSS 订阅。" data-en="Tech communities, the blogrolls on personal sites and curated blog lists are great places to discover indie blogs. When you find one you like, grab its RSS feed right away.">技术社区、个人网站的友情链接、博客聚合榜单，都是发现独立博客的好去处。遇到喜欢的，第一时间找它的 RSS 订阅。</p>
+
+      <h2 data-zh="为「慢内容」留出空间" data-en="Make room for slow content">为「慢内容」留出空间</h2>
+
+      <p data-zh="独立博客更新慢，但每篇往往更完整。把它们单独成组，不急着一篇篇追，而是攒着有空时慢慢读。" data-en="Indie blogs update slowly, but each post is often more complete. Keep them in their own group and read them slowly when you have time, rather than chasing post by post.">独立博客更新慢，但每篇往往更完整。把它们单独成组，不急着一篇篇追，而是攒着有空时慢慢读。</p>
+
+      <h2 data-zh="长期跟踪喜欢的作者" data-en="Track favourite authors long-term">长期跟踪喜欢的作者</h2>
+
+      <p data-zh="好的作者值得长期跟踪。用订阅保留一条与作者持续连接的线，看着一个人的思考逐年展开。" data-en="Good authors deserve long-term following. A subscription keeps a continuous thread to them, letting you watch a person&#x27;s thinking unfold year by year.">好的作者值得长期跟踪。用订阅保留一条与作者持续连接的线，看着一个人的思考逐年展开。</p>
+
+      <div class="tip-box">
+        <p class="tip-label" data-zh="实战提示" data-en="Practical Tip">实战提示</p>
+        <p data-zh="把「发现新博客」当成一种日常：每周花十分钟，看看有没有新的独立写作者值得订阅。" data-en="Treat &quot;discovering new blogs&quot; as a routine: spend ten minutes a week seeing whether any new indie writers are worth subscribing to.">把「发现新博客」当成一种日常：每周花十分钟，看看有没有新的独立写作者值得订阅。</p>
+      </div>
+
+      <h2 data-zh="推荐工具：知了" data-en="Recommended Tool: 知了">推荐工具：知了</h2>
+
+      <p data-zh="想把上面的方法变成日常习惯？本文提到的思路，&lt;a href=&#x27;/apps/rss-reader.html&#x27;&gt;知了&lt;/a&gt; 都能帮你落地。" data-en="Want to turn these methods into a daily habit? &lt;a href=&#x27;/apps/rss-reader.html&#x27;&gt;知了&lt;/a&gt; helps you put them to work.">想把上面的方法变成日常习惯？本文提到的思路，<a href='/apps/rss-reader.html'>知了</a> 都能帮你落地。</p>
+
+      <ul>
+        <li data-zh="&lt;strong&gt;AI 文章摘要：&lt;/strong&gt;一键生成要点，先判断是否值得深读，再决定投入多少时间。" data-en="&lt;strong&gt;AI article summaries:&lt;/strong&gt; generate the key points in one tap and decide what is worth reading deeply."><strong>AI 文章摘要：</strong>一键生成要点，先判断是否值得深读，再决定投入多少时间。</li>
+        <li data-zh="&lt;strong&gt;全平台 RSS 支持：&lt;/strong&gt;兼容 RSS 2.0、Atom 与主流平台，博客、新闻、播客一网打尽。" data-en="&lt;strong&gt;Universal RSS support:&lt;/strong&gt; works with RSS 2.0, Atom and the sources you already follow — blogs, news and podcasts."><strong>全平台 RSS 支持：</strong>兼容 RSS 2.0、Atom 与主流平台，博客、新闻、播客一网打尽。</li>
+        <li data-zh="&lt;strong&gt;沉浸式阅读与离线缓存：&lt;/strong&gt;纯净排版去广告，刷新即自动缓存，飞行模式也能读。" data-en="&lt;strong&gt;Immersive reading with offline cache:&lt;/strong&gt; clean typography without ads, cached automatically so you can read in airplane mode."><strong>沉浸式阅读与离线缓存：</strong>纯净排版去广告，刷新即自动缓存，飞行模式也能读。</li>
+        <li data-zh="&lt;strong&gt;多端同步：&lt;/strong&gt;订阅源、已读状态与收藏在 iPhone、iPad、Mac 之间无缝同步。" data-en="&lt;strong&gt;Multi-device sync:&lt;/strong&gt; feeds, read status and favourites stay in sync across iPhone, iPad and Mac."><strong>多端同步：</strong>订阅源、已读状态与收藏在 iPhone、iPad、Mac 之间无缝同步。</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了</p>
+        <p class="app-callout-desc" data-zh="免费下载知了，让阅读重新变得专注而高效。" data-en="Download 知了 for free and make reading focused and efficient again.">免费下载知了，让阅读重新变得专注而高效。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载知了">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="在 App Store 下载" data-en="Download on App Store">在 App Store 下载</span>
+          </a>
+          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+
+      <p data-zh="算法给你热度，订阅给你温度。" data-en="Algorithms give you heat; subscriptions give you warmth.">算法给你热度，订阅给你温度。</p>
+
+      <p data-zh="用知了重新订阅那些认真写字的人，把真实的声音请回你的阅读里。" data-en="Use 知了 to resubscribe to people who write with care and bring real voices back into your reading.">用知了重新订阅那些认真写字的人，把真实的声音请回你的阅读里。</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo" aria-label="Too Apps 首页">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline" data-zh="独立开发 · 用心打磨" data-en="Indie crafted · Made with care">独立开发 · 用心打磨</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+      <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+    </nav>
+    <p class="footer-legal">
+      <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

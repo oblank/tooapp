@@ -156,6 +156,7 @@ ATTR_EXACT = {
     "面包屑导航": "Breadcrumb",
     "Too Apps 首页": "Too Apps home",
     "麻将文章 · Mahjong Articles": "Mahjong Articles",
+    "文章 · Articles": "Articles",
 }
 
 ATTR_PATTERNS = [

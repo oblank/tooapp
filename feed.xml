@@ -1,12 +1,362 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>麻将文章 · Mahjong Articles — Too Apps</title>
+    <title>文章 · Articles — Too Apps</title>
     <link>https://tooapp.com/articles/</link>
-    <description>中英双语麻将文章：规则、地方玩法、番种算分、策略技巧与 AI 教学。Bilingual mahjong articles on rules, variants, scoring, strategy and AI.</description>
+    <description>中英双语文章：知了 RSS 阅读器的功能、场景与订阅指南，以及麻将规则与策略。Bilingual articles on the 知了 RSS reader and mahjong.</description>
     <language>zh-cn</language>
     <atom:link href="https://tooapp.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 15 Nov 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>什么是 RSS 阅读器？信息爆炸时代为什么更需要它</title>
+      <link>https://tooapp.com/articles/what-is-rss-reader.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-is-rss-reader.html</guid>
+      <description>RSS 阅读器让你把想看的网站「订阅」到一个 App 里，不再靠算法推荐喂给你。本文讲清它是什么、怎么工作。 — An RSS reader lets you subscribe to the sites you trust and read them in one app — no algorithm in between. Here is what it is and how it works.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>2026 年，为什么还值得用 RSS 阅读器</title>
+      <link>https://tooapp.com/articles/why-use-rss-reader-2026.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/why-use-rss-reader-2026.html</guid>
+      <description>算法越推越窄、平台说关就关，RSS 这个「老技术」反而解决了新问题。 — Algorithms narrow your view and platforms come and go — the &quot;old&quot; RSS technology solves very modern problems.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>RSS vs 社交媒体算法：谁在决定你读什么</title>
+      <link>https://tooapp.com/articles/rss-vs-social-algorithm.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-vs-social-algorithm.html</guid>
+      <description>同一个世界，两种信息逻辑：一种让你停留更久，一种让你读得更少但更准。 — One world, two logics: one keeps you scrolling longer, the other helps you read less but better.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>如何添加第一个订阅源：手把手新手教程</title>
+      <link>https://tooapp.com/articles/how-to-add-first-feed.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/how-to-add-first-feed.html</guid>
+      <description>从找到 RSS 地址，到在知了里完成订阅，全程不到两分钟。 — From finding a feed URL to subscribing in 知了 — the whole thing takes under two minutes.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 OPML 一键迁移：从 Feedly、Inoreader 搬家到知了</title>
+      <link>https://tooapp.com/articles/import-opml-migrate-feeds.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/import-opml-migrate-feeds.html</guid>
+      <description>换阅读器最怕重新添加几十个源。OPML 导出让迁移变成一次复制粘贴。 — The worst part of switching readers is re-adding dozens of feeds. OPML import turns migration into a copy-paste.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>RSS 入门完全指南：从零到每天高效阅读</title>
+      <link>https://tooapp.com/articles/rss-for-beginners-guide.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-beginners-guide.html</guid>
+      <description>一篇讲透 RSS 的核心概念、使用流程与进阶技巧，读完就能自己搭起信息流。 — Everything you need about RSS — concepts, workflow and advanced tips — so you can build your own feed after reading.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>如何挑选一款 RSS 阅读器：五个关键标准</title>
+      <link>https://tooapp.com/articles/how-to-choose-rss-reader.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/how-to-choose-rss-reader.html</guid>
+      <description>市面阅读器很多，挑的时候盯住这五个标准，就不会买错。 — There are many readers out there — judge them by these five criteria and you won&#x27;t pick wrong.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>AI 文章摘要有何用？让阅读先筛选再深读</title>
+      <link>https://tooapp.com/articles/ai-article-summary.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/ai-article-summary.html</guid>
+      <description>订阅越多，越读不完。AI 摘要先给你要点，几秒判断这篇值不值得花时间。 — The more you subscribe to, the less you finish. AI summaries give you the gist first, so you can judge in seconds whether a piece deserves your time.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>全文搜索：找回你记得读过、却找不到的那一篇</title>
+      <link>https://tooapp.com/articles/full-text-search.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/full-text-search.html</guid>
+      <description>「我记得在哪看过」——全文搜索让你在所有缓存文章里关键字一搜即达。 — &quot;I know I read it somewhere&quot; — full-text search finds any cached article by keyword, instantly.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>沉浸式阅读模式：还你一页干净的文章</title>
+      <link>https://tooapp.com/articles/immersive-reading-mode.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/immersive-reading-mode.html</guid>
+      <description>去掉广告、弹窗和杂乱排版，只留下正文——沉浸模式让注意力回到内容本身。 — Strip ads, pop-ups and clutter and leave only the text — immersive mode returns attention to the content.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>订阅源分组管理：把信息过载切成小份</title>
+      <link>https://tooapp.com/articles/feed-grouping.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/feed-grouping.html</guid>
+      <description>几十个源不分家，翻起来就是一团乱。分组让你按心情和场景切换阅读频道。 — Dozens of ungrouped feeds turn into a mess. Grouping lets you switch reading channels by mood and context.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>智能推送通知：重要的事，第一时间知道</title>
+      <link>https://tooapp.com/articles/smart-push-notifications.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/smart-push-notifications.html</guid>
+      <description>不是每条更新都值得打扰。只给你真正在意的源开通知，其余安静等待。 — Not every update deserves a buzz. Turn on notifications only for the sources you truly care about; let the rest wait quietly.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>离线缓存阅读：飞行模式下也能畅读</title>
+      <link>https://tooapp.com/articles/offline-cache-reading.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/offline-cache-reading.html</guid>
+      <description>刷新时自动存下全文，没信号的飞机、地铁、电梯里照样能读完文章。 — Full text is cached automatically on refresh, so you can finish articles on planes, subways and in lifts with no signal.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>深色模式与夜间阅读：给眼睛留一份温柔</title>
+      <link>https://tooapp.com/articles/dark-mode-reading.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/dark-mode-reading.html</guid>
+      <description>深夜读文章，白底黑字刺眼又伤神。深色模式让夜间阅读安静下来。 — White background and black text glare at night. Dark mode makes late reading calm.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>字体与排版设置：把阅读界面调成最舒服的样子</title>
+      <link>https://tooapp.com/articles/reading-font-and-layout.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/reading-font-and-layout.html</guid>
+      <description>字号、行距、字体、边距——每一处都影响你能读多久。花两分钟调好，受益一整年。 — Font size, line spacing, typeface, margins — each affects how long you can read. Spend two minutes tuning and benefit all year.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>信息过载自救指南：把「读不完」变成「读得完」</title>
+      <link>https://tooapp.com/articles/information-overload-self-rescue.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/information-overload-self-rescue.html</guid>
+      <description>每天被信息追着跑、又觉得什么也没抓住？先理解过载的成因，再用几个具体方法自救。 — Chased by information every day yet feeling you&#x27;ve caught nothing? Understand the cause of overload, then apply a few concrete fixes.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>数字极简主义：只留真正值得的信息流</title>
+      <link>https://tooapp.com/articles/digital-minimalism-feeds.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/digital-minimalism-feeds.html</guid>
+      <description>数字极简不是清空一切，而是把有限的注意力，只投给真正有价值的来源。 — Digital minimalism isn&#x27;t emptying everything — it&#x27;s investing limited attention only in sources that truly earn it.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>打造属于你的个人信息流：不再被算法安排</title>
+      <link>https://tooapp.com/articles/build-personal-news-feed.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/build-personal-news-feed.html</guid>
+      <description>与其在别人设计的信息流里漂流，不如亲手搭一条只属于你的。三步就能起步。 — Rather than drifting in someone else&#x27;s feed, hand-build one that&#x27;s yours alone. Three steps get you started.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>高效阅读者的每日流程：15 分钟掌握一天要闻</title>
+      <link>https://tooapp.com/articles/daily-reading-routine.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/daily-reading-routine.html</guid>
+      <description>不用读完全部，也能不错过重点。一套可复制的每日阅读流程，照着做就行。 — You don&#x27;t have to read everything to miss nothing important. Here&#x27;s a repeatable daily reading routine you can just follow.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>快速筛选阅读法：先分流，再深读</title>
+      <link>https://tooapp.com/articles/speed-reading-triage.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/speed-reading-triage.html</guid>
+      <description>读得快不等于读得值。真正省时间的，是快速判断哪篇不值得读。 — Reading fast isn&#x27;t the same as reading well. What really saves time is judging quickly what not to read.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>收藏与知识管理：让读过的内容真的变成你的</title>
+      <link>https://tooapp.com/articles/save-and-organize-articles.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/save-and-organize-articles.html</guid>
+      <description>读过就忘，等于没读。收藏 + 搜索，把每一次阅读沉淀成可复用的素材。 — Read and forgotten is as good as not read. Bookmarks plus search sediment every reading into reusable material.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>稍后读习惯怎么养成：别让收藏夹变成坟场</title>
+      <link>https://tooapp.com/articles/read-later-habit.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/read-later-habit.html</guid>
+      <description>「稍后读」最大的敌人是「永不读」。三个做法，让你的收藏真正被读掉。 — The worst enemy of &quot;read later&quot; is &quot;never.&quot; Three practices ensure what you save actually gets read.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 RSS 减少刷手机时间：把注意力还给自己</title>
+      <link>https://tooapp.com/articles/reduce-phone-screen-time.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/reduce-phone-screen-time.html</guid>
+      <description>刷手机耗掉的时间，大多没留下什么。用订阅制阅读替代无目的滑动，效率完全不同。 — Most of the time lost to scrolling leaves nothing behind. Replacing aimless swiping with subscription-based reading changes everything.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给科技从业者的信息流：用 RSS 跟上行业节奏</title>
+      <link>https://tooapp.com/articles/rss-for-tech-professionals.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-tech-professionals.html</guid>
+      <description>技术、产品、开源动态变化太快，靠零散刷根本跟不上。一套订阅流，每天十分钟掌握要害。 — Tech, product and open-source move too fast to track by random scrolling. One subscription feed keeps you current in ten minutes a day.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给投资者与研究员的资讯聚合：不被情绪化的推送带偏</title>
+      <link>https://tooapp.com/articles/rss-for-investors.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-investors.html</guid>
+      <description>财经信息噪音大、情绪浓。用订阅制把一手来源聚起来，冷静地看数据，而非被标题牵着走。 — Financial news is noisy and emotional. Aggregate primary sources with subscriptions and read the data calmly, not the headlines.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给内容创作者的选题雷达：灵感不再靠碰运气</title>
+      <link>https://tooapp.com/articles/rss-for-content-creators.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-content-creators.html</guid>
+      <description>创作者最缺的不是工具，是持续的输入。用订阅流养一个随取随用的选题库。 — What creators lack most isn&#x27;t tools but steady input. A subscription feed grows a topic bank you can draw from anytime.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给学术研究者的论文追踪：第一时间掌握领域前沿</title>
+      <link>https://tooapp.com/articles/rss-for-academic-researchers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-academic-researchers.html</guid>
+      <description>新论文每天都在涌出，靠手动检索太慢。用期刊 RSS 加摘要，快速筛出与你相关的。 — New papers pour out daily and manual searching is too slow. Use journal RSS plus summaries to filter fast for what&#x27;s relevant.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 RSS 追播客：更新一集，立刻知道</title>
+      <link>https://tooapp.com/articles/rss-for-podcast-listeners.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-podcast-listeners.html</guid>
+      <description>播客本身就是 RSS 起家的。用阅读器统一管理订阅，新集发布不再靠平台通知。 — Podcasts began with RSS. Manage subscriptions in one reader and stop depending on a platform&#x27;s push.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给新闻迷的多源聚合：比算法更中立地看世界</title>
+      <link>https://tooapp.com/articles/rss-for-news-readers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-news-readers.html</guid>
+      <description>单一来源看世界，容易偏。多订阅几家不同立场的媒体，自己拼出完整图景。 — A single source skews your view. Subscribe to several outlets of different stripes and assemble the fuller picture yourself.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给产品经理的行业雷达：从信息里读出机会</title>
+      <link>https://tooapp.com/articles/rss-for-product-managers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-product-managers.html</guid>
+      <description>产品经理拼的是信息广度与判断。用订阅流把竞品、行业、用户声音都盯住。 — PMs compete on breadth of information and judgment. A subscription feed tracks competitors, industry and user voices.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给独立开发者的信息来源：一个人也要保持全景视野</title>
+      <link>https://tooapp.com/articles/rss-for-indie-developers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-indie-developers.html</guid>
+      <description>一个人做产品，没有团队替你收集信息。用订阅流补上「情报部门」。 — Solo product building has no team to gather intelligence. A subscription feed becomes your research department.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给学生的高效信息源：把碎片时间用在学习上</title>
+      <link>https://tooapp.com/articles/rss-for-students.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/rss-for-students.html</guid>
+      <description>学生党时间碎、预算有限。用免费订阅流，把通勤和课间变成持续的输入。 — Students have fragmented time and tight budgets. A free subscription feed turns commutes and breaks into steady input.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>值得订阅的技术博客：一份精选清单</title>
+      <link>https://tooapp.com/articles/best-tech-blogs-rss.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-tech-blogs-rss.html</guid>
+      <description>技术博客多如牛毛，值得长期读的却不多。这份清单帮你从「订阅什么」开始。 — Tech blogs are endless, but few are worth reading long-term. This list starts you off on what to subscribe to.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>财经资讯 RSS 订阅指南：过滤噪音，留下信号</title>
+      <link>https://tooapp.com/articles/finance-news-rss-feeds.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/finance-news-rss-feeds.html</guid>
+      <description>财经信息来源杂、更新密、情绪浓。用 RSS 订阅一手渠道，把噪音挡在门外。 — Financial news is scattered, dense and emotional. Subscribe to primary channels via RSS and keep the noise out.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>播客也能用 RSS：统一管理你听的节目</title>
+      <link>https://tooapp.com/articles/podcast-rss-guide.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/podcast-rss-guide.html</guid>
+      <description>播客本质就是带音频的 RSS。用一个阅读器把文字与播客来源统一收进来，不用再装一堆 App。 — A podcast is just RSS with audio. Pull text and podcast sources into one reader and stop installing a pile of apps.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>学术期刊的 RSS：让最新论文主动找到你</title>
+      <link>https://tooapp.com/articles/academic-journal-rss.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/academic-journal-rss.html</guid>
+      <description>不必每天刷数据库。订阅期刊与预印本的 RSS，新论文出来第一时间进入你的列表。 — You don&#x27;t need to browse databases daily. Subscribe to journals and preprint feeds and new papers land in your list the moment they appear.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>独立博客的黄金时代：用 RSS 找回真实的声音</title>
+      <link>https://tooapp.com/articles/indie-blog-rss-feeds.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/indie-blog-rss-feeds.html</guid>
+      <description>算法推荐让你只看得到热门。RSS 让你重新订阅那些真正在认真写字的个人博客。 — Algorithms show you only what&#x27;s popular. RSS lets you resubscribe to the personal blogs that are actually written with care.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>设计与产品灵感的 RSS 订阅指南</title>
+      <link>https://tooapp.com/articles/design-product-rss-feeds.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/design-product-rss-feeds.html</guid>
+      <description>灵感不靠临场刷。订阅设计媒体、产品博客与作品集更新，让好案例持续流到你面前。 — Inspiration shouldn&#x27;t rely on scrolling on demand. Subscribe to design media, product blogs and portfolio updates so good work keeps flowing to you.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>新闻 RSS 订阅指南：跳出「信息茧房」</title>
+      <link>https://tooapp.com/articles/news-rss-feeds-guide.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/news-rss-feeds-guide.html</guid>
+      <description>算法只推你爱看的。用 RSS 主动订阅多元信源，把判断权重新拿回自己手里。 — Algorithms feed you only what you like. Subscribe to diverse sources via RSS and take judgement back into your own hands.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 RSS 跟踪网站更新：让「变化」主动通知你</title>
+      <link>https://tooapp.com/articles/track-website-updates-rss.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/track-website-updates-rss.html</guid>
+      <description>不只是博客，任何会更新的页面都能用 RSS 跟踪：职位、价格、公告、库存，变化即通知。 — Not just blogs — any page that updates can be tracked with RSS: jobs, prices, announcements, stock, notified on change.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>多端同步：让阅读在任何设备上无缝续接</title>
+      <link>https://tooapp.com/articles/sync-across-devices.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/sync-across-devices.html</guid>
+      <description>手机上读一半，Mac 上接着读。订阅、已读、收藏全部同步，阅读状态不再断片。 — Read half on your phone, continue on your Mac. Subscriptions, read status and favourites all sync, so reading never breaks.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>iPad 与 Mac 上的阅读：大屏带来的专注体验</title>
+      <link>https://tooapp.com/articles/ipad-mac-reading.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/ipad-mac-reading.html</guid>
+      <description>长文、研报、深度文章，在大屏上读起来更从容。知了为 iPad 与 Mac 提供了完整的桌面级体验。 — Long reads, reports and deep articles are calmer on a large screen. 知了 offers a full desktop-class experience on iPad and Mac.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>通勤路上的离线阅读：没网也能读</title>
+      <link>https://tooapp.com/articles/offline-commute-reading.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/offline-commute-reading.html</guid>
+      <description>地铁、飞机、电梯里没信号？知了自动缓存内容，刷新即存，离线状态照样从容阅读。 — No signal on the subway, plane or elevator? 知了 caches content automatically on refresh, so you read calmly offline.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>依托 iCloud 的同步：苹果生态里的顺畅体验</title>
+      <link>https://tooapp.com/articles/icloud-sync-reading.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/icloud-sync-reading.html</guid>
+      <description>在苹果设备之间，订阅与阅读状态的同步可以像系统功能一样自然，几乎无感。 — Across Apple devices, syncing subscriptions and reading state can feel as natural and invisible as a system feature.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>为苹果生态而生的阅读器：知了的产品理念</title>
+      <link>https://tooapp.com/articles/apple-ecosystem-reading.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/apple-ecosystem-reading.html</guid>
+      <description>从 iPhone 到 Mac，知了不是「移植」过来的，而是为苹果生态原生打造的阅读器。 — From iPhone to Mac, 知了 isn&#x27;t ported over — it&#x27;s a reader built natively for the Apple ecosystem.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>知了 vs Feedly：中文用户该如何选择</title>
+      <link>https://tooapp.com/articles/zhile-vs-feedly.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/zhile-vs-feedly.html</guid>
+      <description>Feedly 功能强大但偏重网页端与团队场景，知了更专注于单一用户的高效阅读，且为中文体验优化。 — Feedly is powerful but leans toward web and team use; 知了 focuses on the individual&#x27;s efficient reading, optimised for Chinese.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>知了 vs Inoreader：功能派与体验派之争</title>
+      <link>https://tooapp.com/articles/zhile-vs-inoreader.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/zhile-vs-inoreader.html</guid>
+      <description>Inoreader 以规则与自动化见长，是企业级信息流的利器；知了走精简路线，专注阅读本身。 — Inoreader excels at rules and automation, a boon for enterprise streams; 知了 takes a lean route focused on reading itself.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>知了 vs Reeder：两款苹果阅读器的取舍</title>
+      <link>https://tooapp.com/articles/zhile-vs-reeder.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/zhile-vs-reeder.html</guid>
+      <description>Reeder 以极致的界面质感著称；知了在精致之余，更强调中文排版与 AI 摘要辅助。 — Reeder is famed for refined interface craft; 知了, while polished, emphasises Chinese typography and AI-summary assistance.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>免费还是付费：RSS 阅读器该怎么选</title>
+      <link>https://tooapp.com/articles/free-vs-premium-rss.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/free-vs-premium-rss.html</guid>
+      <description>工具的选择不该只看价格，而要看它每天为你省下的时间值多少。 — Choosing a tool shouldn&#x27;t hinge on price alone, but on how much time it saves you each day.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>iOS 上最好的 RSS 阅读器：一份选择指南</title>
+      <link>https://tooapp.com/articles/best-rss-reader-ios.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-rss-reader-ios.html</guid>
+      <description>「最好」没有唯一答案，但有一套判断标准。按这些标准，你能快速找到最适合自己的那一款。 — &quot;Best&quot; has no single answer, but there&#x27;s a set of criteria. By them, you can quickly find the one that suits you.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>新手如何学打麻将：从零开始的完整路线</title>
       <link>https://tooapp.com/articles/how-to-learn-mahjong-beginner-guide.html</link>

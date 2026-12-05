@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>如何添加第一个订阅源：手把手新手教程 | How to Add Your First Feed: A Hands-On Beginner Tutorial</title>
+  <meta name="description" content="RSS 订阅新手教程：如何找到网站的 RSS 地址、如何添加到阅读器、常见问题与排查方法。 | A beginner&#x27;s guide to RSS: finding a site&#x27;s feed URL, adding it to your reader, and fixing common problems.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/articles/how-to-add-first-feed.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/how-to-add-first-feed.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/how-to-add-first-feed.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/how-to-add-first-feed.html">
+  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/articles/how-to-add-first-feed.html">
+  <meta property="og:title" content="如何添加第一个订阅源：手把手新手教程 | How to Add Your First Feed: A Hands-On Beginner Tutorial">
+  <meta property="og:description" content="RSS 订阅新手教程：如何找到网站的 RSS 地址、如何添加到阅读器、常见问题与排查方法。">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="如何添加第一个订阅源：手把手新手教程 | How to Add Your First Feed: A Hands-On Beginner Tutorial">
+  <meta name="twitter:description" content="RSS 订阅新手教程：如何找到网站的 RSS 地址、如何添加到阅读器、常见问题与排查方法。">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "如何添加第一个订阅源：手把手新手教程",
+  "description": "RSS 订阅新手教程：如何找到网站的 RSS 地址、如何添加到阅读器、常见问题与排查方法。",
+  "url": "https://tooapp.com/articles/how-to-add-first-feed.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "zh-Hans",
+  "articleSection": "入门与基础",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #5E5CE6 8%, var(--surface));
+      border-left: 4px solid #5E5CE6;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Too Apps 首页">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+    </nav>
+    <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
+      <span class="lang-zh" aria-hidden="true">EN</span>
+      <span class="lang-en" aria-hidden="true">中文</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/" data-zh="首页" data-en="Home">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page" data-zh="如何添加第一个订阅源：手把手新手教程" data-en="How to Add Your First Feed: A Hands-On Beginner Tutorial">如何添加第一个订阅源：手把手新手教程</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow" data-zh="入门与基础 · 教程" data-en="Getting Started · Tutorial">入门与基础 · 教程</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span data-zh="如何添加第一个订阅源：手把手新手教程" data-en="How to Add Your First Feed: A Hands-On Beginner Tutorial">如何添加第一个订阅源：手把手新手教程</span>
+    </h1>
+    <p class="article-hero-summary" data-zh="从找到 RSS 地址，到在知了里完成订阅，全程不到两分钟。" data-en="From finding a feed URL to subscribing in 知了 — the whole thing takes under two minutes.">从找到 RSS 地址，到在知了里完成订阅，全程不到两分钟。</p>
+    <p class="article-meta" data-zh="作者：oBlank · 2026年12月" data-en="By Yuhao Deng · December 2026">作者：oBlank · 2026年12月</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了</p>
+        <p class="app-callout-desc" data-zh="知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。" data-en="知了 is a smart RSS reader with AI summaries that helps you absorb what matters. For iPhone, iPad and Mac.">知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载知了">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="免费下载" data-en="Free Download">免费下载</span>
+          </a>
+          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p data-zh="第一次用 RSS 阅读器，最容易卡在「订阅源地址去哪找」。其实只要知道几个小技巧，任何支持 RSS 的网站都能在几秒内订阅上。" data-en="The first hurdle with an RSS reader is usually &quot;where do I find the feed URL&quot;. With a couple of tricks, you can subscribe to any RSS-capable site in seconds.">第一次用 RSS 阅读器，最容易卡在「订阅源地址去哪找」。其实只要知道几个小技巧，任何支持 RSS 的网站都能在几秒内订阅上。</p>
+
+      <p data-zh="本文以知了为例，带你走完「找到地址 → 添加订阅 → 验证成功」的完整流程。" data-en="Using 知了 as the example, this guide walks you through the full flow: find the URL, add the feed, confirm it works.">本文以知了为例，带你走完「找到地址 → 添加订阅 → 验证成功」的完整流程。</p>
+
+      <h2 data-zh="第一步：找到网站的 RSS 地址" data-en="Step 1: Find the site&#x27;s feed URL">第一步：找到网站的 RSS 地址</h2>
+
+      <p data-zh="多数博客和媒体在页脚或侧栏放一个橙色的 RSS 图标，点进去就是订阅地址。如果找不到图标，可以把网站域名后直接加上常见的路径试试，比如 /feed 或 /rss。" data-en="Most blogs and media sites place an orange RSS icon in the footer or sidebar — click it to reach the feed URL. If there&#x27;s no icon, try appending common paths such as /feed or /rss to the domain.">多数博客和媒体在页脚或侧栏放一个橙色的 RSS 图标，点进去就是订阅地址。如果找不到图标，可以把网站域名后直接加上常见的路径试试，比如 /feed 或 /rss。</p>
+
+      <p data-zh="更省事的办法：很多阅读器（包括知了）支持直接粘贴网站首页地址，它会自动探测是否存在 RSS 源。" data-en="An easier route: many readers (including 知了) let you paste the site&#x27;s homepage and auto-detect whether an RSS feed exists.">更省事的办法：很多阅读器（包括知了）支持直接粘贴网站首页地址，它会自动探测是否存在 RSS 源。</p>
+
+      <h2 data-zh="第二步：在知了里添加订阅" data-en="Step 2: Add the feed in 知了">第二步：在知了里添加订阅</h2>
+
+      <p data-zh="打开知了，进入订阅管理，选择添加订阅，把地址粘贴进去确认即可。添加成功后，该来源的最新文章会立刻出现在你的列表中。" data-en="Open 知了, go to feed management, choose to add a feed, and paste the address. Once added, the source&#x27;s latest articles appear in your list immediately.">打开知了，进入订阅管理，选择添加订阅，把地址粘贴进去确认即可。添加成功后，该来源的最新文章会立刻出现在你的列表中。</p>
+
+      <p data-zh="建议顺手给它选一个分组（比如「科技」「财经」），来源一多，分组就是你能保持清爽的关键。" data-en="Group it as you add it (say, &quot;Tech&quot; or &quot;Finance&quot;) — once you have many sources, grouping is the key to staying tidy.">建议顺手给它选一个分组（比如「科技」「财经」），来源一多，分组就是你能保持清爽的关键。</p>
+
+      <h2 data-zh="第三步：验证并排查" data-en="Step 3: Verify and troubleshoot">第三步：验证并排查</h2>
+
+      <p data-zh="如果添加后没有文章，先确认地址是否正确、是否需要加 http。有些网站只提供 Atom 格式，知了同样支持。少数站点关闭了 RSS，那就没法订阅。" data-en="If no articles show up, first check that the URL is correct and complete. Some sites only offer Atom, which 知了 also supports. A few sites have disabled RSS entirely, which you can&#x27;t subscribe to.">如果添加后没有文章，先确认地址是否正确、是否需要加 http。有些网站只提供 Atom 格式，知了同样支持。少数站点关闭了 RSS，那就没法订阅。</p>
+
+      <div class="tip-box">
+        <p class="tip-label" data-zh="实战提示" data-en="Practical Tip">实战提示</p>
+        <p data-zh="把你常看的媒体、博客、播客各订阅一两个，当天就能体会到「不用逐个打开网站」的轻松。" data-en="Subscribe to one or two outlets, blogs and podcasts you already read, and you&#x27;ll feel the relief of not opening each site the same day.">把你常看的媒体、博客、播客各订阅一两个，当天就能体会到「不用逐个打开网站」的轻松。</p>
+      </div>
+
+      <h2 data-zh="推荐工具：知了" data-en="Recommended Tool: 知了">推荐工具：知了</h2>
+
+      <p data-zh="想把上面的方法变成日常习惯？本文提到的思路，&lt;a href=&#x27;/apps/rss-reader.html&#x27;&gt;知了&lt;/a&gt; 都能帮你落地。" data-en="Want to turn these methods into a daily habit? &lt;a href=&#x27;/apps/rss-reader.html&#x27;&gt;知了&lt;/a&gt; helps you put them to work.">想把上面的方法变成日常习惯？本文提到的思路，<a href='/apps/rss-reader.html'>知了</a> 都能帮你落地。</p>
+
+      <ul>
+        <li data-zh="&lt;strong&gt;AI 文章摘要：&lt;/strong&gt;一键生成要点，先判断是否值得深读，再决定投入多少时间。" data-en="&lt;strong&gt;AI article summaries:&lt;/strong&gt; generate the key points in one tap and decide what is worth reading deeply."><strong>AI 文章摘要：</strong>一键生成要点，先判断是否值得深读，再决定投入多少时间。</li>
+        <li data-zh="&lt;strong&gt;全平台 RSS 支持：&lt;/strong&gt;兼容 RSS 2.0、Atom 与主流平台，博客、新闻、播客一网打尽。" data-en="&lt;strong&gt;Universal RSS support:&lt;/strong&gt; works with RSS 2.0, Atom and the sources you already follow — blogs, news and podcasts."><strong>全平台 RSS 支持：</strong>兼容 RSS 2.0、Atom 与主流平台，博客、新闻、播客一网打尽。</li>
+        <li data-zh="&lt;strong&gt;沉浸式阅读与离线缓存：&lt;/strong&gt;纯净排版去广告，刷新即自动缓存，飞行模式也能读。" data-en="&lt;strong&gt;Immersive reading with offline cache:&lt;/strong&gt; clean typography without ads, cached automatically so you can read in airplane mode."><strong>沉浸式阅读与离线缓存：</strong>纯净排版去广告，刷新即自动缓存，飞行模式也能读。</li>
+        <li data-zh="&lt;strong&gt;多端同步：&lt;/strong&gt;订阅源、已读状态与收藏在 iPhone、iPad、Mac 之间无缝同步。" data-en="&lt;strong&gt;Multi-device sync:&lt;/strong&gt; feeds, read status and favourites stay in sync across iPhone, iPad and Mac."><strong>多端同步：</strong>订阅源、已读状态与收藏在 iPhone、iPad、Mac 之间无缝同步。</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">知了</p>
+        <p class="app-callout-desc" data-zh="免费下载知了，让阅读重新变得专注而高效。" data-en="Download 知了 for free and make reading focused and efficient again.">免费下载知了，让阅读重新变得专注而高效。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载知了">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="在 App Store 下载" data-en="Download on App Store">在 App Store 下载</span>
+          </a>
+          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+
+      <p data-zh="找到地址、粘贴、分组——三步之后，你就拥有了第一个属于自己的信息源。" data-en="Find the URL, paste, group — three steps and you own your first information source.">找到地址、粘贴、分组——三步之后，你就拥有了第一个属于自己的信息源。</p>
+
+      <p data-zh="打开知了，现在就加上你的第一个订阅吧。" data-en="Open 知了 and add your first feed right now.">打开知了，现在就加上你的第一个订阅吧。</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo" aria-label="Too Apps 首页">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline" data-zh="独立开发 · 用心打磨" data-en="Indie crafted · Made with care">独立开发 · 用心打磨</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+      <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+    </nav>
+    <p class="footer-legal">
+      <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
