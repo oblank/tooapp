@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>各平台照片尺寸与卡片适配 | Photo Sizes for Each Platform</title>
+  <meta name="description" content="社媒照片尺寸指南：Instagram 方图、竖图，小红书 3:4，朋友圈与微博的比例，以及如何用片语一次导出多尺寸卡片。 | A social photo size guide: Instagram square and portrait, Xiaohongshu 3:4, Moments and Weibo ratios, and exporting multi-size cards in PhotoMeta.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/articles/social-media-photo-sizes.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/social-media-photo-sizes.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/social-media-photo-sizes.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/social-media-photo-sizes.html">
+  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/articles/social-media-photo-sizes.html">
+  <meta property="og:title" content="各平台照片尺寸与卡片适配 | Photo Sizes for Each Platform">
+  <meta property="og:description" content="社媒照片尺寸指南：Instagram 方图、竖图，小红书 3:4，朋友圈与微博的比例，以及如何用片语一次导出多尺寸卡片。">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/photometa/icon.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="各平台照片尺寸与卡片适配 | Photo Sizes for Each Platform">
+  <meta name="twitter:description" content="社媒照片尺寸指南：Instagram 方图、竖图，小红书 3:4，朋友圈与微博的比例，以及如何用片语一次导出多尺寸卡片。">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/photometa/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "各平台照片尺寸与卡片适配",
+  "description": "社媒照片尺寸指南：Instagram 方图、竖图，小红书 3:4，朋友圈与微博的比例，以及如何用片语一次导出多尺寸卡片。",
+  "url": "https://tooapp.com/articles/social-media-photo-sizes.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "zh-Hans",
+  "articleSection": "技巧与工作流",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #5E5CE6 8%, var(--surface));
+      border-left: 4px solid #5E5CE6;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Too Apps 首页">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/photometa.html" data-zh="片语" data-en="PhotoMeta">片语</a>
+    </nav>
+    <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
+      <span class="lang-zh" aria-hidden="true">EN</span>
+      <span class="lang-en" aria-hidden="true">中文</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/" data-zh="首页" data-en="Home">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page" data-zh="各平台照片尺寸与卡片适配" data-en="Photo Sizes for Each Platform">各平台照片尺寸与卡片适配</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow" data-zh="技巧与工作流 · 尺寸适配" data-en="Tips &amp; Workflows · Sizes">技巧与工作流 · 尺寸适配</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span data-zh="各平台照片尺寸与卡片适配" data-en="Photo Sizes for Each Platform">各平台照片尺寸与卡片适配</span>
+    </h1>
+    <p class="article-hero-summary" data-zh="同一张照片发不同平台，尺寸不对就会糊或被裁。记住几个关键比例，用片语导出前一次调对。" data-en="One photo across platforms goes blurry or cropped if the size is wrong. Learn a few key ratios and export right the first time in PhotoMeta.">同一张照片发不同平台，尺寸不对就会糊或被裁。记住几个关键比例，用片语导出前一次调对。</p>
+    <p class="article-meta" data-zh="作者：oBlank · 2026年12月" data-en="By Yuhao Deng · December 2026">作者：oBlank · 2026年12月</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/photometa/icon.jpg" alt="片语 PhotoMeta 图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">片语 PhotoMeta</p>
+        <p class="app-callout-desc" data-zh="片语 PhotoMeta 把照片的 EXIF——相机、镜头、光圈、快门、ISO——连同你写下的标题与心情，排进手工模板，一键导出精美照片卡片。支持 iPhone、iPad 与 Mac。" data-en="PhotoMeta turns a photo&#x27;s EXIF — camera, lens, aperture, shutter, ISO — plus your own title and mood into handcrafted photo cards you can export in one tap. For iPhone, iPad and Mac.">片语 PhotoMeta 把照片的 EXIF——相机、镜头、光圈、快门、ISO——连同你写下的标题与心情，排进手工模板，一键导出精美照片卡片。支持 iPhone、iPad 与 Mac。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6809475233" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载片语 PhotoMeta">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="免费下载" data-en="Free Download">免费下载</span>
+          </a>
+          <a href="/apps/photometa.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p data-zh="同一张照片，发到不同平台效果差很多，很多时候不是照片的问题，是尺寸没对上。" data-en="The same photo looks very different across platforms; often it&#x27;s not the photo but the size that&#x27;s off.">同一张照片，发到不同平台效果差很多，很多时候不是照片的问题，是尺寸没对上。</p>
+
+      <p data-zh="把常见比例记下来，导出前调好，就能省掉一次次的返工。" data-en="Jot down the common ratios and set them before export, and you skip the repeated rework.">把常见比例记下来，导出前调好，就能省掉一次次的返工。</p>
+
+      <h2 data-zh="方图与竖图先用哪个" data-en="Square or portrait first">方图与竖图先用哪个</h2>
+
+      <p data-zh="Instagram 的九宫格更适合方图（1:1），竖图 4:5 能占更大版面、更抓眼。两种都做一张，按当天的内容选。" data-en="Instagram&#x27;s grid favors the square (1:1); a 4:5 portrait fills more room and catches the eye. Make both and pick by the day&#x27;s content.">Instagram 的九宫格更适合方图（1:1），竖图 4:5 能占更大版面、更抓眼。两种都做一张，按当天的内容选。</p>
+
+      <p data-zh="片语导出前切换画布比例，模板会自适应，不用手动重排。" data-en="Switch the canvas ratio before exporting in PhotoMeta; the template adapts without manual re-layout.">片语导出前切换画布比例，模板会自适应，不用手动重排。</p>
+
+      <h2 data-zh="小红书竖图的 3:4" data-en="Xiaohongshu&#x27;s 3:4 portrait">小红书竖图的 3:4</h2>
+
+      <p data-zh="小红书封面偏好竖版 3:4，文字与参数排在上下留白处最清楚。横图会被裁掉两边。" data-en="Xiaohongshu covers favor the 3:4 portrait, with text and settings in the top and bottom margins clearest. Landscape gets cropped on both sides.">小红书封面偏好竖版 3:4，文字与参数排在上下留白处最清楚。横图会被裁掉两边。</p>
+
+      <p data-zh="用竖版模板，标题放上方、参数放下方，就是一张合格的小红书封面。" data-en="A portrait template with the title up top and settings below makes a proper Xiaohongshu cover.">用竖版模板，标题放上方、参数放下方，就是一张合格的小红书封面。</p>
+
+      <h2 data-zh="朋友圈与微博的稳妥比例" data-en="Safe ratios for Moments and Weibo">朋友圈与微博的稳妥比例</h2>
+
+      <p data-zh="朋友圈单图常用 4:3 或 1:1，方图不会被裁。微博配图方图与竖图都友好。" data-en="Moments single images often use 4:3 or 1:1; a square won&#x27;t be cropped. Weibo handles square and portrait well.">朋友圈单图常用 4:3 或 1:1，方图不会被裁。微博配图方图与竖图都友好。</p>
+
+      <p data-zh="不确定就做方图，这是最不容易出错的通用尺寸。" data-en="When unsure, make a square; it&#x27;s the most foolproof universal size.">不确定就做方图，这是最不容易出错的通用尺寸。</p>
+
+      <div class="tip-box">
+        <p class="tip-label" data-zh="实战提示" data-en="Practical Tip">实战提示</p>
+        <p data-zh="把常用平台存成几个固定模板：方图、3:4 竖图各一个。发布时直接套用，不必每次重想比例。" data-en="Save your common platforms as a few fixed templates: one square, one 3:4 portrait. Apply them when posting instead of re-deciding the ratio each time.">把常用平台存成几个固定模板：方图、3:4 竖图各一个。发布时直接套用，不必每次重想比例。</p>
+      </div>
+
+      <h2 data-zh="推荐工具：片语 PhotoMeta" data-en="Recommended Tool: PhotoMeta">推荐工具：片语 PhotoMeta</h2>
+
+      <p data-zh="想把上面的方法变成日常习惯？本文提到的思路，&lt;a href=&#x27;/apps/photometa.html&#x27;&gt;片语 PhotoMeta&lt;/a&gt; 都能帮你落地。" data-en="Want to turn these methods into a daily habit? &lt;a href=&#x27;/apps/photometa.html&#x27;&gt;PhotoMeta&lt;/a&gt; helps you put them to work.">想把上面的方法变成日常习惯？本文提到的思路，<a href='/apps/photometa.html'>片语 PhotoMeta</a> 都能帮你落地。</p>
+
+      <ul>
+        <li data-zh="&lt;strong&gt;多款手工模板：&lt;/strong&gt;经典白边、胶片风格、极简留白、深色质感，持续增加。" data-en="&lt;strong&gt;Handcrafted templates:&lt;/strong&gt; classic white border, film look, minimal whitespace, deep-tone textures — with more added over time."><strong>多款手工模板：</strong>经典白边、胶片风格、极简留白、深色质感，持续增加。</li>
+        <li data-zh="&lt;strong&gt;精准 EXIF 呈现：&lt;/strong&gt;相机、镜头、光圈、快门、ISO 每个字段独立显示或隐藏，画面更清爽。" data-en="&lt;strong&gt;Precise EXIF display:&lt;/strong&gt; camera, lens, aperture, shutter and ISO can each be shown or hidden independently."><strong>精准 EXIF 呈现：</strong>相机、镜头、光圈、快门、ISO 每个字段独立显示或隐藏，画面更清爽。</li>
+        <li data-zh="&lt;strong&gt;标题与心情：&lt;/strong&gt;标题符号、文字配色、对齐自由组合，内置思源宋体，中文开箱即用。" data-en="&lt;strong&gt;Titles and moods:&lt;/strong&gt; freely combine glyphs, colors and alignment, with Source Han Serif built in for Chinese."><strong>标题与心情：</strong>标题符号、文字配色、对齐自由组合，内置思源宋体，中文开箱即用。</li>
+        <li data-zh="&lt;strong&gt;本地处理与隐私：&lt;/strong&gt;EXIF 读取、排版与导出全在设备上完成，照片始终留在你的设备里。" data-en="&lt;strong&gt;On-device and private:&lt;/strong&gt; EXIF parsing, layout and export all happen on-device — your photos never leave it."><strong>本地处理与隐私：</strong>EXIF 读取、排版与导出全在设备上完成，照片始终留在你的设备里。</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/photometa/icon.jpg" alt="片语 PhotoMeta 图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">片语 PhotoMeta</p>
+        <p class="app-callout-desc" data-zh="免费下载片语 PhotoMeta，把 EXIF 与心情排进手工模板，一键导出分享。" data-en="Download PhotoMeta for free and frame your EXIF and words into cards worth sharing.">免费下载片语 PhotoMeta，把 EXIF 与心情排进手工模板，一键导出分享。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6809475233" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载片语 PhotoMeta">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="在 App Store 下载" data-en="Download on App Store">在 App Store 下载</span>
+          </a>
+          <a href="/apps/photometa.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+
+      <p data-zh="尺寸是发布前最容易被忽略、又最影响观感的一步。" data-en="Size is the most overlooked step before posting and the one that most affects how it looks.">尺寸是发布前最容易被忽略、又最影响观感的一步。</p>
+
+      <p data-zh="片语让同一张照片，变成适配各平台的几张卡片。" data-en="PhotoMeta turns one photo into several cards fitted to each platform.">片语让同一张照片，变成适配各平台的几张卡片。</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo" aria-label="Too Apps 首页">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline" data-zh="独立开发 · 用心打磨" data-en="Indie crafted · Made with care">独立开发 · 用心打磨</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/photometa.html" data-zh="片语" data-en="PhotoMeta">片语</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+      <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
+    </nav>
+    <p class="footer-legal">
+      <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

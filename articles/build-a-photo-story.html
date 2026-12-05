@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>用卡片串成一个照片故事 | Building a Photo Story from Cards</title>
+  <meta name="description" content="用照片卡片讲故事的技巧：确定主题线、卡片顺序的编排、标题的连贯、以及开篇与收尾的处理。 | Photo-card storytelling tips: fixing a theme line, arranging card order, connecting titles, and handling the opening and closing.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/articles/build-a-photo-story.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/build-a-photo-story.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/build-a-photo-story.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/build-a-photo-story.html">
+  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/articles/build-a-photo-story.html">
+  <meta property="og:title" content="用卡片串成一个照片故事 | Building a Photo Story from Cards">
+  <meta property="og:description" content="用照片卡片讲故事的技巧：确定主题线、卡片顺序的编排、标题的连贯、以及开篇与收尾的处理。">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/photometa/icon.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="用卡片串成一个照片故事 | Building a Photo Story from Cards">
+  <meta name="twitter:description" content="用照片卡片讲故事的技巧：确定主题线、卡片顺序的编排、标题的连贯、以及开篇与收尾的处理。">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/photometa/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#5E5CE6">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "用卡片串成一个照片故事",
+  "description": "用照片卡片讲故事的技巧：确定主题线、卡片顺序的编排、标题的连贯、以及开篇与收尾的处理。",
+  "url": "https://tooapp.com/articles/build-a-photo-story.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "zh-Hans",
+  "articleSection": "技巧与工作流",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #5E5CE6 8%, var(--surface));
+      border-left: 4px solid #5E5CE6;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5E5CE6;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Too Apps 首页">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/photometa.html" data-zh="片语" data-en="PhotoMeta">片语</a>
+    </nav>
+    <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
+      <span class="lang-zh" aria-hidden="true">EN</span>
+      <span class="lang-en" aria-hidden="true">中文</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/" data-zh="首页" data-en="Home">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page" data-zh="用卡片串成一个照片故事" data-en="Building a Photo Story from Cards">用卡片串成一个照片故事</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow" data-zh="技巧与工作流 · 叙事" data-en="Tips &amp; Workflows · Storytelling">技巧与工作流 · 叙事</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span data-zh="用卡片串成一个照片故事" data-en="Building a Photo Story from Cards">用卡片串成一个照片故事</span>
+    </h1>
+    <p class="article-hero-summary" data-zh="一组各自漂亮的卡片，未必构成一个故事。给它们一条线，整组照片就能讲一件完整的事。" data-en="A set of individually pretty cards doesn&#x27;t make a story. Give them a through-line and the set tells one complete thing.">一组各自漂亮的卡片，未必构成一个故事。给它们一条线，整组照片就能讲一件完整的事。</p>
+    <p class="article-meta" data-zh="作者：oBlank · 2026年12月" data-en="By Yuhao Deng · December 2026">作者：oBlank · 2026年12月</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/photometa/icon.jpg" alt="片语 PhotoMeta 图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">片语 PhotoMeta</p>
+        <p class="app-callout-desc" data-zh="片语 PhotoMeta 把照片的 EXIF——相机、镜头、光圈、快门、ISO——连同你写下的标题与心情，排进手工模板，一键导出精美照片卡片。支持 iPhone、iPad 与 Mac。" data-en="PhotoMeta turns a photo&#x27;s EXIF — camera, lens, aperture, shutter, ISO — plus your own title and mood into handcrafted photo cards you can export in one tap. For iPhone, iPad and Mac.">片语 PhotoMeta 把照片的 EXIF——相机、镜头、光圈、快门、ISO——连同你写下的标题与心情，排进手工模板，一键导出精美照片卡片。支持 iPhone、iPad 与 Mac。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6809475233" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载片语 PhotoMeta">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="免费下载" data-en="Free Download">免费下载</span>
+          </a>
+          <a href="/apps/photometa.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p data-zh="单张卡片是碎片，一组卡片才可能成为叙事。可很多人的一组照片，只是漂亮的碎片堆在一起。" data-en="A single card is a fragment; a set can become a narrative. Yet many sets are just pretty fragments piled up.">单张卡片是碎片，一组卡片才可能成为叙事。可很多人的一组照片，只是漂亮的碎片堆在一起。</p>
+
+      <p data-zh="给整组照片一条线，它就从一个相册变成一次讲述。" data-en="Give the set a through-line and it turns from an album into a telling.">给整组照片一条线，它就从一个相册变成一次讲述。</p>
+
+      <h2 data-zh="先定一条主题线" data-en="Fix a theme line first">先定一条主题线</h2>
+
+      <p data-zh="一组照片要讲什么？一次远行、一段成长、一家小店的四季。主题定了，选哪几张、舍哪几张就清楚了。" data-en="What does the set tell? A long journey, a stretch of growth, a small shop through four seasons. With the theme set, which to keep and drop becomes clear.">一组照片要讲什么？一次远行、一段成长、一家小店的四季。主题定了，选哪几张、舍哪几张就清楚了。</p>
+
+      <p data-zh="没有主题的一组，再美也只是堆叠。" data-en="A set without a theme, however lovely, is just a stack.">没有主题的一组，再美也只是堆叠。</p>
+
+      <h2 data-zh="顺序就是节奏" data-en="Order is rhythm">顺序就是节奏</h2>
+
+      <p data-zh="卡片按什么顺序排，决定了故事的起伏。时间顺序最稳，对比顺序更有张力。" data-en="The order of cards decides the story&#x27;s rise and fall. Chronological is steadiest; contrast is more tense.">卡片按什么顺序排，决定了故事的起伏。时间顺序最稳，对比顺序更有张力。</p>
+
+      <p data-zh="首图负责抓人，末图负责收束，中间几张承担推进。" data-en="The first card grabs, the last closes, and the middle ones carry it forward.">首图负责抓人，末图负责收束，中间几张承担推进。</p>
+
+      <h2 data-zh="标题让卡片连起来" data-en="Titles connect the cards">标题让卡片连起来</h2>
+
+      <p data-zh="让每张卡片的标题彼此呼应：同一句式、同一视角，读下来就像一段连续的话。" data-en="Let each card&#x27;s title echo the others: one sentence pattern, one viewpoint, so reading through feels like continuous speech.">让每张卡片的标题彼此呼应：同一句式、同一视角，读下来就像一段连续的话。</p>
+
+      <p data-zh="片语固定的模板让视觉连续，标题的连贯让叙事连续。" data-en="PhotoMeta&#x27;s fixed template keeps the visuals continuous; connected titles keep the narrative continuous.">片语固定的模板让视觉连续，标题的连贯让叙事连续。</p>
+
+      <div class="tip-box">
+        <p class="tip-label" data-zh="实战提示" data-en="Practical Tip">实战提示</p>
+        <p data-zh="导出整组前，把卡片按顺序在屏幕上排一遍，遮住标题只读文字。如果连起来是一段通顺的话，故事就成立了。" data-en="Before exporting the set, lay the cards out in order and read only the titles. If they connect into smooth speech, the story holds.">导出整组前，把卡片按顺序在屏幕上排一遍，遮住标题只读文字。如果连起来是一段通顺的话，故事就成立了。</p>
+      </div>
+
+      <h2 data-zh="推荐工具：片语 PhotoMeta" data-en="Recommended Tool: PhotoMeta">推荐工具：片语 PhotoMeta</h2>
+
+      <p data-zh="想把上面的方法变成日常习惯？本文提到的思路，&lt;a href=&#x27;/apps/photometa.html&#x27;&gt;片语 PhotoMeta&lt;/a&gt; 都能帮你落地。" data-en="Want to turn these methods into a daily habit? &lt;a href=&#x27;/apps/photometa.html&#x27;&gt;PhotoMeta&lt;/a&gt; helps you put them to work.">想把上面的方法变成日常习惯？本文提到的思路，<a href='/apps/photometa.html'>片语 PhotoMeta</a> 都能帮你落地。</p>
+
+      <ul>
+        <li data-zh="&lt;strong&gt;多款手工模板：&lt;/strong&gt;经典白边、胶片风格、极简留白、深色质感，持续增加。" data-en="&lt;strong&gt;Handcrafted templates:&lt;/strong&gt; classic white border, film look, minimal whitespace, deep-tone textures — with more added over time."><strong>多款手工模板：</strong>经典白边、胶片风格、极简留白、深色质感，持续增加。</li>
+        <li data-zh="&lt;strong&gt;精准 EXIF 呈现：&lt;/strong&gt;相机、镜头、光圈、快门、ISO 每个字段独立显示或隐藏，画面更清爽。" data-en="&lt;strong&gt;Precise EXIF display:&lt;/strong&gt; camera, lens, aperture, shutter and ISO can each be shown or hidden independently."><strong>精准 EXIF 呈现：</strong>相机、镜头、光圈、快门、ISO 每个字段独立显示或隐藏，画面更清爽。</li>
+        <li data-zh="&lt;strong&gt;标题与心情：&lt;/strong&gt;标题符号、文字配色、对齐自由组合，内置思源宋体，中文开箱即用。" data-en="&lt;strong&gt;Titles and moods:&lt;/strong&gt; freely combine glyphs, colors and alignment, with Source Han Serif built in for Chinese."><strong>标题与心情：</strong>标题符号、文字配色、对齐自由组合，内置思源宋体，中文开箱即用。</li>
+        <li data-zh="&lt;strong&gt;本地处理与隐私：&lt;/strong&gt;EXIF 读取、排版与导出全在设备上完成，照片始终留在你的设备里。" data-en="&lt;strong&gt;On-device and private:&lt;/strong&gt; EXIF parsing, layout and export all happen on-device — your photos never leave it."><strong>本地处理与隐私：</strong>EXIF 读取、排版与导出全在设备上完成，照片始终留在你的设备里。</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/photometa/icon.jpg" alt="片语 PhotoMeta 图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">片语 PhotoMeta</p>
+        <p class="app-callout-desc" data-zh="免费下载片语 PhotoMeta，把 EXIF 与心情排进手工模板，一键导出分享。" data-en="Download PhotoMeta for free and frame your EXIF and words into cards worth sharing.">免费下载片语 PhotoMeta，把 EXIF 与心情排进手工模板，一键导出分享。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/id6809475233" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载片语 PhotoMeta">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="在 App Store 下载" data-en="Download on App Store">在 App Store 下载</span>
+          </a>
+          <a href="/apps/photometa.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+
+      <p data-zh="一组照片的价值，在于它们连起来说了什么。" data-en="A set&#x27;s value lies in what it says once connected.">一组照片的价值，在于它们连起来说了什么。</p>
+
+      <p data-zh="片语让随手拍的照片，也能组织成一次讲述。" data-en="PhotoMeta lets casual photos organize into a telling.">片语让随手拍的照片，也能组织成一次讲述。</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo" aria-label="Too Apps 首页">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline" data-zh="独立开发 · 用心打磨" data-en="Indie crafted · Made with care">独立开发 · 用心打磨</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/photometa.html" data-zh="片语" data-en="PhotoMeta">片语</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+      <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
+    </nav>
+    <p class="footer-legal">
+      <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

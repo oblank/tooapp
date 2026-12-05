@@ -3,10 +3,360 @@
   <channel>
     <title>文章 · Articles — Too Apps</title>
     <link>https://tooapp.com/articles/</link>
-    <description>中英双语文章：Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。Bilingual articles on Noteit, the 知了 RSS reader and mahjong.</description>
+    <description>中英双语文章：片语照片卡片、Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。Bilingual articles on PhotoMeta photo cards, Noteit, the 知了 RSS reader and mahjong.</description>
     <language>zh-cn</language>
     <atom:link href="https://tooapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Fri, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>什么是 EXIF？照片里藏着的一份「拍摄档案」</title>
+      <link>https://tooapp.com/articles/what-is-exif.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-is-exif.html</guid>
+      <description>每张照片都悄悄记住了当时的一切：相机、镜头、光圈、快门、ISO。这就是 EXIF。看懂它，你的照片才开始会说话。 — Every photo quietly remembers the moment it was taken: camera, lens, aperture, shutter, ISO. That&#x27;s EXIF, and reading it is where a photo starts to speak.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>怎么查看照片的 EXIF：iPhone、Mac 与常见工具</title>
+      <link>https://tooapp.com/articles/how-to-view-photo-exif.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/how-to-view-photo-exif.html</guid>
+      <description>EXIF 一直都在，只是默认藏起来了。这篇手把手教你在 iPhone、Mac 和常见工具里把参数调出来。 — EXIF is always there, just hidden by default. Here&#x27;s how to bring it out on iPhone, Mac and the tools you already use.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语 PhotoMeta 上手指南：导出你的第一张照片卡片</title>
+      <link>https://tooapp.com/articles/photometa-first-steps.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photometa-first-steps.html</guid>
+      <description>选照片、挑模板、调参数、写标题、导出——五步就能做出第一张自己的照片卡片。跟着走一遍就会了。 — Pick a photo, choose a template, adjust settings, write a title, export: five steps to your first photo card. Walk through it once and you&#x27;re set.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>为什么要把 EXIF 参数加到照片上</title>
+      <link>https://tooapp.com/articles/why-add-exif-to-photos.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/why-add-exif-to-photos.html</guid>
+      <description>参数明明藏在文件里，为什么还要印到画面上？因为分享之后，大家看到的是画面，而不是文件。 — The settings are already in the file, so why print them onto the image? Because after sharing, people see the image, not the file.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>导出照片卡片：分辨率、格式与分享设置</title>
+      <link>https://tooapp.com/articles/export-photo-cards-guide.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/export-photo-cards-guide.html</guid>
+      <description>导出看着简单，其实藏着分辨率、水印、格式几个选择。选对了，卡片在任何平台上都清晰好看。 — Export looks trivial but hides a few choices: resolution, watermark, format. Get them right and your card stays crisp everywhere.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>在 iPhone、iPad 与 Mac 上用片语：三端怎么配合</title>
+      <link>https://tooapp.com/articles/photometa-iphone-ipad-mac.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photometa-iphone-ipad-mac.html</guid>
+      <description>手机上随手拍，iPad 上细排版，Mac 上批量做。片语在你所有的苹果设备上，节奏各取所长。 — Shoot on the phone, refine on the iPad, batch on the Mac. PhotoMeta runs on all your Apple devices, each at its own best pace.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>照片装裱入门：加边框、加参数、加心情</title>
+      <link>https://tooapp.com/articles/photo-framing-basics.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photo-framing-basics.html</guid>
+      <description>装裱不是给照片加装饰，而是给它一个呼吸的空间。边框、参数、心情，三样东西各司其职。 — Framing isn&#x27;t decorating a photo; it gives it room to breathe. Border, settings and mood each do their own job.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语的手工模板：白边、胶片、极简与深色</title>
+      <link>https://tooapp.com/articles/handcrafted-photo-templates.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/handcrafted-photo-templates.html</guid>
+      <description>模板决定了照片的第一眼气质。经典白边、胶片风格、极简留白、深色质感，各有各的用武之地。 — The template sets the first impression. Classic white border, film look, minimal whitespace and deep-tone textures each have their moment.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>精准 EXIF 呈现：每个字段都能独立显示或隐藏</title>
+      <link>https://tooapp.com/articles/precise-exif-display.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/precise-exif-display.html</guid>
+      <description>相机、镜头、光圈、快门、ISO，全部可单独开关。想让画面清爽就少显示，想展示专业感就全打开。 — Camera, lens, aperture, shutter, ISO, all individually toggleable. Keep it clean with fewer, look professional with all of them.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>相机品牌 Logo 装裱：让照片自带仪式感</title>
+      <link>https://tooapp.com/articles/camera-brand-logo-frames.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/camera-brand-logo-frames.html</guid>
+      <description>片语能按 EXIF 自动识别相机品牌并配上 Logo，也支持手动指定。一个小小的标志，让照片的仪式感立刻拉满。 — PhotoMeta reads the camera brand from EXIF and applies its logo, with manual override. One small mark fills the photo with ceremony.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>标题与心情：让照片卡片有你的笔迹</title>
+      <link>https://tooapp.com/articles/title-and-mood-frames.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/title-and-mood-frames.html</guid>
+      <description>参数是相机写的，标题和心情是你写的。字体、颜色、对齐自由组合，再加上内置思源宋体，中文排版天然好看。 — The settings are written by the camera; the title and mood are written by you. Freely combine font, color and alignment, with Source Han Serif built in for Chinese.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>内置编辑工具：裁剪、模糊、马赛克一步到位</title>
+      <link>https://tooapp.com/articles/built-in-photo-editor.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/built-in-photo-editor.html</guid>
+      <description>不想为了修个图再开一个 App。片语内置了裁剪、模糊、马赛克，让你在导出前顺手把照片收尾。 — You shouldn&#x27;t need another app to touch up a photo. PhotoMeta builds in crop, blur and mosaic so you can finish before export.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>批量导出：一次处理多张照片</title>
+      <link>https://tooapp.com/articles/batch-export-photos.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/batch-export-photos.html</guid>
+      <description>一趟旅行几十张照片，一张张做太慢。片语支持批量导出，统一模板、统一风格，效率翻倍。 — Dozens of photos from a trip are slow one by one. PhotoMeta supports batch export: one template, one style, double the efficiency.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Mac 文件导入：从访达直接打开任意目录的照片</title>
+      <link>https://tooapp.com/articles/mac-files-import.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/mac-files-import.html</guid>
+      <description>Mac 版片语支持从「文件」（访达）直接导入。相机导出的照片放在哪个文件夹，一步就能打开编辑。 — The Mac version imports straight from Files (Finder). Wherever your camera exports land, one step opens them for editing.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>拼图编辑器：把多张照片拼成一张故事卡片</title>
+      <link>https://tooapp.com/articles/collage-editor-story-card.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/collage-editor-story-card.html</guid>
+      <description>有时候一张照片讲不完。升级版拼图编辑器，把多张照片组合成一张卡片，配上 EXIF 与标题，讲一个小故事。 — Sometimes one photo isn&#x27;t enough. The upgraded collage editor combines several into one card, with EXIF and a title, to tell a small story.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>光圈 f 值是什么？为什么值得标在照片上</title>
+      <link>https://tooapp.com/articles/what-is-aperture.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-is-aperture.html</guid>
+      <description>f/1.8 和 f/8 差的不只是数字，还有虚化、进光量与景深。理解光圈，你就会读懂照片的一半参数。 — f/1.8 and f/8 differ in more than a number: blur, light and depth of field. Understand aperture and you read half of any photo&#x27;s settings.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>快门速度：定格瞬间，还是留住流动</title>
+      <link>https://tooapp.com/articles/what-is-shutter-speed.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-is-shutter-speed.html</guid>
+      <description>1/1000 把水花定格，1/2 让车流拉成光轨。快门速度是照片里最能体现作者意图的参数。 — 1/1000 freezes a splash, 1/2 turns traffic into light trails. Shutter speed is the setting that most reveals intent.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>ISO 感光度：亮度与噪点的权衡</title>
+      <link>https://tooapp.com/articles/what-is-iso.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-is-iso.html</guid>
+      <description>ISO 是照片的感光灵敏度。它让你在暗处也能拍，但代价是噪点。理解这个取舍，你就懂夜景参数的秘密。 — ISO is the sensor&#x27;s sensitivity. It lets you shoot in the dark at the cost of noise. Understand that trade and you hold the secret of night-settings.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>焦距是什么？它决定了照片的视角</title>
+      <link>https://tooapp.com/articles/focal-length-explained.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/focal-length-explained.html</guid>
+      <description>16mm 是广阔的天地，200mm 是拉近的世界。焦距决定了你能看到多宽、多远，也影响透视与压缩感。 — 16mm is the wide world, 200mm the pulled-in one. Focal length sets how wide or far you see, and shapes perspective and compression.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>读懂相机与镜头信息</title>
+      <link>https://tooapp.com/articles/read-camera-and-lens-info.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/read-camera-and-lens-info.html</guid>
+      <description>相机型号和镜头名是一串看起来复杂的字，但它们恰恰是照片最专业的一行注脚。这篇带你把它们读明白。 — The camera model and lens name look like a jumble, yet they&#x27;re the most professional line on a photo. This makes sense of them.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>摄影师为什么乐于分享拍摄参数</title>
+      <link>https://tooapp.com/articles/why-photographers-share-exif.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/why-photographers-share-exif.html</guid>
+      <description>在摄影社区，分享参数是一种默契。它既是对同好的慷慨，也是作品的自我说明。这篇讲讲这背后的文化。 — In photo communities, sharing settings is an unspoken understanding: generosity to peers and self-explanation of the work.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>胶片与 EXIF：扫描件的参数从哪来</title>
+      <link>https://tooapp.com/articles/exif-and-film-photography.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/exif-and-film-photography.html</guid>
+      <description>胶片拍完也有一组参数，只是它不在文件里，而在你的记忆和相机的脑袋里。把它补回照片上，是胶片的仪式。 — Film photos have settings too, just not in the file, but in your memory and the camera&#x27;s head. Putting them back is the film ritual.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>经典白边：为什么它一直好看</title>
+      <link>https://tooapp.com/articles/white-border-photo-frame.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/white-border-photo-frame.html</guid>
+      <description>白边是最古老、也最耐看的照片装裱方式。它凭什么能跨越时代一直好看？答案藏在眼睛的观看方式里。 — The white border is the oldest and most enduring frame. Why has it stayed good across eras? The answer hides in how the eye looks.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>胶片风格装裱：给照片一层怀旧滤镜</title>
+      <link>https://tooapp.com/articles/film-look-photo-frame.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/film-look-photo-frame.html</guid>
+      <description>胶片风格不只是滤镜，还包括边距、色调与那圈经典的黑框字符。片语的胶片模板把这份怀旧一次给到位。 — The film look isn&#x27;t just a filter; it includes margins, tone and that classic dark edge. PhotoMeta&#x27;s film template delivers the nostalgia in one go.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>极简留白：少即是多的装裱哲学</title>
+      <link>https://tooapp.com/articles/minimal-whitespace-frame.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/minimal-whitespace-frame.html</guid>
+      <description>大量留白，极少的文字，让照片和一句话成为全部。极简装裱的难点不在加，而在敢减。 — Lots of blank, very little text, leaving the photo and one line as everything. The hard part of minimal framing isn&#x27;t adding, it&#x27;s daring to cut.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>深色质感：为夜景与情绪片造一个暗背景</title>
+      <link>https://tooapp.com/articles/dark-tone-photo-frame.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/dark-tone-photo-frame.html</guid>
+      <description>深色模板把照片嵌进一块沉稳的暗背景里，让亮部更亮、氛围更浓。它特别适合夜景与安静的情绪片。 — A deep-tone template sets the photo into a steady dark backdrop, brighter in the highlights and thicker in mood. Ideal for night and quiet frames.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>照片卡片上的字体与排版</title>
+      <link>https://tooapp.com/articles/photo-frame-typography.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photo-frame-typography.html</guid>
+      <description>字体是卡片的语气：宋体沉稳，黑体利落。字号、间距、对齐，每一处都影响照片给人的第一印象。 — The font is the card&#x27;s tone: serif steady, sans crisp. Size, spacing and alignment each shape the first impression a photo gives.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>让边框配色呼应照片</title>
+      <link>https://tooapp.com/articles/frame-color-and-photo-match.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frame-color-and-photo-match.html</guid>
+      <description>好的边框配色不是随便挑一个颜色，而是从照片里取色、和照片对话。这篇讲清配色呼应的几个小技巧。 — Good frame color isn&#x27;t a random pick but a color taken from the photo, a dialogue with it. A few tips for echo and harmony.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>方图还是竖图：社媒装裱的比例选择</title>
+      <link>https://tooapp.com/articles/square-vs-portrait-framing.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/square-vs-portrait-framing.html</guid>
+      <description>发小红书、朋友圈还是 Instagram，适合的比例不一样。选对比例，照片在不同平台的展示效果差很多。 — Xiaohongshu, Moments or Instagram each suit a different ratio. Pick right and a photo displays very differently across platforms.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给摄影爱好者的照片卡片</title>
+      <link>https://tooapp.com/articles/frames-for-photographers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-photographers.html</guid>
+      <description>分享作品时，附上相机、镜头、光圈、快门，交流立刻专业起来。片语是摄影爱好者的署名工具。 — Sharing work with camera, lens, aperture and shutter attached makes the exchange instantly professional. PhotoMeta is the enthusiast&#x27;s byline tool.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>胶片玩家的照片装裱方案</title>
+      <link>https://tooapp.com/articles/frames-for-film-lovers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-film-lovers.html</guid>
+      <description>胶片扫描件天生缺参数、缺氛围。用胶片风格模板补回那层质感，再手填参数，扫描件立刻有了灵魂。 — Film scans lack both settings and mood. A film-look template restores the texture, manual entry restores the settings, and the scan gains a soul.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给生活记录者的照片卡片</title>
+      <link>https://tooapp.com/articles/frames-for-life-journalers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-life-journalers.html</guid>
+      <description>在照片下写一句标题和心情，把随手一拍变成日后能回看的片段。片语是生活记录者的相册放大器。 — A title and a mood under a photo turn a casual snap into a moment worth revisiting. PhotoMeta amplifies the journaler&#x27;s album.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给社媒创作者的精美卡片</title>
+      <link>https://tooapp.com/articles/frames-for-social-creators.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-social-creators.html</guid>
+      <description>小红书、朋友圈、Instagram 上，一张有质感的照片卡片比裸图更抓眼球。片语帮创作者把照片升级成内容。 — On Xiaohongshu, Moments or Instagram, a textured photo card catches the eye more than a bare image. PhotoMeta upgrades photos into content.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>旅行照片装裱：把一趟旅程做成卡片</title>
+      <link>https://tooapp.com/articles/frames-for-travel.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-travel.html</guid>
+      <description>一趟旅行几十上百张照片，怎么整理才不散？用统一的模板和地点标题，把旅程变成一套可回看的卡片。 — Dozens or hundreds of photos from a trip, how to keep them from scattering? One template and place titles turn a journey into a revisit-able set.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美食摄影的参数卡片</title>
+      <link>https://tooapp.com/articles/frames-for-food-bloggers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-food-bloggers.html</guid>
+      <description>美食照片配上相机、镜头、光圈参数，立刻从随手一拍升级成有态度的探店记录。片语是美食博主的加分项。 — A food photo with camera, lens and aperture in the frame upgrades from a casual snap to an opinionated dining record. PhotoMeta is the food blogger&#x27;s edge.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>婚礼与活动照片的故事卡片</title>
+      <link>https://tooapp.com/articles/frames-for-wedding-and-events.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-wedding-and-events.html</guid>
+      <description>婚礼、生日、毕业典礼，这些重要节点的照片，值得配上一张有仪式感的卡片，让瞬间成为纪念。 — Weddings, birthdays, graduations, these milestone photos deserve a card with ceremony, turning the moment into a keepsake.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给孩子和父母的成长卡片</title>
+      <link>https://tooapp.com/articles/frames-for-parents-and-kids.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/frames-for-parents-and-kids.html</guid>
+      <description>孩子长得太快，很多瞬间转眼就忘。用照片卡片记下时间和那句心情，给成长留一条看得见的线。 — Kids grow too fast; many moments slip away. Photo cards capture the time and that one line, leaving a visible line of growth.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>各平台照片尺寸与卡片适配</title>
+      <link>https://tooapp.com/articles/social-media-photo-sizes.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/social-media-photo-sizes.html</guid>
+      <description>同一张照片发不同平台，尺寸不对就会糊或被裁。记住几个关键比例，用片语导出前一次调对。 — One photo across platforms goes blurry or cropped if the size is wrong. Learn a few key ratios and export right the first time in PhotoMeta.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>批量给一组照片加边框</title>
+      <link>https://tooapp.com/articles/batch-frame-a-photo-set.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/batch-frame-a-photo-set.html</guid>
+      <description>一组几十张照片逐张加边框太慢。用批量导出，同一模板一次套完，整组照片风格统一。 — Framing dozens of photos one by one is slow. Batch export applies one template at once, keeping a whole set consistent.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写出让人停下的照片标题</title>
+      <link>https://tooapp.com/articles/write-captions-that-stick.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/write-captions-that-stick.html</guid>
+      <description>照片上的那行标题，决定了看的人会不会多停留两秒。短、具体、带情绪，是三个好用的方向。 — The line on a photo decides whether a viewer lingers two more seconds. Short, specific and emotional are three directions that work.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 EXIF 做不突兀的水印</title>
+      <link>https://tooapp.com/articles/watermark-photos-with-exif.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/watermark-photos-with-exif.html</guid>
+      <description>想给照片署名又不破坏画面？把参数做成低调水印，既标记了出处，也交代了拍摄信息。 — Want to sign a photo without ruining it? Turn the settings into a subtle watermark that marks the source and tells the shooting info.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>分享前如何保护照片隐私</title>
+      <link>https://tooapp.com/articles/protect-photo-privacy-before-sharing.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/protect-photo-privacy-before-sharing.html</guid>
+      <description>原图里的 EXIF 可能带着拍摄地点。分享前要想清楚：哪些信息该留，哪些该去。 — A raw file&#x27;s EXIF may carry shooting location. Before sharing, decide which info to keep and which to drop.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用卡片串成一个照片故事</title>
+      <link>https://tooapp.com/articles/build-a-photo-story.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/build-a-photo-story.html</guid>
+      <description>一组各自漂亮的卡片，未必构成一个故事。给它们一条线，整组照片就能讲一件完整的事。 — A set of individually pretty cards doesn&#x27;t make a story. Give them a through-line and the set tells one complete thing.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>整理你的照片卡片库</title>
+      <link>https://tooapp.com/articles/organize-photo-cards.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/organize-photo-cards.html</guid>
+      <description>卡片越做越多，怎么找、怎么管？用主题、时间和模板三条线索分类，让卡片库始终可用。 — As cards pile up, how to find and manage them? Categorize by theme, time and template to keep the library usable.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语与加水印 App 的区别</title>
+      <link>https://tooapp.com/articles/photometa-vs-watermark-apps.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photometa-vs-watermark-apps.html</guid>
+      <description>加水印 App 面向的是标注与防盗，片语面向的是排版与呈现。目标不同，成品也不同。 — Watermark apps aim at labeling and anti-theft; PhotoMeta aims at layout and presentation. Different goals, different results.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语与 Lightroom 加边框的区别</title>
+      <link>https://tooapp.com/articles/photometa-vs-lightroom-frames.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photometa-vs-lightroom-frames.html</guid>
+      <description>Lightroom 是强大的修图软件，加边框只是附带功能；片语把加边框和参数呈现做成了主角。 — Lightroom is a powerful editor; framing is a side feature. PhotoMeta makes framing and settings display the star.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语与 Snapseed 加文字的区别</title>
+      <link>https://tooapp.com/articles/photometa-vs-snapseed-text.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photometa-vs-snapseed-text.html</guid>
+      <description>Snapseed 的加文字适合临时标注，排版能力有限；片语把文字与参数做进模板，成品更成体系。 — Snapseed&#x27;s text tool suits quick labeling with limited layout; PhotoMeta builds words and settings into templates for a more systematic result.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语与手工 Photoshop 排版</title>
+      <link>https://tooapp.com/articles/photometa-vs-manual-photoshop.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photometa-vs-manual-photoshop.html</guid>
+      <description>Photoshop 能做出任何效果，但手工排版一张卡片要几十分钟。片语把这件事压缩到几步。 — Photoshop can make any effect, but manually laying out one card takes tens of minutes. PhotoMeta compresses it to a few steps.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>片语免费版与会员版，该选哪个</title>
+      <link>https://tooapp.com/articles/free-vs-vip-photometa.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/free-vs-vip-photometa.html</guid>
+      <description>免费版已经覆盖主要功能，日常使用完全够用；会员版解锁无限导入与无水印导出，适合重度使用。 — The free version already covers the main features and is plenty for daily use; VIP unlocks unlimited imports and watermark-free export for heavy use.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>如何挑选合适的 EXIF 照片卡片 App</title>
+      <link>https://tooapp.com/articles/best-exif-frame-app.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-exif-frame-app.html</guid>
+      <description>挑这类 App，别只看模板多不多。看四个点：参数能否独立显示、是否本地处理、批量好不好用、模板质感到不到位。 — When choosing such an app, don&#x27;t just count templates. Check four things: independent settings display, on-device processing, batch usability and template quality.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>什么是写日记？它为什么值得成为日常习惯</title>
       <link>https://tooapp.com/articles/what-is-journaling.html</link>

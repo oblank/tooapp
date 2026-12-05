@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Single source of truth for the *combined* articles hub, sitemap and feed.
 
-The site now hosts three bilingual article sets, each rendered by its own
+The site now hosts four bilingual article sets, each rendered by its own
 generator into ``/articles/<slug>.html`` (+ the ``/en`` twin):
 
+  * 片语 (PhotoMeta cards)    — generate_photometa_articles.py
   * 麻将 (Mahjong AI)        — generate_mahjong_articles.py
   * 知了 (RSS reader)         — generate_ziliao_articles.py
   * Noteit (简单记, journal)  — generate_noteit_articles.py
@@ -14,9 +15,9 @@ that a single run of any one generator can rebuild the shared outputs from
 *all* sets. Without this, whichever generator ran last would win and the hub /
 sitemap / feed would silently drop the newer sets.
 
-Because 知了 and Noteit reuse the same category keys (start/feature/people/
-compare), the hub cannot merge them into one flat category list — it groups by
-*app* first, then by that app's own categories.
+Because the sets reuse the same category keys (start/feature/people/compare),
+the hub cannot merge them into one flat category list — it groups by *app*
+first, then by that app's own categories.
 
 Usage (normally invoked from a set generator's ``main()``):
     from site_build import write_all
@@ -51,6 +52,11 @@ from noteit_content import (
     CATEGORIES as NOTEIT_CATEGORIES,
     APP as NOTEIT_APP,
 )
+from photometa_content import (
+    ALL_ARTICLES as PHOTOMETA_ARTICLES,
+    CATEGORIES as PHOTOMETA_CATEGORIES,
+    APP as PHOTOMETA_APP,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES_DIR = ROOT / "articles"
@@ -69,6 +75,23 @@ NOTEIT_STORE_EN = "https://apps.apple.com/us/app/noteit-ai-journal-notes-diary/i
 # Ordered newest set first: the hub and feed lead with the freshest content,
 # and the newest app fronts the hub's download CTA.
 SETS = [
+    {
+        "id": "photometa",
+        "name_zh": "片语 PhotoMeta",
+        "name_en": "PhotoMeta",
+        "app_page": "/apps/photometa.html",
+        "app_page_en": "/en/apps/photometa.html",
+        "app_icon": "/assets/img/apps/photometa/icon.jpg",
+        "store_zh": "https://apps.apple.com/cn/app/id6809475233",
+        "store_en": "https://apps.apple.com/us/app/photometa-photo-cards/id6809475233",
+        "accent": "#5E5CE6",
+        "published": "2026-12-05",
+        "feed_pub": "Fri, 05 Dec 2026 00:00:00 +0800",
+        "cta_top_zh": PHOTOMETA_APP["cta_top_zh"],
+        "cta_top_en": PHOTOMETA_APP["cta_top_en"],
+        "articles": PHOTOMETA_ARTICLES,
+        "categories": PHOTOMETA_CATEGORIES,
+    },
     {
         "id": "noteit",
         "name_zh": "Noteit · 简单记",
@@ -137,10 +160,12 @@ OG_IMAGE = SITE + FEATURED["app_icon"]
 HUB_LASTMOD = max(s["published"] for s in SETS)
 
 
+# The hub accent tracks the featured (newest) set so the hero, eyebrow and
+# CTA tint stay in step when a newer set is promoted to the front.
 HUB_STYLE = """<style>
-    .hub-hero { padding-block: var(--sp-16) var(--sp-10); background: linear-gradient(160deg, color-mix(in srgb, #30D158 8%, var(--surface)) 0%, var(--surface) 100%); }
+    .hub-hero { padding-block: var(--sp-16) var(--sp-10); background: linear-gradient(160deg, color-mix(in srgb, __ACCENT__ 8%, var(--surface)) 0%, var(--surface) 100%); }
     .hub-hero-inner { max-width: 760px; }
-    .hub-eyebrow { font-size: var(--size-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #30D158; margin-bottom: var(--sp-4); }
+    .hub-eyebrow { font-size: var(--size-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: __ACCENT__; margin-bottom: var(--sp-4); }
     .hub-title { font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl)); margin-bottom: var(--sp-6); }
     .hub-sub { font-size: var(--size-md); color: var(--text-secondary); max-width: 62ch; }
     .hub-wrap { max-width: 920px; margin-inline: auto; padding-block: var(--sp-12); }
@@ -246,6 +271,7 @@ def footer(lang: str, zh_url: str) -> str:
     <nav class="footer-nav" aria-label="页脚导航">
       <a href="/" data-zh="首页" data-en="Home">首页</a>
       <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/photometa.html" data-zh="片语" data-en="PhotoMeta">片语</a>
       <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
       <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
       <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
@@ -266,6 +292,7 @@ def footer(lang: str, zh_url: str) -> str:
     <nav class="footer-nav" aria-label="Footer navigation">
       <a href="/en/">Home</a>
       <a href="/en/articles/">Articles</a>
+      <a href="/en/apps/photometa.html">PhotoMeta</a>
       <a href="/en/apps/noteit.html">Noteit</a>
       <a href="/en/apps/rss-reader.html">知了 RSS</a>
       <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
@@ -338,10 +365,10 @@ def render_hub(lang: str) -> str:
         html_attr, oglocale, oglocale_alt = 'lang="zh-Hans" data-lang="zh"', "zh_CN", "en_US"
         doc_title = "文章总览 | Too Apps Articles"
         meta_desc = (
-            f"共 {TOTAL} 篇中英双语文章：Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。"
-            "| Bilingual articles on Noteit, the 知了 RSS reader and mahjong."
+            f"共 {TOTAL} 篇中英双语文章：片语照片卡片、Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。"
+            "| Bilingual articles on PhotoMeta photo cards, Noteit, the 知了 RSS reader and mahjong."
         )
-        og_desc = f"共 {TOTAL} 篇中英双语文章：Noteit + 知了 + 麻将。"
+        og_desc = f"共 {TOTAL} 篇中英双语文章：片语 + Noteit + 知了 + 麻将。"
         tw_title = "Too Apps Articles"
         tw_desc = meta_desc
         rss_link = '  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">\n'
@@ -350,14 +377,14 @@ def render_hub(lang: str) -> str:
     <span class="breadcrumb-sep" aria-hidden="true">/</span>
     <span aria-current="page" data-zh="文章" data-en="Articles">文章</span>
   </nav>"""
-        hub_sub_zh = f"Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略——共 {TOTAL} 篇中英双语文章。"
-        hub_sub_en = f"Guides to Noteit, the 知了 RSS reader and mahjong — {TOTAL} bilingual articles."
+        hub_sub_zh = f"片语照片卡片、Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略——共 {TOTAL} 篇中英双语文章。"
+        hub_sub_en = f"Guides to PhotoMeta photo cards, Noteit, the 知了 RSS reader and mahjong — {TOTAL} bilingual articles."
     else:
         html_attr, oglocale, oglocale_alt = 'lang="en" data-lang="en"', "en_US", "zh_CN"
         doc_title = "Articles Hub | Too Apps"
         meta_desc = (
-            f"{TOTAL} bilingual articles: Noteit journaling, the 知了 RSS reader, "
-            "and mahjong rules and strategy."
+            f"{TOTAL} bilingual articles: PhotoMeta photo cards, Noteit journaling, "
+            "the 知了 RSS reader, and mahjong rules and strategy."
         )
         og_desc = meta_desc
         tw_title = "Too Apps Articles"
@@ -368,7 +395,7 @@ def render_hub(lang: str) -> str:
     <span class="breadcrumb-sep" aria-hidden="true">/</span>
     <span aria-current="page">Articles</span>
   </nav>"""
-        hub_sub_zh = f"Guides to Noteit, the 知了 RSS reader and mahjong — {TOTAL} bilingual articles."
+        hub_sub_zh = f"Guides to PhotoMeta photo cards, Noteit, the 知了 RSS reader and mahjong — {TOTAL} bilingual articles."
         hub_sub_en = hub_sub_zh
 
     return f"""<!DOCTYPE html>
@@ -399,7 +426,7 @@ def render_hub(lang: str) -> str:
   {json.dumps(ld, ensure_ascii=False, indent=2)}
   </script>
   <link rel="stylesheet" href="/assets/css/site.css">
-  {HUB_STYLE}
+  {HUB_STYLE.replace("__ACCENT__", FEATURED['accent'])}
 </head>
 <body>
 {header_nav(lang, zh_url)}
@@ -496,8 +523,8 @@ def write_feed() -> None:
         "  <channel>\n"
         "    <title>文章 · Articles — Too Apps</title>\n"
         f"    <link>{SITE}/articles/</link>\n"
-        "    <description>中英双语文章：Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。"
-        "Bilingual articles on Noteit, the 知了 RSS reader and mahjong.</description>\n"
+        "    <description>中英双语文章：片语照片卡片、Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。"
+        "Bilingual articles on PhotoMeta photo cards, Noteit, the 知了 RSS reader and mahjong.</description>\n"
         "    <language>zh-cn</language>\n"
         f'    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
         f"    <lastBuildDate>{SETS[0]['feed_pub']}</lastBuildDate>\n"
