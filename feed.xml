@@ -3,10 +3,710 @@
   <channel>
     <title>文章 · Articles — Too Apps</title>
     <link>https://tooapp.com/articles/</link>
-    <description>中英双语文章：知了 RSS 阅读器的功能、场景与订阅指南，以及麻将规则与策略。Bilingual articles on the 知了 RSS reader and mahjong.</description>
+    <description>中英双语文章：Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。Bilingual articles on Noteit, the 知了 RSS reader and mahjong.</description>
     <language>zh-cn</language>
     <atom:link href="https://tooapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Fri, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>什么是写日记？它为什么值得成为日常习惯</title>
+      <link>https://tooapp.com/articles/what-is-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-is-journaling.html</guid>
+      <description>写日记不只是「记录发生了什么」，而是把脑中的思绪落到纸上、看清自己。本文讲清它是什么、能带来什么。 — Journaling is not just recording what happened — it&#x27;s putting scattered thoughts into words so you can see yourself clearly. Here&#x27;s what it is and what it does.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>每天写日记的 8 个真实好处</title>
+      <link>https://tooapp.com/articles/benefits-of-daily-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/benefits-of-daily-journaling.html</guid>
+      <description>写日记的好处不只是「心情变好」。从减压到提升专注，本文拆解 8 个能切实感受到的收益。 — The benefits of journaling go beyond &quot;feeling better.&quot; From less stress to sharper focus, here are eight you can actually feel.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>如何开始写日记：零基础上手路线</title>
+      <link>https://tooapp.com/articles/how-to-start-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/how-to-start-journaling.html</guid>
+      <description>买好了本子或下好了 App 却迟迟没动笔？按照这条路线，今晚就能写下第一段。 — Bought the notebook or downloaded the app but still haven&#x27;t written? Follow this roadmap and you&#x27;ll have your first entry tonight.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>新手写日记完全指南：从一句话到一本书</title>
+      <link>https://tooapp.com/articles/journaling-for-beginners-guide.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-beginners-guide.html</guid>
+      <description>给完全没写过日记的人：怎么起步、写什么、怎么坚持、何时进阶。一篇看完就能动手。 — For people who&#x27;ve never journaled: how to start, what to write, how to stick with it, and when to level up — all in one read.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 App 写日记：为什么比纸笔更适合大多数人</title>
+      <link>https://tooapp.com/articles/how-to-keep-a-diary-app.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/how-to-keep-a-diary-app.html</guid>
+      <description>纸笔有仪式感，但 App 有搜索、同步和提醒。本文比较两者的取舍，帮你想清楚该用哪个。 — Paper has ritual, but apps have search, sync and reminders. Here&#x27;s the trade-off so you can decide which suits you.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>电子日记 vs 纸质日记：该怎么选</title>
+      <link>https://tooapp.com/articles/digital-journal-vs-paper.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/digital-journal-vs-paper.html</guid>
+      <description>从隐私、搜索、手感、持久四个维度，把电子日记和纸质日记摆在一起比较，给你可执行的结论。 — Comparing digital and paper journals on privacy, search, feel and durability — with a practical verdict.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Journal 和 Diary 有什么区别？</title>
+      <link>https://tooapp.com/articles/journal-vs-diary-difference.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journal-vs-diary-difference.html</guid>
+      <description>两个词常被混用，但日记（diary）偏记录，手记（journal）偏思考。弄清区别，能帮你选对写法。 — The two words get mixed up, but a diary logs while a journal reflects. Knowing the difference helps you choose how to write.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>多久写一次日记合适？每天还是偶尔？</title>
+      <link>https://tooapp.com/articles/how-often-to-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/how-often-to-journal.html</guid>
+      <description>每天写怕坚持不下来，偶尔写又觉得没效果？本文帮你找到可持续的频率，而不是照搬别人的标准。 — Scared daily is too hard, worried occasional won&#x27;t work? Find a frequency you can sustain instead of copying someone else&#x27;s rule.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>日记里写什么？20 个可复用的题材</title>
+      <link>https://tooapp.com/articles/what-to-write-in-a-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/what-to-write-in-a-journal.html</guid>
+      <description>对着空白页不知道写啥？这里给你 20 个覆盖情绪、成长、生活的题材，随取随用。 — Staring at a blank page? Here are 20 prompts spanning emotion, growth and daily life, ready to use anytime.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>30 个新手日记提示语，照着写就行</title>
+      <link>https://tooapp.com/articles/journaling-prompts-for-beginners.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-prompts-for-beginners.html</guid>
+      <description>30 个现成提示语，按「今天」「感受」「回顾」分组。挑一条，写下你的第一句。 — 30 ready-made prompts grouped as &quot;today,&quot; &quot;feelings&quot; and &quot;looking back.&quot; Pick one and write your first line.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记时对着空白页卡住？6 个破局方法</title>
+      <link>https://tooapp.com/articles/overcome-blank-page.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/overcome-blank-page.html</guid>
+      <description>打开日记就脑子一片空白？不是你文思枯竭，而是方法不对。6 个方法让你不再对着空白发呆。 — Open the journal and your mind goes blank? It&#x27;s not a shortage of words — it&#x27;s the method. Six ways to stop staring at blank space.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>一句话日记：没时间也能坚持的写法</title>
+      <link>https://tooapp.com/articles/short-journal-entries.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/short-journal-entries.html</guid>
+      <description>没时间写长日记？一句话日记照样有效。本文说明它的原理、公式和长期价值。 — No time for long entries? A one-sentence journal still works. Here&#x27;s why, how, and what it&#x27;s worth long term.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>无压力写日记：把「必须」换成「想要」</title>
+      <link>https://tooapp.com/articles/journaling-without-pressure.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-without-pressure.html</guid>
+      <description>把日记当成又一项待办，你就离放弃不远了。本文讲怎么卸下压力，让写日记重新变成享受。 — Treat journaling as another to-do and you&#x27;re close to quitting. Here&#x27;s how to shed the pressure and make it enjoyable again.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>7 天写日记计划：一周养成记录习惯</title>
+      <link>https://tooapp.com/articles/first-week-journaling-plan.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/first-week-journaling-plan.html</guid>
+      <description>一份精确到天的 7 天计划，每天一个主题、一句话目标。照着走，一周后你就有了习惯。 — A day-by-day 7-day plan: one theme and one small goal each day. Follow it, and in a week you&#x27;ll have a habit.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>AI 日记摘要：让长日记一眼看清重点</title>
+      <link>https://tooapp.com/articles/ai-journal-summary.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/ai-journal-summary.html</guid>
+      <description>写了 800 字的日记，回看时却抓不住重点？AI 摘要把长文浓缩成要点，让复盘从「重读一遍」变成「扫一眼」。 — Wrote 800 words and still can&#x27;t find the point when you reread? An AI summary distills a long entry into key points, turning review from &quot;read it all again&quot; into &quot;scan.&quot;</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>AI 情绪分析：从日记里看见自己的情绪规律</title>
+      <link>https://tooapp.com/articles/ai-mood-analysis.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/ai-mood-analysis.html</guid>
+      <description>你以为自己「最近还行」，但日记累积起来的情绪线索可能讲另一个故事。AI 情绪分析帮你把这些线索串起来。 — You think you&#x27;ve been &quot;fine lately,&quot; but the emotional clues in your journal may tell another story. AI mood analysis strings them together.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>本地优先日记：为什么隐私必须由架构决定</title>
+      <link>https://tooapp.com/articles/local-first-private-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/local-first-private-journal.html</guid>
+      <description>「我们重视你的隐私」是一句谁都会说的话，但只有当数据默认存在你设备上时，它才是真的。 — &quot;We value your privacy&quot; is something anyone can say — but it&#x27;s only true when data lives on your device by default.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用 Face ID 锁日记：让私密内容只有你能看</title>
+      <link>https://tooapp.com/articles/face-id-journal-lock.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/face-id-journal-lock.html</guid>
+      <description>日记最怕被人顺手翻到。Face ID / Touch ID 加锁，让你在借出手机、家人拿去的场景下也无需担心。 — The worst fear for a journal is someone flipping through it. Face ID / Touch ID locking means no worry even when you lend your phone or a family member picks it up.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>时间轴回顾：把零散日记串成你的人生线</title>
+      <link>https://tooapp.com/articles/timeline-review-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/timeline-review-journal.html</guid>
+      <description>日记一篇篇地写，回头却看不出脉络？时间轴把散落的记录按时间排好，让你看见自己的轨迹。 — You write entry by entry but can&#x27;t see the arc looking back? A timeline arranges scattered records by time so you can see your trajectory.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>一年前的今天：日记里最动人的功能</title>
+      <link>https://tooapp.com/articles/on-this-day-diary.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/on-this-day-diary.html</guid>
+      <description>「一年前的今天我在做什么」——这个功能让旧日记不断重新出现在你面前，把记录变成一次次的重逢。 — &quot;What was I doing on this day a year ago?&quot; — a feature that keeps resurfacing old entries, turning records into reunions.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>深色模式写日记：为什么夜晚的记录格外真实</title>
+      <link>https://tooapp.com/articles/dark-mode-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/dark-mode-journaling.html</guid>
+      <description>写日记的最佳时段往往是深夜。深色模式不只是护眼，它营造的那种「一个人、一盏屏」的氛围，让写作更放得开。 — The best journaling hours are often late at night. Dark mode isn&#x27;t just easier on the eyes — the &quot;one person, one screen&quot; mood it creates loosens your writing.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>全文搜索：三年后也能一秒找回那句日记</title>
+      <link>https://tooapp.com/articles/full-text-search-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/full-text-search-journal.html</guid>
+      <description>日记最大的遗憾，是明明写过却想不起放哪。全文搜索让你用一个关键词，瞬间定位任何一条记录。 — The biggest regret with a journal is having written it but not knowing where it is. Full-text search locates any entry from one keyword.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>iCloud 同步：手机、iPad、Mac 上的日记保持一致</title>
+      <link>https://tooapp.com/articles/icloud-sync-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/icloud-sync-journal.html</guid>
+      <description>在手机上写一半、想在电脑上接着写？iCloud 同步让多设备记录无缝衔接，同时不牺牲本地优先的隐私。 — Start on your phone, finish on your computer? iCloud sync makes multi-device journaling seamless without sacrificing local-first privacy.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>标签与分类：让几百篇日记不再是一团乱麻</title>
+      <link>https://tooapp.com/articles/tags-and-categories-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/tags-and-categories-journal.html</guid>
+      <description>日记越写越多，翻起来越来越乱？标签和分类是给日记建立目录的两种手段，用对了管理零负担。 — The more you write, the messier it gets to browse? Tags and categories are two ways to give a journal a table of contents, with zero management burden when used right.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写作统计与连续记录：让坚持这件事看得见</title>
+      <link>https://tooapp.com/articles/writing-stats-streaks.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/writing-stats-streaks.html</guid>
+      <description>坚持写日记最难的不是写，而是「感觉不到在进步」。连续记录天数、字数、写作频率，把抽象的坚持变成看得见的数字。 — The hard part of journaling isn&#x27;t writing — it&#x27;s not feeling progress. Streaks, word counts and frequency turn abstract persistence into visible numbers.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>在日记里放照片：一句话配一张图的记忆魔法</title>
+      <link>https://tooapp.com/articles/photo-in-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/photo-in-journal.html</guid>
+      <description>文字记住事情，照片记住感觉。日记配上一张照片，回看时的记忆浓度会翻倍——而且省时。 — Words remember the facts; photos remember the feeling. Add one image to an entry and the memory gets twice as vivid — and it saves time.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>在日记里记录地点：让每个地方都有一份记忆</title>
+      <link>https://tooapp.com/articles/location-in-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/location-in-journal.html</guid>
+      <description>「在哪儿」是记忆的重要坐标。给日记加上地点，回看时你会重新走进那些地方。 — &quot;Where&quot; is a key coordinate for memory. Add location to an entry and rereading walks you back into those places.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>导出日记：让你的记录永远属于你</title>
+      <link>https://tooapp.com/articles/export-journal-pdf.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/export-journal-pdf.html</guid>
+      <description>一个不让你导出数据的 App，等于把你的记忆锁在它手里。支持导出（PDF / 文本）是日记工具的底线。 — An app that won&#x27;t let you export data locks your memories in its hands. Export support (PDF / text) is the floor for a journaling tool.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>按情绪检索日记：找回「那次我很开心」的时刻</title>
+      <link>https://tooapp.com/articles/journal-search-by-mood.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journal-search-by-mood.html</guid>
+      <description>想找回让自己开心的记录，或复盘情绪低谷？按情绪维度筛选日记，让你从另一个角度回看自己。 — Want to retrieve happy entries, or review a low period? Filtering by mood lets you reread yourself from another angle.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>子弹笔记法：用一套符号管理日记与待办</title>
+      <link>https://tooapp.com/articles/bullet-journal-method.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/bullet-journal-method.html</guid>
+      <description>子弹笔记（Bullet Journal）把日记、待办、计划整合进一套简洁的符号系统。它到底怎么用，适合谁？ — The Bullet Journal folds diary, to-dos and planning into one simple symbol system. How does it work, and who is it for?</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>感恩日记：每天三件事，改变你看世界的角度</title>
+      <link>https://tooapp.com/articles/gratitude-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/gratitude-journal.html</guid>
+      <description>感恩日记不是心灵鸡汤，它是有心理学依据的练习。每天记下三件值得感谢的事，坚持几周就能感到变化。 — A gratitude journal isn&#x27;t motivational fluff — it&#x27;s a psychology-backed practice. Three things a day, and the shift shows within weeks.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>晨间随笔：每天三页纸，清空大脑的练习</title>
+      <link>https://tooapp.com/articles/morning-pages.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/morning-pages.html</guid>
+      <description>晨间随笔（Morning Pages）要求你每天早上手写满三页，写什么都行。这个看似简单的练习，为什么能让很多人上瘾？ — Morning Pages asks you to handwrite three pages every morning, on anything. Why does this simple practice hook so many people?</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>晚间复盘日记：用五个问题结束一天</title>
+      <link>https://tooapp.com/articles/evening-reflection-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/evening-reflection-journal.html</guid>
+      <description>比起流水账，晚间复盘用几个固定问题逼你思考一天的意义。它让写日记从「记录」升级为「成长」。 — Rather than a running log, evening reflection uses a few fixed questions to force you to think about the day&#x27;s meaning — upgrading journaling from recording to growth.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>五分钟日记：极简写作的高效配方</title>
+      <link>https://tooapp.com/articles/five-minute-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/five-minute-journal.html</guid>
+      <description>不想花半小时写日记？五分钟日记用固定结构，让你在极短时间内完成一次高质量的自我检视。 — No time for half an hour of journaling? The five-minute journal uses a fixed structure to deliver a high-quality self-check in minutes.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>一句话日记：极简主义的长期主义写法</title>
+      <link>https://tooapp.com/articles/one-sentence-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/one-sentence-journal.html</guid>
+      <description>如果每天只能写一句，你反而会写得更好。一句话日记用极简的方式，换来最长的坚持。 — If you could write only one sentence a day, you might do it better. One-sentence journaling trades minimal effort for maximal persistence.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>意识流写作：不停笔，让潜意识浮出水面</title>
+      <link>https://tooapp.com/articles/stream-of-consciousness-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/stream-of-consciousness-journaling.html</guid>
+      <description>不用任何结构，只管写、不停笔。意识流写作是最能触碰潜意识的日记形式，也是最治愈的一种。 — No structure — just write without stopping. Stream-of-consciousness journaling is the form that reaches the subconscious best, and the most healing.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>反思性日记：从「发生了什么」到「我怎么办」</title>
+      <link>https://tooapp.com/articles/reflective-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/reflective-journaling.html</guid>
+      <description>反思性日记的核心，是把经历转成经验。它比普通日记多走一步，让你不只记录生活，还从中学习。 — Reflective journaling&#x27;s core is turning experience into lesson. It goes one step beyond a normal diary, so you don&#x27;t just record life but learn from it.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给未来的自己写信：一种强大的自我对话</title>
+      <link>https://tooapp.com/articles/future-self-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/future-self-journaling.html</guid>
+      <description>想象一年、五年后的自己会怎么看待今天，能帮你做出更清醒的选择。给未来的自己写信，是一种被低估的日记方式。 — Imagining how the you of a year or five years from now would see today helps you choose more clearly. Writing to your future self is an underrated form of journaling.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>决策日记：记录选择，练出更好的判断力</title>
+      <link>https://tooapp.com/articles/decision-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/decision-journal.html</guid>
+      <description>高手和普通人的差距，常在判断力。决策日记把每次重要选择的依据和结果记下来，让判断力可见地提升。 — The gap between experts and others is often judgment. A decision journal records the basis and outcome of each key choice, making judgment visibly improve.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>学习日记：把「读过」变成「学会」</title>
+      <link>https://tooapp.com/articles/learning-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/learning-journal.html</guid>
+      <description>读了很多书却记不住？学习日记让知识从「输入」变成「输出」，是提升学习效率最被低估的方法。 — Read a lot but retain little? A learning journal turns knowledge from input into output — the most underrated way to learn better.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>记录梦境：醒来第一件事写下来</title>
+      <link>https://tooapp.com/articles/dream-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/dream-journal.html</guid>
+      <description>梦是潜意识的来信，但几分钟就会忘光。记录梦境既能留住它们，也能慢慢读到自己内心正在处理的事。 — Dreams are letters from the subconscious, forgotten within minutes. Journaling them both keeps them and slowly reveals what your mind is working through.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>旅行日记：让旅程在文字里二次发生</title>
+      <link>https://tooapp.com/articles/travel-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/travel-journal.html</guid>
+      <description>旅行时最值得记的不是「去了哪」，而是「感受到了什么」。一篇好的旅行日记，能让旅程在多年后重新活过来。 — The most worthwhile travel record isn&#x27;t &quot;where I went&quot; but &quot;what I felt.&quot; A good travel journal lets a trip come alive again years later.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>读书笔记：从「读过」到「用上」的桥梁</title>
+      <link>https://tooapp.com/articles/reading-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/reading-journal.html</guid>
+      <description>一本好书读完就忘，是常态也是浪费。读书笔记让你把书里的思想转为自己的，才算真的读过了。 — Finishing a good book and forgetting it is common and wasteful. A reading journal turns the book&#x27;s ideas into your own — that&#x27;s truly reading it.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>项目日记：陪一个目标从 0 走到 1</title>
+      <link>https://tooapp.com/articles/project-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/project-journal.html</guid>
+      <description>做一件事时，一路上经验、挫折、心得都是财富，但人总会忘。项目日记给整个目标过程留档，让每一步都算数。 — Everything learned, every setback along the way is wealth, but people forget it. A project journal archives the whole arc, so every step counts.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>如何养成写日记的习惯：科学方法而非意志力</title>
+      <link>https://tooapp.com/articles/build-a-journaling-habit.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/build-a-journaling-habit.html</guid>
+      <description>靠意志力坚持写日记，几乎注定失败。真正有效的方法是利用「线索—行为—奖励」的机制来养成它。 — Relying on willpower to journal is nearly doomed. What works is using the cue-behavior-reward mechanism to build the habit.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>连续记录的力量：为什么「不打断」如此重要</title>
+      <link>https://tooapp.com/articles/journaling-streak.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-streak.html</guid>
+      <description>连续 30 天比总共 30 次更让人坚持——「不打断」利用了人性深处的心理机制。用对了，它就是坚持的引擎。 — Thirty days in a row beats thirty times total — &quot;not breaking&quot; exploits a deep psychological mechanism. Used right, it&#x27;s an engine for persistence.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>固定时间写日记：让身体形成条件反射</title>
+      <link>https://tooapp.com/articles/journal-at-same-time-daily.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journal-at-same-time-daily.html</guid>
+      <description>同一时间做同一件事，久了就成了本能。给写日记一个固定的时间点，是不靠意志力坚持的最强法门。 — Doing the same thing at the same time long enough makes it instinct. Giving journaling a fixed time is the strongest way to persist without willpower.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>早晚各一次：把日记编进一天的骨架</title>
+      <link>https://tooapp.com/articles/journaling-routine-morning-night.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-routine-morning-night.html</guid>
+      <description>与其纠结早晚，不如两个都要：早上写意图，晚上写复盘。两次短记录，构成一天的完整闭环。 — Rather than choosing morning or night, take both: intent in the morning, review at night — two short entries closing the day&#x27;s loop.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>总在跳过写日记？先弄清你卡在哪一步</title>
+      <link>https://tooapp.com/articles/stop-skipping-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/stop-skipping-journaling.html</guid>
+      <description>坚持不下去，往往不是「不够自律」，而是某个环节出了具体问题。诊断卡点，比一味鞭策自己有用得多。 — Failing to persist usually isn&#x27;t &quot;not disciplined enough&quot; but a specific broken link. Diagnosing where beats whipping yourself.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>太忙没空写日记？越忙越该写</title>
+      <link>https://tooapp.com/articles/journaling-when-busy.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-when-busy.html</guid>
+      <description>「忙」正是最需要写日记的时候——因为你最需要厘清思绪、释放压力。本文讲怎么在忙碌中抽出一分钟。 — &quot;Busy&quot; is exactly when you most need to journal — because you most need to clear your head and release pressure. Here&#x27;s how to find a minute in a busy life.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>7 个让你持续写日记的实用技巧</title>
+      <link>https://tooapp.com/articles/journaling-consistency-tips.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-consistency-tips.html</guid>
+      <description>坚持写日记有方法可循。这 7 个经过验证的技巧，从减少摩擦到制造期待，帮你把日记变成停不下来的习惯。 — Sticking with journaling has methods. These seven proven tips — from cutting friction to building anticipation — turn it into a habit you can&#x27;t stop.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用提醒养成日记习惯：设对了才会写</title>
+      <link>https://tooapp.com/articles/journaling-reminder-notifications.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-reminder-notifications.html</guid>
+      <description>提醒是坚持写日记最有效的工具——前提是设对。设错了，它只会变成一个让你感到内疚的弹窗。 — Reminders are the most effective tool for consistent journaling — if set right. Set wrong, they just become a guilt-triggering popup.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>21 天成谜？关于养成日记习惯的科学真相</title>
+      <link>https://tooapp.com/articles/journaling-21-days.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-21-days.html</guid>
+      <description>「21 天养成一个习惯」是被误传最广的说法之一。真实情况是多久，又该如何看待这个过程？ — &quot;21 days to form a habit&quot; is one of the most misquoted claims. What&#x27;s the real timescale, and how should you think about it?</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>日记打卡：让「坚持」这件事变成看得见的游戏</title>
+      <link>https://tooapp.com/articles/journaling-habit-tracker.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-habit-tracker.html</guid>
+      <description>打卡之所以有效，是因为它把漫长的坚持变成了及时的进度反馈。但打卡也有陷阱，用对了才是助力。 — Habit tracking works because it turns long persistence into timely progress feedback. But it has traps — used right, it helps.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记写腻了？7 个方法让它重新新鲜</title>
+      <link>https://tooapp.com/articles/overcome-journaling-boredom.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/overcome-journaling-boredom.html</guid>
+      <description>写久了觉得千篇一律、没意思？这不是你不适合写日记，而是写法需要更新。这 7 个方法能重新点燃兴趣。 — Writing long enough and it all feels the same? It&#x27;s not that you&#x27;re unsuited to journaling — the method needs refreshing. Seven ways to relight the spark.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记该有的心态：写给唯一读者——你自己</title>
+      <link>https://tooapp.com/articles/journaling-mindset.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-mindset.html</guid>
+      <description>挡在大多数人和日记之间的，不是方法，是心态。想清楚「写给谁看」，很多纠结就消失了。 — What stands between most people and journaling isn&#x27;t method but mindset. Clarify &quot;for whom I write&quot; and much of the struggle dissolves.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>给「懒人」的写日记方案：极简到不好意思不做</title>
+      <link>https://tooapp.com/articles/journaling-for-lazy-people.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-lazy-people.html</guid>
+      <description>如果你觉得写日记太麻烦，那是方案的问题，不是你的问题。这套极简方案专门为「不想费劲的人」设计。 — If journaling feels like too much trouble, it&#x27;s the method&#x27;s fault, not yours. This minimal plan is designed for people who don&#x27;t want to make an effort.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>把写日记变得好玩：兴趣才是最好的自律</title>
+      <link>https://tooapp.com/articles/make-journaling-fun.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/make-journaling-fun.html</guid>
+      <description>靠自律坚持的人往往半途而废，靠乐趣坚持的人却停不下来。本文讲怎么把日记从「应该做的事」变成「想做的事」。 — Those who persist by discipline tend to quit; those who persist by enjoyment can&#x27;t stop. Here&#x27;s how to turn journaling from &quot;should&quot; into &quot;want.&quot;</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记缓解焦虑：把「说不清的担心」写清楚</title>
+      <link>https://tooapp.com/articles/journaling-for-anxiety.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-anxiety.html</guid>
+      <description>焦虑的本质常是「模糊的担心」。写日记能把它逼到纸上、逼具体，而具体之后，焦虑往往就小了一半。 — Anxiety is often a vague worry. Journaling forces it onto paper and into specifics — and once specific, it&#x27;s usually half its size.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>压力大时写日记：最便宜的减压方式</title>
+      <link>https://tooapp.com/articles/journaling-for-stress-relief.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-stress-relief.html</guid>
+      <description>压力不需要花钱解决，只需要一个出口。写日记把「扛着」变成「放下」，是被研究反复验证的减压法。 — Stress doesn&#x27;t need money to solve — just an outlet. Journaling turns &quot;carrying&quot; into &quot;setting down,&quot; a repeatedly validated way to decompress.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记能帮助走出抑郁吗？可以做与不该做的</title>
+      <link>https://tooapp.com/articles/journaling-for-depression.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-depression.html</guid>
+      <description>日记对情绪低落有一定支持作用，但它既不是万能药，也有使用不当的风险。本文讲清边界与方法。 — Journaling offers some support for low mood, but it&#x27;s neither a cure-all nor risk-free. This article clarifies the boundaries and methods.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>情绪追踪日记：从「心情不好」到「找到规律」</title>
+      <link>https://tooapp.com/articles/mood-tracking-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/mood-tracking-journal.html</guid>
+      <description>总觉得「最近状态差」，却说不清为什么？情绪追踪日记帮你把模糊的低落，变成可分析的规律。 — You feel &quot;off lately&quot; but can&#x27;t say why? Mood-tracking journaling turns vague dips into analyzable patterns.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记提升自我认知：认识自己，是一切改变的开始</title>
+      <link>https://tooapp.com/articles/journaling-for-self-awareness.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-self-awareness.html</guid>
+      <description>很多人终其一生都不太了解自己。写日记是最平价、最持续的自我探索方式，让你慢慢看清自己是谁。 — Many never truly know themselves. Journaling is the cheapest, most sustained form of self-exploration, slowly revealing who you are.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>感恩练习与心理健康：被科学验证的幸福法</title>
+      <link>https://tooapp.com/articles/journaling-for-gratitude-mental-health.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-gratitude-mental-health.html</guid>
+      <description>感恩不只是美德，更是一种可训练的「注意力习惯」。大量研究证实，它能切实改善情绪与心理健康。 — Gratitude isn&#x27;t just a virtue but a trainable &quot;attention habit.&quot; Extensive research confirms it genuinely improves mood and mental health.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用日记重建自信：看到你其实做到了多少</title>
+      <link>https://tooapp.com/articles/journaling-for-self-esteem.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-self-esteem.html</guid>
+      <description>低自尊的人习惯放大失败、忽略成绩。日记能纠正这种「认知偏差」，让你重新看到真实、完整的自己。 — Low self-esteem magnifies failures and ignores wins. A journal corrects this cognitive bias, letting you see a truer, fuller self.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>用日记管理愤怒：把火气变成一次冷静的对话</title>
+      <link>https://tooapp.com/articles/journaling-for-anger-management.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-anger-management.html</guid>
+      <description>愤怒本身不是坏事，坏的是失控。写日记给你一个安全的发泄口，把「当场爆发」变成「事后处理」。 — Anger itself isn&#x27;t bad — losing control is. A journal gives you a safe vent, turning &quot;blow up on the spot&quot; into &quot;handle it after.&quot;</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>悲伤时的写作：与失去共处的一种方式</title>
+      <link>https://tooapp.com/articles/journaling-for-grief.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-grief.html</guid>
+      <description>面对失去，语言常常是苍白的——但写下来，依然是一种有效而温柔的陪伴方式。本文谈悲伤时的写作。 — Facing loss, words often feel pale — yet writing remains an effective, gentle companionship. This is about writing in grief.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>正念日记：把注意力拉回此刻</title>
+      <link>https://tooapp.com/articles/journaling-for-mindfulness.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-mindfulness.html</guid>
+      <description>我们的大部分痛苦，来自对过去的懊悔和对未来的担忧。正念日记通过「记录此刻」，把你拉回唯一真实的那一瞬。 — Most of our suffering comes from regret over the past and worry about the future. Mindfulness journaling, by recording the present, pulls you back to the only real moment.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>睡前写日记：帮你更快入睡的方式</title>
+      <link>https://tooapp.com/articles/journaling-for-sleep.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-sleep.html</guid>
+      <description>睡不着往往不是身体问题，而是「脑子停不下来」。睡前把念头写下来，是公认有效的助眠方法。 — Insomnia is often not the body but a mind that won&#x27;t stop. Writing down your thoughts before bed is a well-recognized sleep aid.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>职业倦怠期，写日记能帮上什么忙</title>
+      <link>https://tooapp.com/articles/journaling-for-burnout.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-burnout.html</guid>
+      <description>倦怠不是「累了休息一下就好」，而是一种持续的耗竭。日记能帮你识别信号、厘清边界、慢慢找回自己。 — Burnout isn&#x27;t &quot;tired, just rest&quot; but a sustained depletion. A journal helps you spot the signals, clarify boundaries and slowly find yourself again.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>心理咨询中的日记：如何让治疗更有效</title>
+      <link>https://tooapp.com/articles/therapy-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/therapy-journaling.html</guid>
+      <description>如果你正在做心理咨询，日记是极好的辅助工具：它帮你在两次咨询之间保持觉察，也让咨询师更懂你。 — If you&#x27;re in counseling, a journal is an excellent adjunct: it keeps you aware between sessions and helps your therapist understand you better.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>CBT 日记：用写作识别并纠正自动负面思维</title>
+      <link>https://tooapp.com/articles/cbt-journaling.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/cbt-journaling.html</guid>
+      <description>认知行为疗法（CBT）的核心工具之一就是「思维记录」。把它变成日记练习，你能学会质疑那些自动冒出的负面念头。 — One core tool of cognitive-behavioral therapy (CBT) is the thought record. Turned into a journaling practice, it teaches you to question automatic negative thoughts.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写日记理清思路：在混乱中找回清醒</title>
+      <link>https://tooapp.com/articles/journaling-for-clarity.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-clarity.html</guid>
+      <description>脑子一团乱时，别硬想。把问题写下来，你会发现混乱自动分层——这就是写作理清思路的魔力。 — When your head is a mess, don&#x27;t force thinking. Write the problem down and the chaos layers itself — that&#x27;s the magic of writing for clarity.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>学生党如何写日记：把混乱的校园生活理出头绪</title>
+      <link>https://tooapp.com/articles/journaling-for-students.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-students.html</guid>
+      <description>课业、社团、人际、未来——学生时代的注意力被撕成很多块。日记是你重新拼回自己的那张桌子。 — Classes, clubs, friends, the future — student attention gets torn into pieces. A journal is the desk where you reassemble yourself.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>职场人写日记：在忙碌里保持清醒</title>
+      <link>https://tooapp.com/articles/journaling-for-professionals.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-professionals.html</guid>
+      <description>职场的最大风险不是加班，是「忙到没有时间想」。日记是少数能把你从执行者拉回思考者的工具。 — The biggest career risk isn&#x27;t overtime — it&#x27;s &quot;too busy to think.&quot; A journal pulls you back from doer to thinker.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>旅行日记：让风景不只停在照片里</title>
+      <link>https://tooapp.com/articles/journaling-for-travelers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-travelers.html</guid>
+      <description>照片记录了「去了哪」，却记不下「当时感受到了什么」。旅行日记补上照片缺失的那一半。 — Photos record where you went, not what you felt. A travel journal fills in the half photos miss.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>创业者写日记：在不确定中保持判断力</title>
+      <link>https://tooapp.com/articles/journaling-for-entrepreneurs.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-entrepreneurs.html</guid>
+      <description>创业是持续做决策的过程。日记是你最私密的董事会，帮你把冲动和判断分开。 — Entrepreneurship is continuous decision-making. A journal is your most private boardroom, separating impulse from judgment.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>父母写日记：记录孩子，也照顾自己</title>
+      <link>https://tooapp.com/articles/journaling-for-parents.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-parents.html</guid>
+      <description>孩子的成长只发生一次，而父母自己的情绪也需要出口。日记同时完成这两件事。 — A child&#x27;s growth happens once, and a parent&#x27;s emotions need an outlet. A journal does both.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>创作者写日记：给灵感一个落脚的地方</title>
+      <link>https://tooapp.com/articles/journaling-for-creatives.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-creatives.html</guid>
+      <description>灵感来得快、走得也快。日记是创作者的素材库、情绪开关和复盘工具，三合一。 — Inspiration comes and goes fast. A journal is a creator&#x27;s material library, emotion switch and review tool in one.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>程序员写日记：把「踩过的坑」变成资产</title>
+      <link>https://tooapp.com/articles/journaling-for-developers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-developers.html</guid>
+      <description>程序员每天都在解决问题，但很少复盘问题。日记把你的调试经验从「一次性」变成「可复用」。 — Developers solve problems daily but rarely review them. A journal turns debugging experience from one-off into reusable.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>教师写日记：在重复的教学里保持初心</title>
+      <link>https://tooapp.com/articles/journaling-for-teachers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-teachers.html</guid>
+      <description>教师每天面对相似的内容和面孔，最容易磨损的是热情。日记帮你看见那些「微小但真实」的变化。 — Teachers face similar content and faces daily; enthusiasm wears fastest. A journal helps you see the small but real changes.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>医护写日记：接住别人，也接住自己</title>
+      <link>https://tooapp.com/articles/journaling-for-healthcare-workers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-healthcare-workers.html</guid>
+      <description>医护每天接住很多人的痛苦，却很少有机会接住自己的。日记是一个安全、私密的情绪缓冲层。 — Healthcare workers catch many people&#x27;s pain daily, rarely their own. A journal is a safe, private emotional buffer.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>运动员写日记：训练之外的第二条起跑线</title>
+      <link>https://tooapp.com/articles/journaling-for-athletes.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-athletes.html</guid>
+      <description>顶尖运动员的差距，常常不在身体，在心理。日记是训练日志，也是竞技心理的调节器。 — The gap among elite athletes is often mental, not physical. A journal is both a training log and a competitive-psychology regulator.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>写作者写日记：让「写」成为不需要毅力的事</title>
+      <link>https://tooapp.com/articles/journaling-for-writers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-writers.html</guid>
+      <description>对写作者，日记是每天的热身、素材库和情绪出口。它训练的不是文笔，是「坐下来就写」的肌肉。 — For writers, a journal is a daily warm-up, material library and emotional outlet. It trains not style but the muscle of sitting down and writing.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>管理者写日记：在「对人负责」里保持清醒</title>
+      <link>https://tooapp.com/articles/journaling-for-managers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-managers.html</guid>
+      <description>管理者最难的功课是「对人的判断」。日记帮你把主观印象，变成可复盘、可修正的依据。 — A manager&#x27;s hardest lesson is judging people. A journal turns subjective impressions into reviewable, correctable evidence.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>自由职业者写日记：在没人管的日子里管好自己</title>
+      <link>https://tooapp.com/articles/journaling-for-freelancers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-freelancers.html</guid>
+      <description>自由职业的难题不是没自由，是「没人管」——节奏、情绪、财务，全得自己扛。日记是你的隐形合伙人。 — Freelancing&#x27;s trouble isn&#x27;t lack of freedom but lack of a boss — rhythm, mood and finances all fall on you. A journal is your invisible partner.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>退休后写日记：给新生活找一条线索</title>
+      <link>https://tooapp.com/articles/journaling-for-retirement.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-retirement.html</guid>
+      <description>退休不是人生的尾声，是第一次「时间全归自己」。日记帮你为这段新生活找到方向和意义。 — Retirement isn&#x27;t an epilogue but the first time all your time is yours. A journal helps you find direction and meaning.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>青少年写日记：在情绪的暴风眼里找到自己</title>
+      <link>https://tooapp.com/articles/journaling-for-teenagers.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journaling-for-teenagers.html</guid>
+      <description>青春期情绪起伏大、身份在塑造、又不想被人看穿。日记是一个没有评判、完全安全的私人空间。 — Adolescence brings wild moods, forming identity and a wish to hide it. A journal is a judgment-free, fully safe private space.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Noteit 对比 Day One：两款日记 App 该怎么选？</title>
+      <link>https://tooapp.com/articles/noteit-vs-day-one.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/noteit-vs-day-one.html</guid>
+      <description>Day One 是老牌全能选手，Noteit 是苹果生态里更轻、更私密的路线。选哪个，取决于你要「功能多」还是「上手快、数据在本地」。 — Day One is the seasoned all-rounder; Noteit takes a lighter, more private path in the Apple ecosystem. The choice hinges on &quot;more features&quot; vs &quot;faster, local-first.&quot;</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Noteit 对比 Journey：日记 App 的两种性格</title>
+      <link>https://tooapp.com/articles/noteit-vs-journey.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/noteit-vs-journey.html</guid>
+      <description>Journey 以引导式写作和跨平台著称，Noteit 更偏向苹果原生的顺滑与私密。看你要「被引导」还是「自主记录」。 — Journey is known for guided writing and cross-platform reach; Noteit leans Apple-native smoothness and privacy. Guided vs self-directed.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Noteit 对比 Apple Journal：自带的够用吗？</title>
+      <link>https://tooapp.com/articles/noteit-vs-apple-journal.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/noteit-vs-apple-journal.html</guid>
+      <description>Apple Journal 免费、系统级，胜在零成本上手；Noteit 在 AI 摘要、回顾体验和跨设备一致性上更进一步。 — Apple Journal is free and system-level, winning on zero-cost onboarding; Noteit goes further with AI summaries, review experience and cross-device consistency.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Noteit 对比 Notion：日记该用哪种工具？</title>
+      <link>https://tooapp.com/articles/noteit-vs-notion.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/noteit-vs-notion.html</guid>
+      <description>Notion 是万能工作台，写日记只是它的一种用途；Noteit 是专为日记设计的工具，专注带来的顺滑，是通用工具难以替代的。 — Notion is a universal workspace where journaling is just one use; Noteit is built for journaling, and that focus brings a smoothness general tools can&#x27;t match.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Noteit 对比 Bear：笔记和日记不是一回事</title>
+      <link>https://tooapp.com/articles/noteit-vs-bear.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/noteit-vs-bear.html</guid>
+      <description>Bear 是一款优秀的 Markdown 笔记工具，但「日记」需要的不只是记下来，还有时间维度、情绪回顾和长期坚持。 — Bear is an excellent Markdown note app, but journaling needs more than capture — it needs a time dimension, emotional review and long-term persistence.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>2026 年最好的 iOS 日记 App 怎么选</title>
+      <link>https://tooapp.com/articles/best-journal-app-ios.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-journal-app-ios.html</guid>
+      <description>iOS 上的日记 App 各有侧重：有的全能、有的轻快、有的主打 AI、有的主打隐私。这篇帮你按需求找到最合适的那个。 — iOS journal apps differ: some all-round, some light, some AI-first, some privacy-first. This helps you find the right fit by need.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>最注重隐私的日记 App 长什么样</title>
+      <link>https://tooapp.com/articles/best-private-journal-app.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-private-journal-app.html</guid>
+      <description>日记是最私密的文字，隐私不该是附加功能，而应是设计的前提。这篇文章教你怎么判断一个日记 App 是否真的尊重隐私。 — A journal is your most private writing; privacy shouldn&#x27;t be an add-on but a design premise. Here&#x27;s how to judge whether a journal app truly respects privacy.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>带 AI 的日记 App 能帮你做什么？</title>
+      <link>https://tooapp.com/articles/best-ai-journal-app.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-ai-journal-app.html</guid>
+      <description>AI 日记不是替你写，而是帮你看懂自己写的东西：提炼要点、追踪情绪、发现反复出现的主题。 — An AI journal doesn&#x27;t write for you — it helps you understand what you wrote: distilling points, tracking mood, spotting recurring themes.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>免费还是付费：日记 App 值不值得花钱</title>
+      <link>https://tooapp.com/articles/free-vs-paid-journal-app.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/free-vs-paid-journal-app.html</guid>
+      <description>日记 App 的付费，买的通常不是「更多功能」，而是「更好的坚持」。这篇帮你判断这钱花得值不值。 — Paying for a journal app usually buys not &quot;more features&quot; but &quot;better persistence.&quot; This helps you judge whether it&#x27;s worth it.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>支持 iCloud 同步的日记 App 好在哪</title>
+      <link>https://tooapp.com/articles/journal-app-with-icloud-sync.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journal-app-with-icloud-sync.html</guid>
+      <description>同步不是锦上添花，而是「随手就能写」的前提。iCloud 同步让日记在你的苹果设备间无缝流动，又留在你自己的账户体系里。 — Sync isn&#x27;t a bonus but the premise of &quot;write whenever.&quot; iCloud sync makes your journal flow between Apple devices while staying in your own account.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>在 iPad 上写日记：大屏带来的不同</title>
+      <link>https://tooapp.com/articles/journal-app-for-ipad.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/journal-app-for-ipad.html</guid>
+      <description>iPad 的大屏和 Apple Pencil，让写日记从「敲字」变成「书写」。选对 App，iPad 会成为最有仪式感的日记工具。 — iPad&#x27;s big screen and Apple Pencil turn journaling from typing into writing. With the right app, iPad becomes the most ceremonial journal tool.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>在 Mac 上写日记：长文和回顾的最佳场所</title>
+      <link>https://tooapp.com/articles/best-journal-app-mac.html</link>
+      <guid isPermaLink="true">https://tooapp.com/articles/best-journal-app-mac.html</guid>
+      <description>如果说手机适合随手记，Mac 就适合「坐下来认真写」。全尺寸键盘、大屏、多任务，让 Mac 成为深度日记的首选。 — If the phone suits jots, the Mac suits &quot;sitting down to write seriously.&quot; Full keyboard, big screen, multitasking make it the pick for deep journaling.</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>什么是 RSS 阅读器？信息爆炸时代为什么更需要它</title>
       <link>https://tooapp.com/articles/what-is-rss-reader.html</link>

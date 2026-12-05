@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>iCloud 同步：手机、iPad、Mac 上的日记保持一致 | iCloud Sync: Keep Your Journal Consistent Across iPhone, iPad and Mac</title>
+  <meta name="description" content="日记 App 的 iCloud 同步如何工作？它怎样在保证隐私的前提下实现多端一致，适合哪些使用场景？ | How iCloud sync works in a journaling app, how it stays private while keeping devices consistent, and when it helps.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/articles/icloud-sync-journal.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/icloud-sync-journal.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/icloud-sync-journal.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/icloud-sync-journal.html">
+  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/articles/icloud-sync-journal.html">
+  <meta property="og:title" content="iCloud 同步：手机、iPad、Mac 上的日记保持一致 | iCloud Sync: Keep Your Journal Consistent Across iPhone, iPad and Mac">
+  <meta property="og:description" content="日记 App 的 iCloud 同步如何工作？它怎样在保证隐私的前提下实现多端一致，适合哪些使用场景？">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/noteit/icon.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="iCloud 同步：手机、iPad、Mac 上的日记保持一致 | iCloud Sync: Keep Your Journal Consistent Across iPhone, iPad and Mac">
+  <meta name="twitter:description" content="日记 App 的 iCloud 同步如何工作？它怎样在保证隐私的前提下实现多端一致，适合哪些使用场景？">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/noteit/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#30D158">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "iCloud 同步：手机、iPad、Mac 上的日记保持一致",
+  "description": "日记 App 的 iCloud 同步如何工作？它怎样在保证隐私的前提下实现多端一致，适合哪些使用场景？",
+  "url": "https://tooapp.com/articles/icloud-sync-journal.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "zh-Hans",
+  "articleSection": "核心功能",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #30D158 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #30D158;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #30D158 8%, var(--surface));
+      border-left: 4px solid #30D158;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #30D158;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Too Apps 首页">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+    </nav>
+    <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
+      <span class="lang-zh" aria-hidden="true">EN</span>
+      <span class="lang-en" aria-hidden="true">中文</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="/" data-zh="首页" data-en="Home">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page" data-zh="iCloud 同步：手机、iPad、Mac 上的日记保持一致" data-en="iCloud Sync: Keep Your Journal Consistent Across iPhone, iPad and Mac">iCloud 同步：手机、iPad、Mac 上的日记保持一致</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow" data-zh="核心功能 · 同步" data-en="Core Features · Sync">核心功能 · 同步</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span data-zh="iCloud 同步：手机、iPad、Mac 上的日记保持一致" data-en="iCloud Sync: Keep Your Journal Consistent Across iPhone, iPad and Mac">iCloud 同步：手机、iPad、Mac 上的日记保持一致</span>
+    </h1>
+    <p class="article-hero-summary" data-zh="在手机上写一半、想在电脑上接着写？iCloud 同步让多设备记录无缝衔接，同时不牺牲本地优先的隐私。" data-en="Start on your phone, finish on your computer? iCloud sync makes multi-device journaling seamless without sacrificing local-first privacy.">在手机上写一半、想在电脑上接着写？iCloud 同步让多设备记录无缝衔接，同时不牺牲本地优先的隐私。</p>
+    <p class="article-meta" data-zh="作者：oBlank · 2026年12月" data-en="By Yuhao Deng · December 2026">作者：oBlank · 2026年12月</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/noteit/icon.jpg" alt="Noteit 图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">Noteit</p>
+        <p class="app-callout-desc" data-zh="Noteit（简单记）是一款本地优先的 AI 日记与笔记 App，用智能摘要帮你回溯思绪、留住生活，支持 iPhone、iPad 与 Mac。" data-en="Noteit is a local-first AI journal and notes app that helps you capture thoughts and revisit your life with smart summaries. For iPhone, iPad and Mac.">Noteit（简单记）是一款本地优先的 AI 日记与笔记 App，用智能摘要帮你回溯思绪、留住生活，支持 iPhone、iPad 与 Mac。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%AE%80%E5%8D%95%E8%AE%B0-%E7%A7%81%E5%AF%86%E6%97%A5%E8%AE%B0%E7%AC%94%E8%AE%B0-%E5%86%99%E4%BD%9C%E4%B8%8E%E7%94%9F%E6%B4%BB%E8%AE%B0%E5%BD%95-ai%E6%94%AF%E6%8C%81/id1659178001?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载 Noteit">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="免费下载" data-en="Free Download">免费下载</span>
+          </a>
+          <a href="/apps/noteit.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p data-zh="现代人的记录是分散的：灵感来在手机上，长文想在电脑上写，读书笔记想在 iPad 上做。如果这些设备各自为政，日记就会被撕碎。" data-en="Modern recording is scattered: inspiration strikes on the phone, long writing happens on the computer, reading notes on the iPad. If the devices act alone, the journal gets torn apart.">现代人的记录是分散的：灵感来在手机上，长文想在电脑上写，读书笔记想在 iPad 上做。如果这些设备各自为政，日记就会被撕碎。</p>
+
+      <p data-zh="iCloud 同步做的，是让它们变成「同一本日记的不同入口」。" data-en="iCloud sync turns them into &quot;different doors to the same journal.&quot;">iCloud 同步做的，是让它们变成「同一本日记的不同入口」。</p>
+
+      <h2 data-zh="同步带来的一致体验" data-en="The consistency sync brings">同步带来的一致体验</h2>
+
+      <p data-zh="你在通勤路上用手机随手记一句，回家打开 Mac 就是同一条；在 iPad 上整理标签，手机端立刻更新。你永远在写「同一本日记」，而不是三本互相孤立的。" data-en="A line you jot on the phone during the commute appears on the Mac at home; tags you sort on the iPad update on the phone at once. You&#x27;re always writing the same journal, not three isolated ones.">你在通勤路上用手机随手记一句，回家打开 Mac 就是同一条；在 iPad 上整理标签，手机端立刻更新。你永远在写「同一本日记」，而不是三本互相孤立的。</p>
+
+      <p data-zh="对同时使用多设备的苹果用户来说，这几乎是刚需。" data-en="For Apple users on multiple devices, this is close to essential.">对同时使用多设备的苹果用户来说，这几乎是刚需。</p>
+
+      <h2 data-zh="同步和隐私如何兼得" data-en="How sync and privacy coexist">同步和隐私如何兼得</h2>
+
+      <p data-zh="有人担心「一同步，日记不就上云了吗」。关键在于设计的取向：iCloud 同步是「可选」而非「强制」，且数据在 Apple 的加密体系下传输存储，比第三方服务器更可控。" data-en="Some worry &quot;syncing means it&#x27;s on the cloud.&quot; The key is design intent: iCloud sync is optional, not forced, and data travels and rests within Apple&#x27;s encryption, more controllable than a third-party server.">有人担心「一同步，日记不就上云了吗」。关键在于设计的取向：iCloud 同步是「可选」而非「强制」，且数据在 Apple 的加密体系下传输存储，比第三方服务器更可控。</p>
+
+      <p data-zh="更重要的原则是：即便你选择不同步，App 也要能在纯本地模式下完整工作。同步是锦上添花，不是前提。" data-en="The deeper principle: even if you opt out of syncing, the app must work fully in pure local mode. Sync is a bonus, not a precondition.">更重要的原则是：即便你选择不同步，App 也要能在纯本地模式下完整工作。同步是锦上添花，不是前提。</p>
+
+      <h2 data-zh="什么情况下你最需要它" data-en="When you need it most">什么情况下你最需要它</h2>
+
+      <p data-zh="一是「多设备党」：手机、平板、电脑都在用。二是「长文写作者」：习惯先在手机起头、电脑上扩写。三是「换机用户」：iCloud 让新设备登录即恢复全部历史。" data-en="One, the multi-device user: phone, tablet and computer all in play. Two, the long-form writer who starts on the phone and expands on the computer. Three, the upgrader: iCloud restores full history when you sign into a new device.">一是「多设备党」：手机、平板、电脑都在用。二是「长文写作者」：习惯先在手机起头、电脑上扩写。三是「换机用户」：iCloud 让新设备登录即恢复全部历史。</p>
+
+      <p data-zh="Noteit 的 iCloud 同步让这些场景顺畅落地，同时保留了「不想同步就不用同步」的自由。" data-en="Noteit&#x27;s iCloud sync handles these scenarios smoothly while preserving the freedom to skip syncing if you prefer.">Noteit 的 iCloud 同步让这些场景顺畅落地，同时保留了「不想同步就不用同步」的自由。</p>
+
+      <div class="tip-box">
+        <p class="tip-label" data-zh="实战提示" data-en="Practical Tip">实战提示</p>
+        <p data-zh="同步偶尔会有延迟属正常，别急着以为「丢数据」。确认所有设备已登录同一 Apple ID、iCloud 有余量即可。" data-en="Occasional sync delay is normal — don&#x27;t panic about &quot;lost data.&quot; Just confirm all devices use the same Apple ID and iCloud has space.">同步偶尔会有延迟属正常，别急着以为「丢数据」。确认所有设备已登录同一 Apple ID、iCloud 有余量即可。</p>
+      </div>
+
+      <h2 data-zh="推荐工具：Noteit" data-en="Recommended Tool: Noteit">推荐工具：Noteit</h2>
+
+      <p data-zh="想把上面的方法变成日常习惯？本文提到的思路，&lt;a href=&#x27;/apps/noteit.html&#x27;&gt;Noteit&lt;/a&gt; 都能帮你落地。" data-en="Want to turn these methods into a daily habit? &lt;a href=&#x27;/apps/noteit.html&#x27;&gt;Noteit&lt;/a&gt; helps you put them to work.">想把上面的方法变成日常习惯？本文提到的思路，<a href='/apps/noteit.html'>Noteit</a> 都能帮你落地。</p>
+
+      <ul>
+        <li data-zh="&lt;strong&gt;AI 智能摘要：&lt;/strong&gt;自动梳理长日记的要点，让回忆和复盘一目了然。" data-en="&lt;strong&gt;AI summaries:&lt;/strong&gt; automatically distill your long entries into key points so reflection is easy."><strong>AI 智能摘要：</strong>自动梳理长日记的要点，让回忆和复盘一目了然。</li>
+        <li data-zh="&lt;strong&gt;本地优先与隐私：&lt;/strong&gt;内容默认存在设备本地，可用 Face ID / Touch ID 加锁，数据真正属于你。" data-en="&lt;strong&gt;Local-first and private:&lt;/strong&gt; your entries stay on your device by default and can be locked with Face ID or Touch ID."><strong>本地优先与隐私：</strong>内容默认存在设备本地，可用 Face ID / Touch ID 加锁，数据真正属于你。</li>
+        <li data-zh="&lt;strong&gt;时间轴回顾：&lt;/strong&gt;「一年前的今天」把散落的记录串成时间线，随时回看自己的变化。" data-en="&lt;strong&gt;Timeline review:&lt;/strong&gt; an &quot;on this day&quot; view threads scattered entries into a timeline you can revisit."><strong>时间轴回顾：</strong>「一年前的今天」把散落的记录串成时间线，随时回看自己的变化。</li>
+        <li data-zh="&lt;strong&gt;全文搜索与多端同步：&lt;/strong&gt;按关键词瞬间找到任何一条，标签、分类与记录在 iPhone、iPad、Mac 间通过 iCloud 同步。" data-en="&lt;strong&gt;Full-text search and sync:&lt;/strong&gt; find any entry by keyword instantly, with tags, categories and notes synced across iPhone, iPad and Mac via iCloud."><strong>全文搜索与多端同步：</strong>按关键词瞬间找到任何一条，标签、分类与记录在 iPhone、iPad、Mac 间通过 iCloud 同步。</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/noteit/icon.jpg" alt="Noteit 图标" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">Noteit</p>
+        <p class="app-callout-desc" data-zh="免费下载 Noteit，从今天写下第一句开始。" data-en="Download Noteit for free and start with a single sentence today.">免费下载 Noteit，从今天写下第一句开始。</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/cn/app/%E7%AE%80%E5%8D%95%E8%AE%B0-%E7%A7%81%E5%AF%86%E6%97%A5%E8%AE%B0%E7%AC%94%E8%AE%B0-%E5%86%99%E4%BD%9C%E4%B8%8E%E7%94%9F%E6%B4%BB%E8%AE%B0%E5%BD%95-ai%E6%94%AF%E6%8C%81/id1659178001?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载 Noteit">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span data-zh="在 App Store 下载" data-en="Download on App Store">在 App Store 下载</span>
+          </a>
+          <a href="/apps/noteit.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+        </div>
+      </div>
+    </div>
+
+      <p data-zh="同步不是为了炫技，而是为了让「记录」这件事不被设备切换打断。" data-en="Sync isn&#x27;t for showing off — it keeps recording from being interrupted by switching devices.">同步不是为了炫技，而是为了让「记录」这件事不被设备切换打断。</p>
+
+      <p data-zh="Noteit 用 iCloud 把多设备缝成一本日记，也把「是否上云」的选择权留给你。" data-en="Noteit stitches multiple devices into one journal via iCloud while leaving the cloud choice to you.">Noteit 用 iCloud 把多设备缝成一本日记，也把「是否上云」的选择权留给你。</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo" aria-label="Too Apps 首页">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline" data-zh="独立开发 · 用心打磨" data-en="Indie crafted · Made with care">独立开发 · 用心打磨</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
+      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
+      <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
+    </nav>
+    <p class="footer-legal">
+      <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

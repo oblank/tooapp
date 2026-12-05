@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>The Decision Journal: Record Your Choices, Train Better Judgment</title>
+  <meta name="description" content="How to keep a decision journal — what to record, how to review, and how it reveals your biases and improves decisions.">
+  <meta name="author" content="Yuhao Deng · oBlank">
+
+  <!-- Canonical & hreflang -->
+  <link rel="canonical" href="https://tooapp.com/en/articles/decision-journal.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/decision-journal.html">
+  <link rel="alternate" hreflang="en" href="https://tooapp.com/en/articles/decision-journal.html">
+  <link rel="alternate" hreflang="x-default" href="https://tooapp.com/articles/decision-journal.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tooapp.com/en/articles/decision-journal.html">
+  <meta property="og:title" content="The Decision Journal: Record Your Choices, Train Better Judgment">
+  <meta property="og:description" content="How to keep a decision journal — what to record, how to review, and how it reveals your biases and improves decisions.">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/noteit/icon.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:site_name" content="Too Apps">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Decision Journal: Record Your Choices, Train Better Judgment">
+  <meta name="twitter:description" content="How to keep a decision journal — what to record, how to review, and how it reveals your biases and improves decisions.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/noteit/icon.jpg">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#30D158">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Decision Journal: Record Your Choices, Train Better Judgment",
+  "description": "How to keep a decision journal — what to record, how to review, and how it reveals your biases and improves decisions.",
+  "url": "https://tooapp.com/en/articles/decision-journal.html",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "en",
+  "articleSection": "Journaling Methods",
+  "author": {
+    "@type": "Person",
+    "name": "Yuhao Deng",
+    "alternateName": "oBlank",
+    "url": "https://tooapp.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Too Apps",
+    "url": "https://tooapp.com/"
+  }
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .article-hero {
+      padding-block: var(--sp-16) var(--sp-12);
+      background: linear-gradient(160deg,
+        color-mix(in srgb, #30D158 8%, var(--surface)) 0%,
+        var(--surface) 100%);
+    }
+    .article-hero-inner { max-width: 760px; }
+    .article-eyebrow {
+      font-size: var(--size-sm);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #30D158;
+      margin-bottom: var(--sp-4);
+    }
+    .article-hero-title {
+      font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl));
+      margin-bottom: var(--sp-6);
+    }
+    .article-hero-summary {
+      font-size: var(--size-md);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-8);
+      max-width: 58ch;
+    }
+    .article-meta {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      margin-bottom: var(--sp-8);
+    }
+    .article-layout {
+      display: grid;
+      grid-template-columns: 1fr min(680px, 100%) 1fr;
+      gap: var(--sp-8);
+      padding-block: var(--sp-16);
+    }
+    .article-layout > * { grid-column: 2; }
+    .prose h2 {
+      font-size: var(--size-xl);
+      margin-top: var(--sp-12);
+      margin-bottom: var(--sp-4);
+    }
+    .prose h3 {
+      font-size: var(--size-lg);
+      margin-top: var(--sp-8);
+      margin-bottom: var(--sp-3);
+    }
+    .prose p {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-6);
+      max-width: none;
+    }
+    .prose ul, .prose ol {
+      margin-bottom: var(--sp-6);
+      padding-left: var(--sp-6);
+    }
+    .prose li {
+      font-size: var(--size-base);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-2);
+    }
+    .prose strong { color: var(--text-primary); }
+    .app-callout {
+      background: var(--surface-raised);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: var(--sp-6);
+      display: flex;
+      gap: var(--sp-4);
+      align-items: flex-start;
+      margin-block: var(--sp-8);
+    }
+    .app-callout-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+    .app-callout-body { flex: 1; }
+    .app-callout-name {
+      font-size: var(--size-lg);
+      font-weight: 700;
+      margin-bottom: var(--sp-1);
+    }
+    .app-callout-desc {
+      font-size: var(--size-sm);
+      color: var(--text-secondary);
+      margin-bottom: var(--sp-4);
+      max-width: none;
+    }
+    .app-callout .cta-group { flex-wrap: wrap; }
+    .tip-box {
+      background: color-mix(in srgb, #30D158 8%, var(--surface));
+      border-left: 4px solid #30D158;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: var(--sp-4) var(--sp-6);
+      margin-block: var(--sp-6);
+    }
+    .tip-box p { margin-bottom: 0; font-size: var(--size-sm); }
+    .tip-label {
+      font-size: var(--size-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #30D158;
+      margin-bottom: var(--sp-2);
+    }
+    .breadcrumb {
+      font-size: var(--size-xs);
+      color: var(--text-tertiary);
+      padding-block: var(--sp-4);
+      display: flex;
+      gap: var(--sp-2);
+      align-items: center;
+    }
+    .breadcrumb a { color: var(--text-secondary); }
+    .breadcrumb a:hover { color: var(--blue); }
+    .breadcrumb-sep { color: var(--text-tertiary); }
+    @media (max-width: 768px) {
+      .app-callout { flex-direction: column; }
+      .article-layout { grid-template-columns: 1fr; padding-inline: var(--sp-4); }
+      .article-layout > * { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/en/" class="logo" aria-label="Too Apps home">
+      <span class="logo-mark">Too</span>
+      <span class="logo-mark">Apps</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/en/#apps">All Apps</a>
+      <a href="/en/articles/">Articles</a>
+      <a href="/en/apps/noteit.html">Noteit</a>
+    </nav>
+    <a class="lang-toggle" href="https://tooapp.com/articles/decision-journal.html" hreflang="zh-Hans" aria-label="切换到中文 / Switch to Chinese">
+      <span>中文</span>
+    </a>
+  </div>
+</header>
+
+<!-- ===================== BREADCRUMB ===================== -->
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="/en/articles/">Articles</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">The Decision Journal: Record Your Choices, Train Better Judgment</span>
+  </nav>
+</div>
+
+<!-- ===================== ARTICLE HERO ===================== -->
+<section class="article-hero" aria-labelledby="article-heading">
+  <div class="container article-hero-inner">
+    <p class="article-eyebrow">Journaling Methods · Decisions</p>
+    <h1 id="article-heading" class="article-hero-title">
+      <span>The Decision Journal: Record Your Choices, Train Better Judgment</span>
+    </h1>
+    <p class="article-hero-summary">The gap between experts and others is often judgment. A decision journal records the basis and outcome of each key choice, making judgment visibly improve.</p>
+    <p class="article-meta">By Yuhao Deng · December 2026</p>
+
+    <!-- Top CTA -->
+    <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/noteit/icon.jpg" alt="Noteit app icon" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">Noteit</p>
+        <p class="app-callout-desc">Noteit is a local-first AI journal and notes app that helps you capture thoughts and revisit your life with smart summaries. For iPhone, iPad and Mac.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/us/app/noteit-ai-journal-notes-diary/id1659178001" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="Download Noteit on the App Store">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span>Free Download</span>
+          </a>
+          <a href="/en/apps/noteit.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARTICLE BODY ===================== -->
+<main>
+  <div class="article-layout">
+    <article class="prose">
+      <p>We make choices daily yet rarely review "why I chose this then." The result: the same mistakes recur, because you can't see your judgment's patterns.</p>
+
+      <p>A decision journal files each important choice away, to be checked against outcomes and to calibrate yourself later.</p>
+
+      <h2 >The four elements to record</h2>
+
+      <p>One, situation: what choice I faced. Two, options: what possibilities I weighed. Three, reasons: why I picked this, and what I expected. Four, my emotional state then (calm, anxious, rushed?).</p>
+
+      <p>The fourth is often omitted yet crucial — many bad decisions aren't wrong judgments but ones "made in an emotional state." Recording it lets you tell when not to decide.</p>
+
+      <h2 >How to review it later</h2>
+
+      <p>Some time later (weeks or months), return to the record and check the outcome: was my expectation right? If not, was it lack of information, faulty logic, or emotional interference?</p>
+
+      <p>The key is separating luck from judgment. Sometimes a good result comes from luck, a bad one isn't necessarily poor decision-making. Over time you'll sense your true judgment level.</p>
+
+      <h2 >The long-term change it brings</h2>
+
+      <p>One, spotting your recurring traps — say, you lean toward hasty decisions when anxious. Two, accumulating rules of thumb: reviewing dozens of decisions, you distill your own judgment principles.</p>
+
+      <p>Both economics and psychology endorse this, since judgment is fundamentally a trainable meta-skill. Noteit's categories and tags keep decision records tidy.</p>
+
+      <div class="tip-box">
+        <p class="tip-label" >Practical Tip</p>
+        <p >Record only "important, low-reversibility" decisions — a job change, a large expense, a key relationship. Recording everything drowns the important ones.</p>
+      </div>
+
+      <h2 >Recommended Tool: Noteit</h2>
+
+      <p>Want to turn these methods into a daily habit? <a href='/en/apps/noteit.html'>Noteit</a> helps you put them to work.</p>
+
+      <ul>
+        <li ><strong>AI summaries:</strong> automatically distill your long entries into key points so reflection is easy.</li>
+        <li ><strong>Local-first and private:</strong> your entries stay on your device by default and can be locked with Face ID or Touch ID.</li>
+        <li ><strong>Timeline review:</strong> an "on this day" view threads scattered entries into a timeline you can revisit.</li>
+        <li ><strong>Full-text search and sync:</strong> find any entry by keyword instantly, with tags, categories and notes synced across iPhone, iPad and Mac via iCloud.</li>
+      </ul>
+
+      <div class="app-callout">
+      <img class="app-callout-icon" src="/assets/img/apps/noteit/icon.jpg" alt="Noteit app icon" width="64" height="64" loading="lazy">
+      <div class="app-callout-body">
+        <p class="app-callout-name">Noteit</p>
+        <p class="app-callout-desc">Download Noteit for free and start with a single sentence today.</p>
+        <div class="cta-group">
+          <a href="https://apps.apple.com/us/app/noteit-ai-journal-notes-diary/id1659178001" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="Download Noteit on the App Store">
+            <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span>Download on App Store</span>
+          </a>
+          <a href="/en/apps/noteit.html" class="btn btn-card-detail">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+      <p>Better judgment comes not from talent but from reviewing how you think. The decision journal is the most practical tool on that path.</p>
+
+      <p>Build a "decisions" category in Noteit, and let each important choice become your future textbook.</p>
+
+    </article>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/en/" class="logo" aria-label="Too Apps home">
+        <span class="logo-mark">Too</span><span class="logo-mark">Apps</span>
+      </a>
+      <p class="footer-tagline">Indie crafted · Made with care</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/articles/">Articles</a>
+      <a href="/en/apps/noteit.html">Noteit</a>
+      <a href="/en/apps/rss-reader.html">知了 RSS</a>
+      <a href="/en/apps/mahjong-ai.html">Mahjong AI</a>
+    </nav>
+    <p class="footer-legal">
+      <span>© 2026 Yuhao Deng. All rights reserved.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

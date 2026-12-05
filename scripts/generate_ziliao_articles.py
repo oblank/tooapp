@@ -193,29 +193,6 @@ PAGE_STYLE = (
 )
 
 
-HUB_STYLE = """<style>
-    .hub-hero { padding-block: var(--sp-16) var(--sp-10); background: linear-gradient(160deg, color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%, var(--surface) 100%); }
-    .hub-hero-inner { max-width: 760px; }
-    .hub-eyebrow { font-size: var(--size-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #5E5CE6; margin-bottom: var(--sp-4); }
-    .hub-title { font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl)); margin-bottom: var(--sp-6); }
-    .hub-sub { font-size: var(--size-md); color: var(--text-secondary); max-width: 62ch; }
-    .hub-wrap { max-width: 860px; margin-inline: auto; padding-block: var(--sp-12); }
-    .hub-group { margin-bottom: var(--sp-10); }
-    .hub-group h2 { font-size: var(--size-xl); margin-bottom: var(--sp-4); }
-    .hub-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2) var(--sp-6); }
-    .hub-list li { padding: var(--sp-2) 0; border-bottom: 1px solid var(--border-subtle); }
-    .hub-list a { color: var(--text-secondary); font-size: var(--size-sm); }
-    .hub-list a:hover { color: var(--blue); }
-    @media (max-width: 640px) { .hub-list { grid-template-columns: 1fr; } }
-  </style>"""
-
-
-# Combined category table: 知了 categories first (newest content), then mahjong.
-# Keys don't collide between the two sets, so a single ordered dict is enough.
-COMBINED_CATEGORIES = {**CATEGORIES, **mj.CATEGORIES}
-COMBINED_ARTICLES = list(ALL_ARTICLES) + list(mj.ALL_ARTICLES)
-
-
 def header_nav(lang: str, zh_url: str) -> str:
     """Site header with the 知了-oriented nav (all apps / articles / 知了)."""
     if lang == "zh":
@@ -546,245 +523,8 @@ def render_article(a: dict, lang: str) -> str:
 """
 
 
-def render_hub(lang: str) -> str:
-    """Combined hub: lists every 知了 and mahjong article, grouped by category."""
-    zh_url = f"{SITE}/articles/"
-    en_url = f"{SITE}/en/articles/"
-    url = zh_url if lang == "zh" else en_url
-    link_prefix = "/articles/" if lang == "zh" else "/en/articles/"
-    n = len(COMBINED_ARTICLES)
-
-    by_cat: dict[str, list[dict]] = {}
-    for a in COMBINED_ARTICLES:
-        by_cat.setdefault(a["cat"], []).append(a)
-
-    blocks = []
-    for key, (label_zh, label_en) in COMBINED_CATEGORIES.items():
-        items = by_cat.get(key)
-        if not items:
-            continue
-        links = "".join(
-            f'\n          <li><a href="{link_prefix}{a["slug"]}.html" '
-            f'{bi_attr(a["title"][0], a["title"][1], lang)}>'
-            f'{bi_text(a["title"][0], a["title"][1], lang)}</a></li>'
-            for a in items
-        )
-        blocks.append(
-            f"""
-      <section class="hub-group">
-        <h2 {bi_attr(label_zh, label_en, lang)}>{bi_text(label_zh, label_en, lang)}</h2>
-        <ul class="hub-list">{links}
-        </ul>
-      </section>"""
-        )
-
-    ld_name = "文章总览 · Articles" if lang == "zh" else "Articles Hub"
-    ld = {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": ld_name,
-        "url": url,
-        "inLanguage": "zh-Hans" if lang == "zh" else "en",
-        "author": {"@type": "Person", "name": "Yuhao Deng", "alternateName": "oBlank", "url": f"{SITE}/"},
-        "publisher": {"@type": "Organization", "name": "Too Apps", "url": f"{SITE}/"},
-    }
-
-    if lang == "zh":
-        html_attr, oglocale, oglocale_alt = 'lang="zh-Hans" data-lang="zh"', "zh_CN", "en_US"
-        doc_title = "文章总览 | Too Apps Articles"
-        meta_desc = (
-            f"共 {n} 篇中英双语文章：知了 RSS 阅读器的功能、场景与订阅源指南，以及麻将规则与策略。"
-            "| Bilingual articles on the 知了 RSS reader and mahjong."
-        )
-        og_desc = f"共 {n} 篇中英双语文章：知了 RSS 阅读器 + 麻将。"
-        tw_title = "Too Apps Articles"
-        tw_desc = meta_desc
-        rss_link = '  <link rel="alternate" type="application/rss+xml" title="文章 · Articles" href="/feed.xml">\n'
-        breadcrumb = """  <nav class="breadcrumb" aria-label="面包屑导航">
-    <a href="/" data-zh="首页" data-en="Home">首页</a>
-    <span class="breadcrumb-sep" aria-hidden="true">/</span>
-    <span aria-current="page" data-zh="文章" data-en="Articles">文章</span>
-  </nav>"""
-        hub_sub_zh = f"知了 RSS 阅读器的功能、场景与订阅源指南，以及麻将规则与策略——共 {n} 篇中英双语文章。"
-        hub_sub_en = f"Guides to the 知了 RSS reader plus mahjong rules and strategy — {n} bilingual articles."
-    else:
-        html_attr, oglocale, oglocale_alt = 'lang="en" data-lang="en"', "en_US", "zh_CN"
-        doc_title = "Articles Hub | Too Apps"
-        meta_desc = (
-            f"{n} bilingual articles: the 知了 RSS reader's features and scenarios, "
-            "plus mahjong rules and strategy."
-        )
-        og_desc = meta_desc
-        tw_title = "Too Apps Articles"
-        tw_desc = meta_desc
-        rss_link = ""
-        breadcrumb = """  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="/en/">Home</a>
-    <span class="breadcrumb-sep" aria-hidden="true">/</span>
-    <span aria-current="page">Articles</span>
-  </nav>"""
-        hub_sub_zh = f"Guides to the 知了 RSS reader plus mahjong rules and strategy — {n} bilingual articles."
-        hub_sub_en = hub_sub_zh
-
-    body = "".join(blocks)
-    return f"""<!DOCTYPE html>
-<html {html_attr}>
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{html.escape(doc_title)}</title>
-  <meta name="description" content="{attr(meta_desc)}">
-  <meta name="author" content="Yuhao Deng · oBlank">
-  <link rel="canonical" href="{url}">
-{hreflang_block(zh_url, en_url)}{rss_link}
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="{url}">
-  <meta property="og:title" content="{attr(doc_title)}">
-  <meta property="og:description" content="{attr(og_desc)}">
-  <meta property="og:image" content="{OG_IMAGE}">
-  <meta property="og:locale" content="{oglocale}">
-  <meta property="og:locale:alternate" content="{oglocale_alt}">
-  <meta property="og:site_name" content="Too Apps">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{attr(tw_title)}">
-  <meta name="twitter:description" content="{attr(tw_desc)}">
-  <meta name="twitter:image" content="{OG_IMAGE}">
-  <meta name="theme-color" content="{ACCENT}">
-  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
-  <script type="application/ld+json">
-  {json.dumps(ld, ensure_ascii=False, indent=2)}
-  </script>
-  <link rel="stylesheet" href="/assets/css/site.css">
-  {HUB_STYLE}
-</head>
-<body>
-{header_nav(lang, zh_url)}
-<div class="container">
-{breadcrumb}
-</div>
-<section class="hub-hero">
-  <div class="container hub-hero-inner">
-    <p class="hub-eyebrow" {bi_attr("知了 · 阅读 · 效率 · AI", "知了 · Reading · Focus · AI", lang)}>{bi_text("知了 · 阅读 · 效率 · AI", "知了 · Reading · Focus · AI", lang)}</p>
-    <h1 class="hub-title" {bi_attr("文章总览", "Articles Hub", lang)}>{bi_text("文章总览", "Articles Hub", lang)}</h1>
-    <p class="hub-sub" {bi_attr(hub_sub_zh, hub_sub_en, lang)}>
-      {bi_text(hub_sub_zh, hub_sub_en, lang)}
-    </p>
-    {app_callout(APP["cta_top_zh"], APP["cta_top_en"], "免费下载", "Free Download", lang)}
-  </div>
-</section>
-<main class="container hub-wrap">
-{body}
-</main>
-{footer(lang, zh_url)}
-<script src="/assets/js/site.js"></script>
-</body>
-</html>
-"""
-
-
-# ── Combined sitemap ──────────────────────────────────────────────────────
-def write_sitemap() -> None:
-    def url_entry(loc: str, lastmod: str, freq: str, priority: str, pair=None) -> list[str]:
-        out = [
-            "  <url>",
-            f"    <loc>{loc}</loc>",
-            f"    <lastmod>{lastmod}</lastmod>",
-            f"    <changefreq>{freq}</changefreq>",
-            f"    <priority>{priority}</priority>",
-        ]
-        if pair:
-            zh, en = pair
-            out.append(f'    <xhtml:link rel="alternate" hreflang="zh-Hans" href="{zh}"/>')
-            out.append(f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
-            out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{zh}"/>')
-        out.append("  </url>")
-        out.append("")
-        return out
-
-    # Static page pairs from the mahjong generator, minus its own hub entry
-    # (re-added below with the combined lastmod).
-    pairs = [
-        p for p in mj.PAGE_PAIRS
-        if p[0] not in ("/articles/", "/en/articles/")
-    ]
-    pairs.append(("/articles/", "/en/articles/", PUBLISHED, "0.7", "weekly"))
-    for a in mj.ALL_ARTICLES:
-        zh_path = f"/articles/{a['slug']}.html"
-        pairs.append((zh_path, f"/en{zh_path}", mj.PUBLISHED, "0.6", "monthly"))
-    for a in ALL_ARTICLES:
-        zh_path = f"/articles/{a['slug']}.html"
-        pairs.append((zh_path, f"/en{zh_path}", PUBLISHED, "0.6", "monthly"))
-
-    parts = [
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-        '        xmlns:xhtml="http://www.w3.org/1999/xhtml">',
-        "",
-    ]
-    for zh_path, en_path, lastmod, priority, freq in pairs:
-        zh_url, en_url = SITE + zh_path, SITE + en_path
-        parts += url_entry(zh_url, lastmod, freq, priority, pair=(zh_url, en_url))
-        parts += url_entry(en_url, lastmod, freq, priority, pair=(zh_url, en_url))
-    for path, lastmod, priority, freq in mj.SOLO_URLS:
-        parts += url_entry(SITE + path, lastmod, freq, priority)
-    parts.append("</urlset>")
-    parts.append("")
-    SITEMAP.write_text("\n".join(parts), encoding="utf-8")
-
-
-def write_feed() -> None:
-    """Emit one combined RSS 2.0 feed covering both article sets."""
-    pub = "Fri, 05 Dec 2026 00:00:00 +0800"
-    items = []
-    # Newest set first so 知了 articles lead the combined feed.
-    for a in ALL_ARTICLES:
-        link = f"{SITE}/articles/{a['slug']}.html"
-        desc = f"{a['summary'][0]} — {a['summary'][1]}"
-        items.append(
-            "    <item>\n"
-            f"      <title>{html.escape(a['title'][0])}</title>\n"
-            f"      <link>{link}</link>\n"
-            f'      <guid isPermaLink="true">{link}</guid>\n'
-            f"      <description>{html.escape(desc)}</description>\n"
-            f"      <pubDate>{pub}</pubDate>\n"
-            "    </item>"
-        )
-    mj_pub = "Sat, 15 Nov 2026 00:00:00 +0800"
-    for a in mj.ALL_ARTICLES:
-        link = f"{SITE}/articles/{a['slug']}.html"
-        desc = f"{a['summary'][0]} — {a['summary'][1]}"
-        items.append(
-            "    <item>\n"
-            f"      <title>{html.escape(a['title'][0])}</title>\n"
-            f"      <link>{link}</link>\n"
-            f'      <guid isPermaLink="true">{link}</guid>\n'
-            f"      <description>{html.escape(desc)}</description>\n"
-            f"      <pubDate>{mj_pub}</pubDate>\n"
-            "    </item>"
-        )
-    feed = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
-        "  <channel>\n"
-        "    <title>文章 · Articles — Too Apps</title>\n"
-        f"    <link>{SITE}/articles/</link>\n"
-        "    <description>中英双语文章：知了 RSS 阅读器的功能、场景与订阅指南，以及麻将规则与策略。"
-        "Bilingual articles on the 知了 RSS reader and mahjong.</description>\n"
-        "    <language>zh-cn</language>\n"
-        f'    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
-        f"    <lastBuildDate>{pub}</lastBuildDate>\n"
-        + "\n".join(items)
-        + "\n  </channel>\n</rss>\n"
-    )
-    FEED.write_text(feed, encoding="utf-8")
-
-
 def main() -> None:
-    # 1) Regenerate the mahjong set first (it owns its own pages); this is the
-    #    single command that rebuilds the whole article system.
-    mj.main()
-
-    # 2) Write the 知了 pages (zh + en twins).
+    # Write the 知了 pages (zh + en twins).
     ARTICLES_DIR.mkdir(exist_ok=True)
     EN_ARTICLES_DIR.mkdir(parents=True, exist_ok=True)
     seen = set()
@@ -796,15 +536,15 @@ def main() -> None:
         (ARTICLES_DIR / f"{slug}.html").write_text(render_article(a, "zh"), encoding="utf-8")
         (EN_ARTICLES_DIR / f"{slug}.html").write_text(render_article(a, "en"), encoding="utf-8")
 
-    # 3) Combined hub + sitemap + feed (covers both sets) — written last.
-    (ARTICLES_DIR / "index.html").write_text(render_hub("zh"), encoding="utf-8")
-    (EN_ARTICLES_DIR / "index.html").write_text(render_hub("en"), encoding="utf-8")
-    write_sitemap()
-    write_feed()
+    # The combined hub + sitemap + feed span every article set, so they are
+    # owned by site_build and rebuilt from all sets here. Running any one set
+    # generator therefore refreshes the shared outputs completely.
+    import site_build
+
+    site_build.write_all()
 
     print(
-        f"generated {len(ALL_ARTICLES)} 知了 articles x2 languages; "
-        f"combined hub/sitemap/feed cover {len(COMBINED_ARTICLES)} articles"
+        f"generated {len(ALL_ARTICLES)} 知了 articles x2 languages + shared hub/sitemap/feed"
     )
 
 

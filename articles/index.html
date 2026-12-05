@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>文章总览 | Too Apps Articles</title>
-  <meta name="description" content="共 150 篇中英双语文章：知了 RSS 阅读器的功能、场景与订阅源指南，以及麻将规则与策略。| Bilingual articles on the 知了 RSS reader and mahjong.">
+  <meta name="description" content="共 250 篇中英双语文章：Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。| Bilingual articles on Noteit, the 知了 RSS reader and mahjong.">
   <meta name="author" content="Yuhao Deng · oBlank">
   <link rel="canonical" href="https://tooapp.com/articles/">
   <link rel="alternate" hreflang="zh-Hans" href="https://tooapp.com/articles/">
@@ -15,16 +15,16 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tooapp.com/articles/">
   <meta property="og:title" content="文章总览 | Too Apps Articles">
-  <meta property="og:description" content="共 150 篇中英双语文章：知了 RSS 阅读器 + 麻将。">
-  <meta property="og:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
+  <meta property="og:description" content="共 250 篇中英双语文章：Noteit + 知了 + 麻将。">
+  <meta property="og:image" content="https://tooapp.com/assets/img/apps/noteit/icon.jpg">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="Too Apps">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Too Apps Articles">
-  <meta name="twitter:description" content="共 150 篇中英双语文章：知了 RSS 阅读器的功能、场景与订阅源指南，以及麻将规则与策略。| Bilingual articles on the 知了 RSS reader and mahjong.">
-  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/rss-reader/icon.jpg">
-  <meta name="theme-color" content="#5E5CE6">
+  <meta name="twitter:description" content="共 250 篇中英双语文章：Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略。| Bilingual articles on Noteit, the 知了 RSS reader and mahjong.">
+  <meta name="twitter:image" content="https://tooapp.com/assets/img/apps/noteit/icon.jpg">
+  <meta name="theme-color" content="#30D158">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <script type="application/ld+json">
   {
@@ -48,14 +48,18 @@
   </script>
   <link rel="stylesheet" href="/assets/css/site.css">
   <style>
-    .hub-hero { padding-block: var(--sp-16) var(--sp-10); background: linear-gradient(160deg, color-mix(in srgb, #5E5CE6 8%, var(--surface)) 0%, var(--surface) 100%); }
+    .hub-hero { padding-block: var(--sp-16) var(--sp-10); background: linear-gradient(160deg, color-mix(in srgb, #30D158 8%, var(--surface)) 0%, var(--surface) 100%); }
     .hub-hero-inner { max-width: 760px; }
-    .hub-eyebrow { font-size: var(--size-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #5E5CE6; margin-bottom: var(--sp-4); }
+    .hub-eyebrow { font-size: var(--size-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #30D158; margin-bottom: var(--sp-4); }
     .hub-title { font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl)); margin-bottom: var(--sp-6); }
     .hub-sub { font-size: var(--size-md); color: var(--text-secondary); max-width: 62ch; }
-    .hub-wrap { max-width: 860px; margin-inline: auto; padding-block: var(--sp-12); }
-    .hub-group { margin-bottom: var(--sp-10); }
-    .hub-group h2 { font-size: var(--size-xl); margin-bottom: var(--sp-4); }
+    .hub-wrap { max-width: 920px; margin-inline: auto; padding-block: var(--sp-12); }
+    .hub-app { margin-bottom: var(--sp-16); }
+    .hub-app-head { display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-6); padding-bottom: var(--sp-3); border-bottom: 2px solid var(--border-subtle); }
+    .hub-app-icon { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+    .hub-app-name { font-size: var(--size-2xl); margin: 0; }
+    .hub-group { margin-bottom: var(--sp-8); }
+    .hub-group h3 { font-size: var(--size-lg); margin-bottom: var(--sp-4); }
     .hub-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2) var(--sp-6); }
     .hub-list li { padding: var(--sp-2) 0; border-bottom: 1px solid var(--border-subtle); }
     .hub-list a { color: var(--text-secondary); font-size: var(--size-sm); }
@@ -73,7 +77,6 @@
     <nav class="site-nav" aria-label="主导航">
       <a href="/#apps" data-zh="全部应用" data-en="All Apps">全部应用</a>
       <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
-      <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
     </nav>
     <button class="lang-toggle" aria-label="Switch language / 切换语言" type="button">
       <span class="lang-zh" aria-hidden="true">EN</span>
@@ -90,23 +93,23 @@
 </div>
 <section class="hub-hero">
   <div class="container hub-hero-inner">
-    <p class="hub-eyebrow" data-zh="知了 · 阅读 · 效率 · AI" data-en="知了 · Reading · Focus · AI">知了 · 阅读 · 效率 · AI</p>
+    <p class="hub-eyebrow" data-zh="应用 · 阅读 · 写作 · AI" data-en="Apps · Reading · Writing · AI">应用 · 阅读 · 写作 · AI</p>
     <h1 class="hub-title" data-zh="文章总览" data-en="Articles Hub">文章总览</h1>
-    <p class="hub-sub" data-zh="知了 RSS 阅读器的功能、场景与订阅源指南，以及麻将规则与策略——共 150 篇中英双语文章。" data-en="Guides to the 知了 RSS reader plus mahjong rules and strategy — 150 bilingual articles.">
-      知了 RSS 阅读器的功能、场景与订阅源指南，以及麻将规则与策略——共 150 篇中英双语文章。
+    <p class="hub-sub" data-zh="Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略——共 250 篇中英双语文章。" data-en="Guides to Noteit, the 知了 RSS reader and mahjong — 250 bilingual articles.">
+      Noteit 日记笔记、知了 RSS 阅读器，以及麻将规则与策略——共 250 篇中英双语文章。
     </p>
     <div class="app-callout">
-      <img class="app-callout-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS 阅读器图标" width="64" height="64" loading="lazy">
+      <img class="app-callout-icon" src="/assets/img/apps/noteit/icon.jpg" alt="Noteit · 简单记 图标" width="64" height="64" loading="lazy">
       <div class="app-callout-body">
-        <p class="app-callout-name">知了</p>
-        <p class="app-callout-desc" data-zh="知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。" data-en="知了 is a smart RSS reader with AI summaries that helps you absorb what matters. For iPhone, iPad and Mac.">知了是一款 RSS 智能聚合阅读器，用 AI 摘要帮你高效获取信息，告别信息过载。支持 iPhone、iPad 与 Mac。</p>
+        <p class="app-callout-name">Noteit · 简单记</p>
+        <p class="app-callout-desc" data-zh="Noteit（简单记）是一款本地优先的 AI 日记与笔记 App，用智能摘要帮你回溯思绪、留住生活，支持 iPhone、iPad 与 Mac。" data-en="Noteit is a local-first AI journal and notes app that helps you capture thoughts and revisit your life with smart summaries. For iPhone, iPad and Mac.">Noteit（简单记）是一款本地优先的 AI 日记与笔记 App，用智能摘要帮你回溯思绪、留住生活，支持 iPhone、iPad 与 Mac。</p>
         <div class="cta-group">
-          <a href="https://apps.apple.com/cn/app/%E7%9F%A5%E4%BA%86-rss%E6%99%BA%E8%83%BD%E8%81%9A%E5%90%88%E9%98%85%E8%AF%BB/id1525056652?uo=4" class="btn btn-store" target="_blank" rel="noopener"
-             aria-label="在 App Store 下载知了">
+          <a href="https://apps.apple.com/cn/app/%E7%AE%80%E5%8D%95%E8%AE%B0-%E7%A7%81%E5%AF%86%E6%97%A5%E8%AE%B0%E7%AC%94%E8%AE%B0-%E5%86%99%E4%BD%9C%E4%B8%8E%E7%94%9F%E6%B4%BB%E8%AE%B0%E5%BD%95-ai%E6%94%AF%E6%8C%81/id1659178001?uo=4" class="btn btn-store" target="_blank" rel="noopener"
+             aria-label="在 App Store 下载 Noteit · 简单记">
             <svg class="icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             <span data-zh="免费下载" data-en="Free Download">免费下载</span>
           </a>
-          <a href="/apps/rss-reader.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
+          <a href="/apps/noteit.html" class="btn btn-card-detail" data-zh="查看详情" data-en="Learn More">查看详情</a>
         </div>
       </div>
     </div>
@@ -114,240 +117,396 @@
 </section>
 <main class="container hub-wrap">
 
-      <section class="hub-group">
-        <h2 data-zh="入门与基础" data-en="Getting Started">入门与基础</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/what-is-rss-reader.html" data-zh="什么是 RSS 阅读器？信息爆炸时代为什么更需要它" data-en="What Is an RSS Reader? Why You Need One in the Age of Information Overload">什么是 RSS 阅读器？信息爆炸时代为什么更需要它</a></li>
-          <li><a href="/articles/why-use-rss-reader-2026.html" data-zh="2026 年，为什么还值得用 RSS 阅读器" data-en="Why an RSS Reader Is Still Worth It in 2026">2026 年，为什么还值得用 RSS 阅读器</a></li>
-          <li><a href="/articles/rss-vs-social-algorithm.html" data-zh="RSS vs 社交媒体算法：谁在决定你读什么" data-en="RSS vs Social Algorithms: Who Decides What You Read">RSS vs 社交媒体算法：谁在决定你读什么</a></li>
-          <li><a href="/articles/how-to-add-first-feed.html" data-zh="如何添加第一个订阅源：手把手新手教程" data-en="How to Add Your First Feed: A Hands-On Beginner Tutorial">如何添加第一个订阅源：手把手新手教程</a></li>
-          <li><a href="/articles/import-opml-migrate-feeds.html" data-zh="用 OPML 一键迁移：从 Feedly、Inoreader 搬家到知了" data-en="One-Click Migration with OPML: Move from Feedly or Inoreader to 知了">用 OPML 一键迁移：从 Feedly、Inoreader 搬家到知了</a></li>
-          <li><a href="/articles/rss-for-beginners-guide.html" data-zh="RSS 入门完全指南：从零到每天高效阅读" data-en="The Complete Guide to RSS for Beginners: From Zero to Daily Reading">RSS 入门完全指南：从零到每天高效阅读</a></li>
-          <li><a href="/articles/how-to-choose-rss-reader.html" data-zh="如何挑选一款 RSS 阅读器：五个关键标准" data-en="How to Choose an RSS Reader: Five Key Criteria">如何挑选一款 RSS 阅读器：五个关键标准</a></li>
-        </ul>
+      <section class="hub-app" id="noteit">
+        <div class="hub-app-head">
+          <img class="hub-app-icon" src="/assets/img/apps/noteit/icon.jpg" alt="Noteit app icon" width="40" height="40" loading="lazy">
+          <h2 class="hub-app-name" data-zh="Noteit · 简单记" data-en="Noteit">Noteit · 简单记</h2>
+        </div>
+
+        <section class="hub-group">
+          <h3 data-zh="入门与基础" data-en="Getting Started">入门与基础</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/what-is-journaling.html" data-zh="什么是写日记？它为什么值得成为日常习惯" data-en="What Is Journaling? Why It Deserves a Place in Your Day">什么是写日记？它为什么值得成为日常习惯</a></li>
+            <li><a href="/articles/benefits-of-daily-journaling.html" data-zh="每天写日记的 8 个真实好处" data-en="8 Real Benefits of Journaling Every Day">每天写日记的 8 个真实好处</a></li>
+            <li><a href="/articles/how-to-start-journaling.html" data-zh="如何开始写日记：零基础上手路线" data-en="How to Start Journaling: A Zero-Basics Roadmap">如何开始写日记：零基础上手路线</a></li>
+            <li><a href="/articles/journaling-for-beginners-guide.html" data-zh="新手写日记完全指南：从一句话到一本书" data-en="The Complete Beginner&#x27;s Guide to Journaling">新手写日记完全指南：从一句话到一本书</a></li>
+            <li><a href="/articles/how-to-keep-a-diary-app.html" data-zh="用 App 写日记：为什么比纸笔更适合大多数人" data-en="Keeping a Diary in an App: Why It Beats Paper for Most People">用 App 写日记：为什么比纸笔更适合大多数人</a></li>
+            <li><a href="/articles/digital-journal-vs-paper.html" data-zh="电子日记 vs 纸质日记：该怎么选" data-en="Digital vs Paper Journal: How to Choose">电子日记 vs 纸质日记：该怎么选</a></li>
+            <li><a href="/articles/journal-vs-diary-difference.html" data-zh="Journal 和 Diary 有什么区别？" data-en="Journal vs Diary: What&#x27;s the Difference?">Journal 和 Diary 有什么区别？</a></li>
+            <li><a href="/articles/how-often-to-journal.html" data-zh="多久写一次日记合适？每天还是偶尔？" data-en="How Often Should You Journal? Daily or Occasionally?">多久写一次日记合适？每天还是偶尔？</a></li>
+            <li><a href="/articles/what-to-write-in-a-journal.html" data-zh="日记里写什么？20 个可复用的题材" data-en="What to Write in a Journal: 20 Reusable Ideas">日记里写什么？20 个可复用的题材</a></li>
+            <li><a href="/articles/journaling-prompts-for-beginners.html" data-zh="30 个新手日记提示语，照着写就行" data-en="30 Journaling Prompts for Beginners">30 个新手日记提示语，照着写就行</a></li>
+            <li><a href="/articles/overcome-blank-page.html" data-zh="写日记时对着空白页卡住？6 个破局方法" data-en="Stuck on a Blank Page? 6 Ways to Break Through">写日记时对着空白页卡住？6 个破局方法</a></li>
+            <li><a href="/articles/short-journal-entries.html" data-zh="一句话日记：没时间也能坚持的写法" data-en="One-Sentence Journaling: The Way to Keep Going When You&#x27;re Busy">一句话日记：没时间也能坚持的写法</a></li>
+            <li><a href="/articles/journaling-without-pressure.html" data-zh="无压力写日记：把「必须」换成「想要」" data-en="Pressure-Free Journaling: Swap &quot;Should&quot; for &quot;Want&quot;">无压力写日记：把「必须」换成「想要」</a></li>
+            <li><a href="/articles/first-week-journaling-plan.html" data-zh="7 天写日记计划：一周养成记录习惯" data-en="A 7-Day Journaling Plan to Build the Habit">7 天写日记计划：一周养成记录习惯</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="核心功能" data-en="Core Features">核心功能</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/ai-journal-summary.html" data-zh="AI 日记摘要：让长日记一眼看清重点" data-en="AI Journal Summary: See the Point of a Long Entry at a Glance">AI 日记摘要：让长日记一眼看清重点</a></li>
+            <li><a href="/articles/ai-mood-analysis.html" data-zh="AI 情绪分析：从日记里看见自己的情绪规律" data-en="AI Mood Analysis: See Your Emotional Patterns in Your Journal">AI 情绪分析：从日记里看见自己的情绪规律</a></li>
+            <li><a href="/articles/local-first-private-journal.html" data-zh="本地优先日记：为什么隐私必须由架构决定" data-en="Local-First Journaling: Why Privacy Must Be Built Into the Architecture">本地优先日记：为什么隐私必须由架构决定</a></li>
+            <li><a href="/articles/face-id-journal-lock.html" data-zh="用 Face ID 锁日记：让私密内容只有你能看" data-en="Face ID Journal Lock: Keep Private Entries for Your Eyes Only">用 Face ID 锁日记：让私密内容只有你能看</a></li>
+            <li><a href="/articles/timeline-review-journal.html" data-zh="时间轴回顾：把零散日记串成你的人生线" data-en="Timeline Review: Thread Scattered Entries Into the Story of Your Life">时间轴回顾：把零散日记串成你的人生线</a></li>
+            <li><a href="/articles/on-this-day-diary.html" data-zh="一年前的今天：日记里最动人的功能" data-en="On This Day: The Most Moving Feature in a Journal">一年前的今天：日记里最动人的功能</a></li>
+            <li><a href="/articles/dark-mode-journaling.html" data-zh="深色模式写日记：为什么夜晚的记录格外真实" data-en="Dark Mode Journaling: Why Night Entries Feel More Honest">深色模式写日记：为什么夜晚的记录格外真实</a></li>
+            <li><a href="/articles/full-text-search-journal.html" data-zh="全文搜索：三年后也能一秒找回那句日记" data-en="Full-Text Search: Find That One Entry in a Second, Even Three Years Later">全文搜索：三年后也能一秒找回那句日记</a></li>
+            <li><a href="/articles/icloud-sync-journal.html" data-zh="iCloud 同步：手机、iPad、Mac 上的日记保持一致" data-en="iCloud Sync: Keep Your Journal Consistent Across iPhone, iPad and Mac">iCloud 同步：手机、iPad、Mac 上的日记保持一致</a></li>
+            <li><a href="/articles/tags-and-categories-journal.html" data-zh="标签与分类：让几百篇日记不再是一团乱麻" data-en="Tags and Categories: Keep Hundreds of Entries From Becoming a Mess">标签与分类：让几百篇日记不再是一团乱麻</a></li>
+            <li><a href="/articles/writing-stats-streaks.html" data-zh="写作统计与连续记录：让坚持这件事看得见" data-en="Writing Stats and Streaks: Make Consistency Something You Can See">写作统计与连续记录：让坚持这件事看得见</a></li>
+            <li><a href="/articles/photo-in-journal.html" data-zh="在日记里放照片：一句话配一张图的记忆魔法" data-en="Photos in Your Journal: The Memory Magic of One Line and One Image">在日记里放照片：一句话配一张图的记忆魔法</a></li>
+            <li><a href="/articles/location-in-journal.html" data-zh="在日记里记录地点：让每个地方都有一份记忆" data-en="Recording Location in Your Journal: Give Every Place a Memory">在日记里记录地点：让每个地方都有一份记忆</a></li>
+            <li><a href="/articles/export-journal-pdf.html" data-zh="导出日记：让你的记录永远属于你" data-en="Exporting Your Journal: Make Your Records Forever Yours">导出日记：让你的记录永远属于你</a></li>
+            <li><a href="/articles/journal-search-by-mood.html" data-zh="按情绪检索日记：找回「那次我很开心」的时刻" data-en="Searching a Journal by Mood: Find the &quot;I Was So Happy Then&quot; Moments">按情绪检索日记：找回「那次我很开心」的时刻</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="写作方法" data-en="Journaling Methods">写作方法</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/bullet-journal-method.html" data-zh="子弹笔记法：用一套符号管理日记与待办" data-en="The Bullet Journal Method: One Set of Symbols for Notes and To-Dos">子弹笔记法：用一套符号管理日记与待办</a></li>
+            <li><a href="/articles/gratitude-journal.html" data-zh="感恩日记：每天三件事，改变你看世界的角度" data-en="The Gratitude Journal: Three Things a Day Changes How You See the World">感恩日记：每天三件事，改变你看世界的角度</a></li>
+            <li><a href="/articles/morning-pages.html" data-zh="晨间随笔：每天三页纸，清空大脑的练习" data-en="Morning Pages: Three Pages a Day to Empty Your Mind">晨间随笔：每天三页纸，清空大脑的练习</a></li>
+            <li><a href="/articles/evening-reflection-journal.html" data-zh="晚间复盘日记：用五个问题结束一天" data-en="The Evening Reflection Journal: End the Day With Five Questions">晚间复盘日记：用五个问题结束一天</a></li>
+            <li><a href="/articles/five-minute-journal.html" data-zh="五分钟日记：极简写作的高效配方" data-en="The Five-Minute Journal: A Minimal High-Efficiency Recipe">五分钟日记：极简写作的高效配方</a></li>
+            <li><a href="/articles/one-sentence-journal.html" data-zh="一句话日记：极简主义的长期主义写法" data-en="One-Sentence Journaling: Minimalist, Long-Term Thinking">一句话日记：极简主义的长期主义写法</a></li>
+            <li><a href="/articles/stream-of-consciousness-journaling.html" data-zh="意识流写作：不停笔，让潜意识浮出水面" data-en="Stream-of-Consciousness Journaling: Keep Writing and Let the Subconscious Surface">意识流写作：不停笔，让潜意识浮出水面</a></li>
+            <li><a href="/articles/reflective-journaling.html" data-zh="反思性日记：从「发生了什么」到「我怎么办」" data-en="Reflective Journaling: From &quot;What Happened&quot; to &quot;What Should I Do&quot;">反思性日记：从「发生了什么」到「我怎么办」</a></li>
+            <li><a href="/articles/future-self-journaling.html" data-zh="给未来的自己写信：一种强大的自我对话" data-en="Writing to Your Future Self: A Powerful Form of Self-Talk">给未来的自己写信：一种强大的自我对话</a></li>
+            <li><a href="/articles/decision-journal.html" data-zh="决策日记：记录选择，练出更好的判断力" data-en="The Decision Journal: Record Your Choices, Train Better Judgment">决策日记：记录选择，练出更好的判断力</a></li>
+            <li><a href="/articles/learning-journal.html" data-zh="学习日记：把「读过」变成「学会」" data-en="The Learning Journal: Turn &quot;I Read It&quot; Into &quot;I Learned It&quot;">学习日记：把「读过」变成「学会」</a></li>
+            <li><a href="/articles/dream-journal.html" data-zh="记录梦境：醒来第一件事写下来" data-en="Dream Journaling: Write It Down First Thing on Waking">记录梦境：醒来第一件事写下来</a></li>
+            <li><a href="/articles/travel-journal.html" data-zh="旅行日记：让旅程在文字里二次发生" data-en="The Travel Journal: Let the Trip Happen a Second Time in Words">旅行日记：让旅程在文字里二次发生</a></li>
+            <li><a href="/articles/reading-journal.html" data-zh="读书笔记：从「读过」到「用上」的桥梁" data-en="The Reading Journal: A Bridge From &quot;Read&quot; to &quot;Applied&quot;">读书笔记：从「读过」到「用上」的桥梁</a></li>
+            <li><a href="/articles/project-journal.html" data-zh="项目日记：陪一个目标从 0 走到 1" data-en="The Project Journal: Walking One Goal From 0 to 1">项目日记：陪一个目标从 0 走到 1</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="习惯养成" data-en="Building the Habit">习惯养成</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/build-a-journaling-habit.html" data-zh="如何养成写日记的习惯：科学方法而非意志力" data-en="How to Build a Journaling Habit: Science, Not Willpower">如何养成写日记的习惯：科学方法而非意志力</a></li>
+            <li><a href="/articles/journaling-streak.html" data-zh="连续记录的力量：为什么「不打断」如此重要" data-en="The Power of a Streak: Why &quot;Not Breaking&quot; Matters So Much">连续记录的力量：为什么「不打断」如此重要</a></li>
+            <li><a href="/articles/journal-at-same-time-daily.html" data-zh="固定时间写日记：让身体形成条件反射" data-en="Journal at the Same Time: Let Your Body Form a Reflex">固定时间写日记：让身体形成条件反射</a></li>
+            <li><a href="/articles/journaling-routine-morning-night.html" data-zh="早晚各一次：把日记编进一天的骨架" data-en="Morning and Night: Weaving the Journal Into the Day&#x27;s Frame">早晚各一次：把日记编进一天的骨架</a></li>
+            <li><a href="/articles/stop-skipping-journaling.html" data-zh="总在跳过写日记？先弄清你卡在哪一步" data-en="Always Skipping Journaling? Find Where You Get Stuck">总在跳过写日记？先弄清你卡在哪一步</a></li>
+            <li><a href="/articles/journaling-when-busy.html" data-zh="太忙没空写日记？越忙越该写" data-en="Too Busy to Journal? The Busier You Are, the More You Need It">太忙没空写日记？越忙越该写</a></li>
+            <li><a href="/articles/journaling-consistency-tips.html" data-zh="7 个让你持续写日记的实用技巧" data-en="7 Practical Tips to Keep Journaling Consistently">7 个让你持续写日记的实用技巧</a></li>
+            <li><a href="/articles/journaling-reminder-notifications.html" data-zh="用提醒养成日记习惯：设对了才会写" data-en="Using Reminders to Build the Journaling Habit — Set Them Right or They Backfire">用提醒养成日记习惯：设对了才会写</a></li>
+            <li><a href="/articles/journaling-21-days.html" data-zh="21 天成谜？关于养成日记习惯的科学真相" data-en="21 Days a Myth? The Science of Building a Journaling Habit">21 天成谜？关于养成日记习惯的科学真相</a></li>
+            <li><a href="/articles/journaling-habit-tracker.html" data-zh="日记打卡：让「坚持」这件事变成看得见的游戏" data-en="Journaling Habit Tracking: Turn Consistency Into a Visible Game">日记打卡：让「坚持」这件事变成看得见的游戏</a></li>
+            <li><a href="/articles/overcome-journaling-boredom.html" data-zh="写日记写腻了？7 个方法让它重新新鲜" data-en="Bored of Journaling? 7 Ways to Make It Fresh Again">写日记写腻了？7 个方法让它重新新鲜</a></li>
+            <li><a href="/articles/journaling-mindset.html" data-zh="写日记该有的心态：写给唯一读者——你自己" data-en="The Journaling Mindset: Write for Your Only Reader — You">写日记该有的心态：写给唯一读者——你自己</a></li>
+            <li><a href="/articles/journaling-for-lazy-people.html" data-zh="给「懒人」的写日记方案：极简到不好意思不做" data-en="Journaling for &quot;Lazy&quot; People: So Minimal You&#x27;d Be Ashamed Not To">给「懒人」的写日记方案：极简到不好意思不做</a></li>
+            <li><a href="/articles/make-journaling-fun.html" data-zh="把写日记变得好玩：兴趣才是最好的自律" data-en="Make Journaling Fun: Interest Beats Discipline">把写日记变得好玩：兴趣才是最好的自律</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="情绪与心理" data-en="Mind &amp; Mood">情绪与心理</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/journaling-for-anxiety.html" data-zh="写日记缓解焦虑：把「说不清的担心」写清楚" data-en="Journaling for Anxiety: Turning Vague Worry Into Clear Words">写日记缓解焦虑：把「说不清的担心」写清楚</a></li>
+            <li><a href="/articles/journaling-for-stress-relief.html" data-zh="压力大时写日记：最便宜的减压方式" data-en="Journaling Under Stress: The Cheapest Way to Decompress">压力大时写日记：最便宜的减压方式</a></li>
+            <li><a href="/articles/journaling-for-depression.html" data-zh="写日记能帮助走出抑郁吗？可以做与不该做的" data-en="Can Journaling Help With Depression? What to Do and Not Do">写日记能帮助走出抑郁吗？可以做与不该做的</a></li>
+            <li><a href="/articles/mood-tracking-journal.html" data-zh="情绪追踪日记：从「心情不好」到「找到规律」" data-en="Mood-Tracking Journaling: From &quot;Feeling Bad&quot; to &quot;Finding the Pattern&quot;">情绪追踪日记：从「心情不好」到「找到规律」</a></li>
+            <li><a href="/articles/journaling-for-self-awareness.html" data-zh="写日记提升自我认知：认识自己，是一切改变的开始" data-en="Journaling for Self-Awareness: Knowing Yourself Is Where Change Begins">写日记提升自我认知：认识自己，是一切改变的开始</a></li>
+            <li><a href="/articles/journaling-for-gratitude-mental-health.html" data-zh="感恩练习与心理健康：被科学验证的幸福法" data-en="Gratitude Practice and Mental Health: A Science-Backed Route to Wellbeing">感恩练习与心理健康：被科学验证的幸福法</a></li>
+            <li><a href="/articles/journaling-for-self-esteem.html" data-zh="用日记重建自信：看到你其实做到了多少" data-en="Rebuilding Self-Esteem With a Journal: See How Much You&#x27;ve Actually Done">用日记重建自信：看到你其实做到了多少</a></li>
+            <li><a href="/articles/journaling-for-anger-management.html" data-zh="用日记管理愤怒：把火气变成一次冷静的对话" data-en="Managing Anger With a Journal: Turn Fury Into a Calmer Conversation">用日记管理愤怒：把火气变成一次冷静的对话</a></li>
+            <li><a href="/articles/journaling-for-grief.html" data-zh="悲伤时的写作：与失去共处的一种方式" data-en="Writing in Grief: A Way to Live Alongside Loss">悲伤时的写作：与失去共处的一种方式</a></li>
+            <li><a href="/articles/journaling-for-mindfulness.html" data-zh="正念日记：把注意力拉回此刻" data-en="Mindfulness Journaling: Bringing Attention Back to Now">正念日记：把注意力拉回此刻</a></li>
+            <li><a href="/articles/journaling-for-sleep.html" data-zh="睡前写日记：帮你更快入睡的方式" data-en="Journaling Before Bed: A Way to Fall Asleep Faster">睡前写日记：帮你更快入睡的方式</a></li>
+            <li><a href="/articles/journaling-for-burnout.html" data-zh="职业倦怠期，写日记能帮上什么忙" data-en="What Journaling Can Do for You in Burnout">职业倦怠期，写日记能帮上什么忙</a></li>
+            <li><a href="/articles/therapy-journaling.html" data-zh="心理咨询中的日记：如何让治疗更有效" data-en="Journals in Therapy: How to Make Treatment More Effective">心理咨询中的日记：如何让治疗更有效</a></li>
+            <li><a href="/articles/cbt-journaling.html" data-zh="CBT 日记：用写作识别并纠正自动负面思维" data-en="CBT Journaling: Spotting and Correcting Automatic Negative Thoughts">CBT 日记：用写作识别并纠正自动负面思维</a></li>
+            <li><a href="/articles/journaling-for-clarity.html" data-zh="写日记理清思路：在混乱中找回清醒" data-en="Journaling for Clarity: Finding Clear Thinking in the Chaos">写日记理清思路：在混乱中找回清醒</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="场景与人群" data-en="Use Cases">场景与人群</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/journaling-for-students.html" data-zh="学生党如何写日记：把混乱的校园生活理出头绪" data-en="Journaling for Students: Making Sense of Campus Chaos">学生党如何写日记：把混乱的校园生活理出头绪</a></li>
+            <li><a href="/articles/journaling-for-professionals.html" data-zh="职场人写日记：在忙碌里保持清醒" data-en="Journaling for Professionals: Staying Clear in the Rush">职场人写日记：在忙碌里保持清醒</a></li>
+            <li><a href="/articles/journaling-for-travelers.html" data-zh="旅行日记：让风景不只停在照片里" data-en="Travel Journaling: Beyond the Photos">旅行日记：让风景不只停在照片里</a></li>
+            <li><a href="/articles/journaling-for-entrepreneurs.html" data-zh="创业者写日记：在不确定中保持判断力" data-en="Journaling for Entrepreneurs: Judgment Under Uncertainty">创业者写日记：在不确定中保持判断力</a></li>
+            <li><a href="/articles/journaling-for-parents.html" data-zh="父母写日记：记录孩子，也照顾自己" data-en="Journaling for Parents: Recording Your Child, Caring for Yourself">父母写日记：记录孩子，也照顾自己</a></li>
+            <li><a href="/articles/journaling-for-creatives.html" data-zh="创作者写日记：给灵感一个落脚的地方" data-en="Journaling for Creatives: A Home for Inspiration">创作者写日记：给灵感一个落脚的地方</a></li>
+            <li><a href="/articles/journaling-for-developers.html" data-zh="程序员写日记：把「踩过的坑」变成资产" data-en="Journaling for Developers: Turning Pitfalls into Assets">程序员写日记：把「踩过的坑」变成资产</a></li>
+            <li><a href="/articles/journaling-for-teachers.html" data-zh="教师写日记：在重复的教学里保持初心" data-en="Journaling for Teachers: Keeping the Spark in Repetition">教师写日记：在重复的教学里保持初心</a></li>
+            <li><a href="/articles/journaling-for-healthcare-workers.html" data-zh="医护写日记：接住别人，也接住自己" data-en="Journaling for Healthcare Workers: Catching Others, Catching Yourself">医护写日记：接住别人，也接住自己</a></li>
+            <li><a href="/articles/journaling-for-athletes.html" data-zh="运动员写日记：训练之外的第二条起跑线" data-en="Journaling for Athletes: A Second Starting Line">运动员写日记：训练之外的第二条起跑线</a></li>
+            <li><a href="/articles/journaling-for-writers.html" data-zh="写作者写日记：让「写」成为不需要毅力的事" data-en="Journaling for Writers: Making Writing Effortless">写作者写日记：让「写」成为不需要毅力的事</a></li>
+            <li><a href="/articles/journaling-for-managers.html" data-zh="管理者写日记：在「对人负责」里保持清醒" data-en="Journaling for Managers: Clarity in Accountability">管理者写日记：在「对人负责」里保持清醒</a></li>
+            <li><a href="/articles/journaling-for-freelancers.html" data-zh="自由职业者写日记：在没人管的日子里管好自己" data-en="Journaling for Freelancers: Self-Managing Without a Boss">自由职业者写日记：在没人管的日子里管好自己</a></li>
+            <li><a href="/articles/journaling-for-retirement.html" data-zh="退休后写日记：给新生活找一条线索" data-en="Journaling in Retirement: Finding a Thread for a New Life">退休后写日记：给新生活找一条线索</a></li>
+            <li><a href="/articles/journaling-for-teenagers.html" data-zh="青少年写日记：在情绪的暴风眼里找到自己" data-en="Journaling for Teens: Finding Yourself in the Storm">青少年写日记：在情绪的暴风眼里找到自己</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="对比与选择" data-en="Comparisons">对比与选择</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/noteit-vs-day-one.html" data-zh="Noteit 对比 Day One：两款日记 App 该怎么选？" data-en="Noteit vs Day One: Which Journal App Should You Choose?">Noteit 对比 Day One：两款日记 App 该怎么选？</a></li>
+            <li><a href="/articles/noteit-vs-journey.html" data-zh="Noteit 对比 Journey：日记 App 的两种性格" data-en="Noteit vs Journey: Two Personalities of Journal Apps">Noteit 对比 Journey：日记 App 的两种性格</a></li>
+            <li><a href="/articles/noteit-vs-apple-journal.html" data-zh="Noteit 对比 Apple Journal：自带的够用吗？" data-en="Noteit vs Apple Journal: Is the Built-in Enough?">Noteit 对比 Apple Journal：自带的够用吗？</a></li>
+            <li><a href="/articles/noteit-vs-notion.html" data-zh="Noteit 对比 Notion：日记该用哪种工具？" data-en="Noteit vs Notion: Which Tool for Journaling?">Noteit 对比 Notion：日记该用哪种工具？</a></li>
+            <li><a href="/articles/noteit-vs-bear.html" data-zh="Noteit 对比 Bear：笔记和日记不是一回事" data-en="Noteit vs Bear: Notes and Journals Aren&#x27;t the Same">Noteit 对比 Bear：笔记和日记不是一回事</a></li>
+            <li><a href="/articles/best-journal-app-ios.html" data-zh="2026 年最好的 iOS 日记 App 怎么选" data-en="Choosing the Best iOS Journal App in 2026">2026 年最好的 iOS 日记 App 怎么选</a></li>
+            <li><a href="/articles/best-private-journal-app.html" data-zh="最注重隐私的日记 App 长什么样" data-en="What a Truly Private Journal App Looks Like">最注重隐私的日记 App 长什么样</a></li>
+            <li><a href="/articles/best-ai-journal-app.html" data-zh="带 AI 的日记 App 能帮你做什么？" data-en="What Can an AI Journal App Actually Do for You?">带 AI 的日记 App 能帮你做什么？</a></li>
+            <li><a href="/articles/free-vs-paid-journal-app.html" data-zh="免费还是付费：日记 App 值不值得花钱" data-en="Free or Paid: Is a Journal App Worth Paying For?">免费还是付费：日记 App 值不值得花钱</a></li>
+            <li><a href="/articles/journal-app-with-icloud-sync.html" data-zh="支持 iCloud 同步的日记 App 好在哪" data-en="Why a Journal App with iCloud Sync Matters">支持 iCloud 同步的日记 App 好在哪</a></li>
+            <li><a href="/articles/journal-app-for-ipad.html" data-zh="在 iPad 上写日记：大屏带来的不同" data-en="Journaling on iPad: What the Big Screen Changes">在 iPad 上写日记：大屏带来的不同</a></li>
+            <li><a href="/articles/best-journal-app-mac.html" data-zh="在 Mac 上写日记：长文和回顾的最佳场所" data-en="Journaling on Mac: The Best Place for Long Entries">在 Mac 上写日记：长文和回顾的最佳场所</a></li>
+          </ul>
+        </section>
       </section>
-      <section class="hub-group">
-        <h2 data-zh="核心功能" data-en="Core Features">核心功能</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/ai-article-summary.html" data-zh="AI 文章摘要有何用？让阅读先筛选再深读" data-en="What Are AI Article Summaries For? Triage First, Read Deeply Next">AI 文章摘要有何用？让阅读先筛选再深读</a></li>
-          <li><a href="/articles/full-text-search.html" data-zh="全文搜索：找回你记得读过、却找不到的那一篇" data-en="Full-Text Search: Find the Article You Read but Can&#x27;t Locate">全文搜索：找回你记得读过、却找不到的那一篇</a></li>
-          <li><a href="/articles/immersive-reading-mode.html" data-zh="沉浸式阅读模式：还你一页干净的文章" data-en="Immersive Reading Mode: A Clean Page for Every Article">沉浸式阅读模式：还你一页干净的文章</a></li>
-          <li><a href="/articles/feed-grouping.html" data-zh="订阅源分组管理：把信息过载切成小份" data-en="Feed Grouping: Slice Information Overload into Manageable Pieces">订阅源分组管理：把信息过载切成小份</a></li>
-          <li><a href="/articles/smart-push-notifications.html" data-zh="智能推送通知：重要的事，第一时间知道" data-en="Smart Push Notifications: Know What Matters, First">智能推送通知：重要的事，第一时间知道</a></li>
-          <li><a href="/articles/offline-cache-reading.html" data-zh="离线缓存阅读：飞行模式下也能畅读" data-en="Offline Cached Reading: Read Even in Airplane Mode">离线缓存阅读：飞行模式下也能畅读</a></li>
-          <li><a href="/articles/dark-mode-reading.html" data-zh="深色模式与夜间阅读：给眼睛留一份温柔" data-en="Dark Mode and Night Reading: A Little Kindness for Your Eyes">深色模式与夜间阅读：给眼睛留一份温柔</a></li>
-          <li><a href="/articles/reading-font-and-layout.html" data-zh="字体与排版设置：把阅读界面调成最舒服的样子" data-en="Font and Layout Settings: Tune Your Reader to Feel Just Right">字体与排版设置：把阅读界面调成最舒服的样子</a></li>
-        </ul>
+      <section class="hub-app" id="ziliao">
+        <div class="hub-app-head">
+          <img class="hub-app-icon" src="/assets/img/apps/rss-reader/icon.jpg" alt="知了 RSS app icon" width="40" height="40" loading="lazy">
+          <h2 class="hub-app-name" data-zh="知了 RSS" data-en="知了 RSS">知了 RSS</h2>
+        </div>
+
+        <section class="hub-group">
+          <h3 data-zh="入门与基础" data-en="Getting Started">入门与基础</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/what-is-rss-reader.html" data-zh="什么是 RSS 阅读器？信息爆炸时代为什么更需要它" data-en="What Is an RSS Reader? Why You Need One in the Age of Information Overload">什么是 RSS 阅读器？信息爆炸时代为什么更需要它</a></li>
+            <li><a href="/articles/why-use-rss-reader-2026.html" data-zh="2026 年，为什么还值得用 RSS 阅读器" data-en="Why an RSS Reader Is Still Worth It in 2026">2026 年，为什么还值得用 RSS 阅读器</a></li>
+            <li><a href="/articles/rss-vs-social-algorithm.html" data-zh="RSS vs 社交媒体算法：谁在决定你读什么" data-en="RSS vs Social Algorithms: Who Decides What You Read">RSS vs 社交媒体算法：谁在决定你读什么</a></li>
+            <li><a href="/articles/how-to-add-first-feed.html" data-zh="如何添加第一个订阅源：手把手新手教程" data-en="How to Add Your First Feed: A Hands-On Beginner Tutorial">如何添加第一个订阅源：手把手新手教程</a></li>
+            <li><a href="/articles/import-opml-migrate-feeds.html" data-zh="用 OPML 一键迁移：从 Feedly、Inoreader 搬家到知了" data-en="One-Click Migration with OPML: Move from Feedly or Inoreader to 知了">用 OPML 一键迁移：从 Feedly、Inoreader 搬家到知了</a></li>
+            <li><a href="/articles/rss-for-beginners-guide.html" data-zh="RSS 入门完全指南：从零到每天高效阅读" data-en="The Complete Guide to RSS for Beginners: From Zero to Daily Reading">RSS 入门完全指南：从零到每天高效阅读</a></li>
+            <li><a href="/articles/how-to-choose-rss-reader.html" data-zh="如何挑选一款 RSS 阅读器：五个关键标准" data-en="How to Choose an RSS Reader: Five Key Criteria">如何挑选一款 RSS 阅读器：五个关键标准</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="核心功能" data-en="Core Features">核心功能</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/ai-article-summary.html" data-zh="AI 文章摘要有何用？让阅读先筛选再深读" data-en="What Are AI Article Summaries For? Triage First, Read Deeply Next">AI 文章摘要有何用？让阅读先筛选再深读</a></li>
+            <li><a href="/articles/full-text-search.html" data-zh="全文搜索：找回你记得读过、却找不到的那一篇" data-en="Full-Text Search: Find the Article You Read but Can&#x27;t Locate">全文搜索：找回你记得读过、却找不到的那一篇</a></li>
+            <li><a href="/articles/immersive-reading-mode.html" data-zh="沉浸式阅读模式：还你一页干净的文章" data-en="Immersive Reading Mode: A Clean Page for Every Article">沉浸式阅读模式：还你一页干净的文章</a></li>
+            <li><a href="/articles/feed-grouping.html" data-zh="订阅源分组管理：把信息过载切成小份" data-en="Feed Grouping: Slice Information Overload into Manageable Pieces">订阅源分组管理：把信息过载切成小份</a></li>
+            <li><a href="/articles/smart-push-notifications.html" data-zh="智能推送通知：重要的事，第一时间知道" data-en="Smart Push Notifications: Know What Matters, First">智能推送通知：重要的事，第一时间知道</a></li>
+            <li><a href="/articles/offline-cache-reading.html" data-zh="离线缓存阅读：飞行模式下也能畅读" data-en="Offline Cached Reading: Read Even in Airplane Mode">离线缓存阅读：飞行模式下也能畅读</a></li>
+            <li><a href="/articles/dark-mode-reading.html" data-zh="深色模式与夜间阅读：给眼睛留一份温柔" data-en="Dark Mode and Night Reading: A Little Kindness for Your Eyes">深色模式与夜间阅读：给眼睛留一份温柔</a></li>
+            <li><a href="/articles/reading-font-and-layout.html" data-zh="字体与排版设置：把阅读界面调成最舒服的样子" data-en="Font and Layout Settings: Tune Your Reader to Feel Just Right">字体与排版设置：把阅读界面调成最舒服的样子</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="阅读效率" data-en="Reading Efficiency">阅读效率</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/information-overload-self-rescue.html" data-zh="信息过载自救指南：把「读不完」变成「读得完」" data-en="An Information Overload Rescue Guide: From &quot;Can&#x27;t Finish&quot; to &quot;Finished&quot;">信息过载自救指南：把「读不完」变成「读得完」</a></li>
+            <li><a href="/articles/digital-minimalism-feeds.html" data-zh="数字极简主义：只留真正值得的信息流" data-en="Digital Minimalism: Keep Only the Feed That Deserves It">数字极简主义：只留真正值得的信息流</a></li>
+            <li><a href="/articles/build-personal-news-feed.html" data-zh="打造属于你的个人信息流：不再被算法安排" data-en="Build Your Own Information Stream: Stop Letting the Algorithm Decide">打造属于你的个人信息流：不再被算法安排</a></li>
+            <li><a href="/articles/daily-reading-routine.html" data-zh="高效阅读者的每日流程：15 分钟掌握一天要闻" data-en="A Power Reader&#x27;s Daily Routine: Catch Up in 15 Minutes">高效阅读者的每日流程：15 分钟掌握一天要闻</a></li>
+            <li><a href="/articles/speed-reading-triage.html" data-zh="快速筛选阅读法：先分流，再深读" data-en="Speed Triage Reading: Sort First, Read Deeply Second">快速筛选阅读法：先分流，再深读</a></li>
+            <li><a href="/articles/save-and-organize-articles.html" data-zh="收藏与知识管理：让读过的内容真的变成你的" data-en="Bookmarks and Knowledge Management: Make What You Read Actually Yours">收藏与知识管理：让读过的内容真的变成你的</a></li>
+            <li><a href="/articles/read-later-habit.html" data-zh="稍后读习惯怎么养成：别让收藏夹变成坟场" data-en="How to Build a Read-Later Habit: Don&#x27;t Let Your Saves Become a Graveyard">稍后读习惯怎么养成：别让收藏夹变成坟场</a></li>
+            <li><a href="/articles/reduce-phone-screen-time.html" data-zh="用 RSS 减少刷手机时间：把注意力还给自己" data-en="Use RSS to Cut Your Screen Time: Give Your Attention Back">用 RSS 减少刷手机时间：把注意力还给自己</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="场景与人群" data-en="Use Cases">场景与人群</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/rss-for-tech-professionals.html" data-zh="给科技从业者的信息流：用 RSS 跟上行业节奏" data-en="An Information Stream for Tech Professionals: Keep Up via RSS">给科技从业者的信息流：用 RSS 跟上行业节奏</a></li>
+            <li><a href="/articles/rss-for-investors.html" data-zh="给投资者与研究员的资讯聚合：不被情绪化的推送带偏" data-en="News Aggregation for Investors and Researchers: Don&#x27;t Get Pulled by Emotional Push">给投资者与研究员的资讯聚合：不被情绪化的推送带偏</a></li>
+            <li><a href="/articles/rss-for-content-creators.html" data-zh="给内容创作者的选题雷达：灵感不再靠碰运气" data-en="A Topic Radar for Content Creators: Inspiration Without Luck">给内容创作者的选题雷达：灵感不再靠碰运气</a></li>
+            <li><a href="/articles/rss-for-academic-researchers.html" data-zh="给学术研究者的论文追踪：第一时间掌握领域前沿" data-en="Literature Tracking for Academic Researchers: Own the Frontier">给学术研究者的论文追踪：第一时间掌握领域前沿</a></li>
+            <li><a href="/articles/rss-for-podcast-listeners.html" data-zh="用 RSS 追播客：更新一集，立刻知道" data-en="Follow Podcasts with RSS: Know the Moment an Episode Drops">用 RSS 追播客：更新一集，立刻知道</a></li>
+            <li><a href="/articles/rss-for-news-readers.html" data-zh="给新闻迷的多源聚合：比算法更中立地看世界" data-en="Multi-Source Aggregation for News Junkies: A More Neutral View">给新闻迷的多源聚合：比算法更中立地看世界</a></li>
+            <li><a href="/articles/rss-for-product-managers.html" data-zh="给产品经理的行业雷达：从信息里读出机会" data-en="An Industry Radar for Product Managers: Reading Opportunity in the Noise">给产品经理的行业雷达：从信息里读出机会</a></li>
+            <li><a href="/articles/rss-for-indie-developers.html" data-zh="给独立开发者的信息来源：一个人也要保持全景视野" data-en="Information Sources for Indie Developers: A Full View, Solo">给独立开发者的信息来源：一个人也要保持全景视野</a></li>
+            <li><a href="/articles/rss-for-students.html" data-zh="给学生的高效信息源：把碎片时间用在学习上" data-en="Efficient Sources for Students: Put Fragmented Time into Learning">给学生的高效信息源：把碎片时间用在学习上</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="订阅源指南" data-en="Feeds &amp; Sources">订阅源指南</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/best-tech-blogs-rss.html" data-zh="值得订阅的技术博客：一份精选清单" data-en="Tech Blogs Worth Subscribing To: A Curated List">值得订阅的技术博客：一份精选清单</a></li>
+            <li><a href="/articles/finance-news-rss-feeds.html" data-zh="财经资讯 RSS 订阅指南：过滤噪音，留下信号" data-en="Finance News via RSS: Filter the Noise, Keep the Signal">财经资讯 RSS 订阅指南：过滤噪音，留下信号</a></li>
+            <li><a href="/articles/podcast-rss-guide.html" data-zh="播客也能用 RSS：统一管理你听的节目" data-en="Podcasts via RSS: Manage Every Show You Follow">播客也能用 RSS：统一管理你听的节目</a></li>
+            <li><a href="/articles/academic-journal-rss.html" data-zh="学术期刊的 RSS：让最新论文主动找到你" data-en="Academic Journals via RSS: Let New Papers Find You">学术期刊的 RSS：让最新论文主动找到你</a></li>
+            <li><a href="/articles/indie-blog-rss-feeds.html" data-zh="独立博客的黄金时代：用 RSS 找回真实的声音" data-en="The Golden Age of Indie Blogs: Find Real Voices via RSS">独立博客的黄金时代：用 RSS 找回真实的声音</a></li>
+            <li><a href="/articles/design-product-rss-feeds.html" data-zh="设计与产品灵感的 RSS 订阅指南" data-en="An RSS Guide to Design and Product Inspiration">设计与产品灵感的 RSS 订阅指南</a></li>
+            <li><a href="/articles/news-rss-feeds-guide.html" data-zh="新闻 RSS 订阅指南：跳出「信息茧房」" data-en="News via RSS: Step Out of the Filter Bubble">新闻 RSS 订阅指南：跳出「信息茧房」</a></li>
+            <li><a href="/articles/track-website-updates-rss.html" data-zh="用 RSS 跟踪网站更新：让「变化」主动通知你" data-en="Track Site Updates with RSS: Let Change Notify You">用 RSS 跟踪网站更新：让「变化」主动通知你</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="同步与平台" data-en="Sync &amp; Platforms">同步与平台</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/sync-across-devices.html" data-zh="多端同步：让阅读在任何设备上无缝续接" data-en="Multi-Device Sync: Continue Reading Seamlessly Anywhere">多端同步：让阅读在任何设备上无缝续接</a></li>
+            <li><a href="/articles/ipad-mac-reading.html" data-zh="iPad 与 Mac 上的阅读：大屏带来的专注体验" data-en="Reading on iPad and Mac: Focused Experience on the Big Screen">iPad 与 Mac 上的阅读：大屏带来的专注体验</a></li>
+            <li><a href="/articles/offline-commute-reading.html" data-zh="通勤路上的离线阅读：没网也能读" data-en="Offline Reading on the Commute: Read Without a Signal">通勤路上的离线阅读：没网也能读</a></li>
+            <li><a href="/articles/icloud-sync-reading.html" data-zh="依托 iCloud 的同步：苹果生态里的顺畅体验" data-en="Sync via iCloud: A Smooth Apple-Ecosystem Experience">依托 iCloud 的同步：苹果生态里的顺畅体验</a></li>
+            <li><a href="/articles/apple-ecosystem-reading.html" data-zh="为苹果生态而生的阅读器：知了的产品理念" data-en="A Reader Built for the Apple Ecosystem: 知了&#x27;s Philosophy">为苹果生态而生的阅读器：知了的产品理念</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="对比与选择" data-en="Comparisons">对比与选择</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/zhile-vs-feedly.html" data-zh="知了 vs Feedly：中文用户该如何选择" data-en="知了 vs Feedly: How Chinese Users Should Choose">知了 vs Feedly：中文用户该如何选择</a></li>
+            <li><a href="/articles/zhile-vs-inoreader.html" data-zh="知了 vs Inoreader：功能派与体验派之争" data-en="知了 vs Inoreader: Features vs Experience">知了 vs Inoreader：功能派与体验派之争</a></li>
+            <li><a href="/articles/zhile-vs-reeder.html" data-zh="知了 vs Reeder：两款苹果阅读器的取舍" data-en="知了 vs Reeder: Two Apple Readers Compared">知了 vs Reeder：两款苹果阅读器的取舍</a></li>
+            <li><a href="/articles/free-vs-premium-rss.html" data-zh="免费还是付费：RSS 阅读器该怎么选" data-en="Free or Paid: How to Choose an RSS Reader">免费还是付费：RSS 阅读器该怎么选</a></li>
+            <li><a href="/articles/best-rss-reader-ios.html" data-zh="iOS 上最好的 RSS 阅读器：一份选择指南" data-en="The Best RSS Reader on iOS: A Selection Guide">iOS 上最好的 RSS 阅读器：一份选择指南</a></li>
+          </ul>
+        </section>
       </section>
-      <section class="hub-group">
-        <h2 data-zh="阅读效率" data-en="Reading Efficiency">阅读效率</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/information-overload-self-rescue.html" data-zh="信息过载自救指南：把「读不完」变成「读得完」" data-en="An Information Overload Rescue Guide: From &quot;Can&#x27;t Finish&quot; to &quot;Finished&quot;">信息过载自救指南：把「读不完」变成「读得完」</a></li>
-          <li><a href="/articles/digital-minimalism-feeds.html" data-zh="数字极简主义：只留真正值得的信息流" data-en="Digital Minimalism: Keep Only the Feed That Deserves It">数字极简主义：只留真正值得的信息流</a></li>
-          <li><a href="/articles/build-personal-news-feed.html" data-zh="打造属于你的个人信息流：不再被算法安排" data-en="Build Your Own Information Stream: Stop Letting the Algorithm Decide">打造属于你的个人信息流：不再被算法安排</a></li>
-          <li><a href="/articles/daily-reading-routine.html" data-zh="高效阅读者的每日流程：15 分钟掌握一天要闻" data-en="A Power Reader&#x27;s Daily Routine: Catch Up in 15 Minutes">高效阅读者的每日流程：15 分钟掌握一天要闻</a></li>
-          <li><a href="/articles/speed-reading-triage.html" data-zh="快速筛选阅读法：先分流，再深读" data-en="Speed Triage Reading: Sort First, Read Deeply Second">快速筛选阅读法：先分流，再深读</a></li>
-          <li><a href="/articles/save-and-organize-articles.html" data-zh="收藏与知识管理：让读过的内容真的变成你的" data-en="Bookmarks and Knowledge Management: Make What You Read Actually Yours">收藏与知识管理：让读过的内容真的变成你的</a></li>
-          <li><a href="/articles/read-later-habit.html" data-zh="稍后读习惯怎么养成：别让收藏夹变成坟场" data-en="How to Build a Read-Later Habit: Don&#x27;t Let Your Saves Become a Graveyard">稍后读习惯怎么养成：别让收藏夹变成坟场</a></li>
-          <li><a href="/articles/reduce-phone-screen-time.html" data-zh="用 RSS 减少刷手机时间：把注意力还给自己" data-en="Use RSS to Cut Your Screen Time: Give Your Attention Back">用 RSS 减少刷手机时间：把注意力还给自己</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="场景与人群" data-en="Use Cases">场景与人群</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/rss-for-tech-professionals.html" data-zh="给科技从业者的信息流：用 RSS 跟上行业节奏" data-en="An Information Stream for Tech Professionals: Keep Up via RSS">给科技从业者的信息流：用 RSS 跟上行业节奏</a></li>
-          <li><a href="/articles/rss-for-investors.html" data-zh="给投资者与研究员的资讯聚合：不被情绪化的推送带偏" data-en="News Aggregation for Investors and Researchers: Don&#x27;t Get Pulled by Emotional Push">给投资者与研究员的资讯聚合：不被情绪化的推送带偏</a></li>
-          <li><a href="/articles/rss-for-content-creators.html" data-zh="给内容创作者的选题雷达：灵感不再靠碰运气" data-en="A Topic Radar for Content Creators: Inspiration Without Luck">给内容创作者的选题雷达：灵感不再靠碰运气</a></li>
-          <li><a href="/articles/rss-for-academic-researchers.html" data-zh="给学术研究者的论文追踪：第一时间掌握领域前沿" data-en="Literature Tracking for Academic Researchers: Own the Frontier">给学术研究者的论文追踪：第一时间掌握领域前沿</a></li>
-          <li><a href="/articles/rss-for-podcast-listeners.html" data-zh="用 RSS 追播客：更新一集，立刻知道" data-en="Follow Podcasts with RSS: Know the Moment an Episode Drops">用 RSS 追播客：更新一集，立刻知道</a></li>
-          <li><a href="/articles/rss-for-news-readers.html" data-zh="给新闻迷的多源聚合：比算法更中立地看世界" data-en="Multi-Source Aggregation for News Junkies: A More Neutral View">给新闻迷的多源聚合：比算法更中立地看世界</a></li>
-          <li><a href="/articles/rss-for-product-managers.html" data-zh="给产品经理的行业雷达：从信息里读出机会" data-en="An Industry Radar for Product Managers: Reading Opportunity in the Noise">给产品经理的行业雷达：从信息里读出机会</a></li>
-          <li><a href="/articles/rss-for-indie-developers.html" data-zh="给独立开发者的信息来源：一个人也要保持全景视野" data-en="Information Sources for Indie Developers: A Full View, Solo">给独立开发者的信息来源：一个人也要保持全景视野</a></li>
-          <li><a href="/articles/rss-for-students.html" data-zh="给学生的高效信息源：把碎片时间用在学习上" data-en="Efficient Sources for Students: Put Fragmented Time into Learning">给学生的高效信息源：把碎片时间用在学习上</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="订阅源指南" data-en="Feeds &amp; Sources">订阅源指南</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/best-tech-blogs-rss.html" data-zh="值得订阅的技术博客：一份精选清单" data-en="Tech Blogs Worth Subscribing To: A Curated List">值得订阅的技术博客：一份精选清单</a></li>
-          <li><a href="/articles/finance-news-rss-feeds.html" data-zh="财经资讯 RSS 订阅指南：过滤噪音，留下信号" data-en="Finance News via RSS: Filter the Noise, Keep the Signal">财经资讯 RSS 订阅指南：过滤噪音，留下信号</a></li>
-          <li><a href="/articles/podcast-rss-guide.html" data-zh="播客也能用 RSS：统一管理你听的节目" data-en="Podcasts via RSS: Manage Every Show You Follow">播客也能用 RSS：统一管理你听的节目</a></li>
-          <li><a href="/articles/academic-journal-rss.html" data-zh="学术期刊的 RSS：让最新论文主动找到你" data-en="Academic Journals via RSS: Let New Papers Find You">学术期刊的 RSS：让最新论文主动找到你</a></li>
-          <li><a href="/articles/indie-blog-rss-feeds.html" data-zh="独立博客的黄金时代：用 RSS 找回真实的声音" data-en="The Golden Age of Indie Blogs: Find Real Voices via RSS">独立博客的黄金时代：用 RSS 找回真实的声音</a></li>
-          <li><a href="/articles/design-product-rss-feeds.html" data-zh="设计与产品灵感的 RSS 订阅指南" data-en="An RSS Guide to Design and Product Inspiration">设计与产品灵感的 RSS 订阅指南</a></li>
-          <li><a href="/articles/news-rss-feeds-guide.html" data-zh="新闻 RSS 订阅指南：跳出「信息茧房」" data-en="News via RSS: Step Out of the Filter Bubble">新闻 RSS 订阅指南：跳出「信息茧房」</a></li>
-          <li><a href="/articles/track-website-updates-rss.html" data-zh="用 RSS 跟踪网站更新：让「变化」主动通知你" data-en="Track Site Updates with RSS: Let Change Notify You">用 RSS 跟踪网站更新：让「变化」主动通知你</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="同步与平台" data-en="Sync &amp; Platforms">同步与平台</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/sync-across-devices.html" data-zh="多端同步：让阅读在任何设备上无缝续接" data-en="Multi-Device Sync: Continue Reading Seamlessly Anywhere">多端同步：让阅读在任何设备上无缝续接</a></li>
-          <li><a href="/articles/ipad-mac-reading.html" data-zh="iPad 与 Mac 上的阅读：大屏带来的专注体验" data-en="Reading on iPad and Mac: Focused Experience on the Big Screen">iPad 与 Mac 上的阅读：大屏带来的专注体验</a></li>
-          <li><a href="/articles/offline-commute-reading.html" data-zh="通勤路上的离线阅读：没网也能读" data-en="Offline Reading on the Commute: Read Without a Signal">通勤路上的离线阅读：没网也能读</a></li>
-          <li><a href="/articles/icloud-sync-reading.html" data-zh="依托 iCloud 的同步：苹果生态里的顺畅体验" data-en="Sync via iCloud: A Smooth Apple-Ecosystem Experience">依托 iCloud 的同步：苹果生态里的顺畅体验</a></li>
-          <li><a href="/articles/apple-ecosystem-reading.html" data-zh="为苹果生态而生的阅读器：知了的产品理念" data-en="A Reader Built for the Apple Ecosystem: 知了&#x27;s Philosophy">为苹果生态而生的阅读器：知了的产品理念</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="对比与选择" data-en="Comparisons">对比与选择</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/zhile-vs-feedly.html" data-zh="知了 vs Feedly：中文用户该如何选择" data-en="知了 vs Feedly: How Chinese Users Should Choose">知了 vs Feedly：中文用户该如何选择</a></li>
-          <li><a href="/articles/zhile-vs-inoreader.html" data-zh="知了 vs Inoreader：功能派与体验派之争" data-en="知了 vs Inoreader: Features vs Experience">知了 vs Inoreader：功能派与体验派之争</a></li>
-          <li><a href="/articles/zhile-vs-reeder.html" data-zh="知了 vs Reeder：两款苹果阅读器的取舍" data-en="知了 vs Reeder: Two Apple Readers Compared">知了 vs Reeder：两款苹果阅读器的取舍</a></li>
-          <li><a href="/articles/free-vs-premium-rss.html" data-zh="免费还是付费：RSS 阅读器该怎么选" data-en="Free or Paid: How to Choose an RSS Reader">免费还是付费：RSS 阅读器该怎么选</a></li>
-          <li><a href="/articles/best-rss-reader-ios.html" data-zh="iOS 上最好的 RSS 阅读器：一份选择指南" data-en="The Best RSS Reader on iOS: A Selection Guide">iOS 上最好的 RSS 阅读器：一份选择指南</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="规则入门" data-en="Rules &amp; Basics">规则入门</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-tile-composition.html" data-zh="麻将牌面构成详解：万筒条与字牌" data-en="Mahjong Tiles Explained: Suits and Honor Tiles">麻将牌面构成详解：万筒条与字牌</a></li>
-          <li><a href="/articles/mahjong-seats-winds-dealer.html" data-zh="座位、庄家与风向：麻将的方向规则" data-en="Seats, Dealer and Winds: Mahjong&#x27;s Direction Rules">座位、庄家与风向：麻将的方向规则</a></li>
-          <li><a href="/articles/mahjong-draw-discard-flow.html" data-zh="摸牌、打牌与轮转：一局的基本流程" data-en="Draw, Discard, Repeat: The Basic Flow of a Hand">摸牌、打牌与轮转：一局的基本流程</a></li>
-          <li><a href="/articles/mahjong-winning-hand-basics.html" data-zh="什么是胡牌？和牌基本型全解" data-en="What Counts as a Winning Hand? The Basic Shapes">什么是胡牌？和牌基本型全解</a></li>
-          <li><a href="/articles/mahjong-concealed-vs-open.html" data-zh="门清与副露：闭门造车还是敞开手脚？" data-en="Concealed vs Open Hands: Closed Door or Calling Tiles?">门清与副露：闭门造车还是敞开手脚？</a></li>
-          <li><a href="/articles/mahjong-chow-pung-kong.html" data-zh="吃、碰、杠到底怎么区分？" data-en="Chow, Pung and Kong: What&#x27;s the Difference?">吃、碰、杠到底怎么区分？</a></li>
-          <li><a href="/articles/mahjong-kong-types.html" data-zh="杠的种类：明杠、暗杠、加杠" data-en="Kinds of Kong: Open, Concealed and Added">杠的种类：明杠、暗杠、加杠</a></li>
-          <li><a href="/articles/mahjong-tenpai-ready.html" data-zh="听牌与报听：离胡牌只差一张" data-en="Tenpai and Declaration: One Tile from Winning">听牌与报听：离胡牌只差一张</a></li>
-          <li><a href="/articles/mahjong-fan-points-basics.html" data-zh="番与点数：麻将分数的两块基石" data-en="Fan and Points: The Two Pillars of Mahjong Scoring">番与点数：麻将分数的两块基石</a></li>
-          <li><a href="/articles/mahjong-setup-dice-wall.html" data-zh="开局规则：骰子、牌墙与开门" data-en="Setup Rules: Dice, Walls and Opening the Door">开局规则：骰子、牌墙与开门</a></li>
-          <li><a href="/articles/mahjong-flower-tiles.html" data-zh="花牌怎么算？春夏秋冬与梅兰竹菊" data-en="How Flower Tiles Work: Seasons and Plants">花牌怎么算？春夏秋冬与梅兰竹菊</a></li>
-          <li><a href="/articles/mahjong-special-winning-hands.html" data-zh="特殊和牌型：七对、十三幺与更多" data-en="Special Winning Hands: Seven Pairs, Thirteen Orphans and More">特殊和牌型：七对、十三幺与更多</a></li>
-          <li><a href="/articles/mahjong-draw-game-exhaustive.html" data-zh="流局与荒牌：没人和牌时怎么算？" data-en="Draws and Exhaustive Draws: When Nobody Wins">流局与荒牌：没人和牌时怎么算？</a></li>
-          <li><a href="/articles/mahjong-settlement-payment.html" data-zh="结算与支付：自摸、点炮、流局怎么算钱" data-en="Settling Up: Self-Draw, Dealing In and Draws">结算与支付：自摸、点炮、流局怎么算钱</a></li>
-          <li><a href="/articles/mahjong-forbidden-actions.html" data-zh="犯规与禁手：这些动作会被罚" data-en="Fouls and Prohibitions: Actions That Get You Penalised">犯规与禁手：这些动作会被罚</a></li>
-          <li><a href="/articles/mahjong-turn-order-rules.html" data-zh="出牌顺序与优先级：谁先谁后？" data-en="Turn Order and Priority: Who Goes First?">出牌顺序与优先级：谁先谁后？</a></li>
-          <li><a href="/articles/mahjong-self-draw-vs-discard.html" data-zh="自摸与点炮：两种和牌方式的意义" data-en="Self-Draw vs Discard Win: What Each Means">自摸与点炮：两种和牌方式的意义</a></li>
-          <li><a href="/articles/mahjong-seven-pairs-rules.html" data-zh="七对子规则：不起眼的高效牌型" data-en="Seven Pairs: The Underrated Efficient Hand">七对子规则：不起眼的高效牌型</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="地方玩法" data-en="Regional Variants">地方玩法</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-chinese-official-rules.html" data-zh="国标麻将入门：竞技麻将的标准规则" data-en="Chinese Official Mahjong: The Competitive Standard">国标麻将入门：竞技麻将的标准规则</a></li>
-          <li><a href="/articles/mahjong-cantonese-rules.html" data-zh="广东麻将怎么玩？规则与特色" data-en="Cantonese Mahjong: Rules and Characteristics">广东麻将怎么玩？规则与特色</a></li>
-          <li><a href="/articles/mahjong-sichuan-bloody-rules.html" data-zh="四川血战到底：不封顶的疯狂玩法" data-en="Sichuan Bloody Mahjong: Play to the Bitter End">四川血战到底：不封顶的疯狂玩法</a></li>
-          <li><a href="/articles/mahjong-shanghai-rules.html" data-zh="上海麻将：清混碰的讲究" data-en="Shanghai Mahjong: The Art of Pure and Mixed Suits">上海麻将：清混碰的讲究</a></li>
-          <li><a href="/articles/mahjong-hongkong-rules.html" data-zh="香港麻将怎么玩？规则速览" data-en="Hong Kong Mahjong: A Quick Rule Overview">香港麻将怎么玩？规则速览</a></li>
-          <li><a href="/articles/mahjong-taiwanese-rules.html" data-zh="台湾麻将：16 张牌的独特玩法" data-en="Taiwanese Mahjong: The 16-Tile Game">台湾麻将：16 张牌的独特玩法</a></li>
-          <li><a href="/articles/mahjong-hubei-hongzhong-rules.html" data-zh="湖北麻将：红中赖子杠怎么玩" data-en="Hubei Mahjong: Red Dragon, Joker and Kong">湖北麻将：红中赖子杠怎么玩</a></li>
-          <li><a href="/articles/mahjong-changsha-rules.html" data-zh="长沙麻将：红中与起手的讲究" data-en="Changsha Mahjong: Red Dragons and Opening Rules">长沙麻将：红中与起手的讲究</a></li>
-          <li><a href="/articles/mahjong-riichi-rules-intro.html" data-zh="日本立直麻将入门：役种、立直与点数" data-en="Riichi Mahjong for Beginners: Yaku, Riichi and Points">日本立直麻将入门：役种、立直与点数</a></li>
-          <li><a href="/articles/mahjong-kansai-kanto-difference.html" data-zh="关东与关西麻将的打法差异" data-en="Kanto vs Kansai Mahjong: How Play Differs">关东与关西麻将的打法差异</a></li>
-          <li><a href="/articles/mahjong-american-nmjl.html" data-zh="美国麻将：NMJL 与牌型卡片玩法" data-en="American Mahjong: NMJL and the Card System">美国麻将：NMJL 与牌型卡片玩法</a></li>
-          <li><a href="/articles/mahjong-southeast-asia.html" data-zh="东南亚麻将：新马泰玩法概览" data-en="Southeast Asian Mahjong: Singapore, Malaysia and Thailand">东南亚麻将：新马泰玩法概览</a></li>
-          <li><a href="/articles/mahjong-wuhan-rules.html" data-zh="武汉麻将：口口翻与赖子的玩法" data-en="Wuhan Mahjong: Multiplier Play and Jokers">武汉麻将：口口翻与赖子的玩法</a></li>
-          <li><a href="/articles/mahjong-shenyang-rules.html" data-zh="沈阳麻将：东北玩法的节奏" data-en="Shenyang Mahjong: The Northeast Rhythm">沈阳麻将：东北玩法的节奏</a></li>
-          <li><a href="/articles/mahjong-tianjin-rules.html" data-zh="天津麻将：本地番种与打法" data-en="Tianjin Mahjong: Local Patterns and Play">天津麻将：本地番种与打法</a></li>
-          <li><a href="/articles/mahjong-japanese-riichi-variants.html" data-zh="日本麻将的地方变体：三麻与规则差异" data-en="Japanese Mahjong Variants: Sanma and Rule Differences">日本麻将的地方变体：三麻与规则差异</a></li>
-          <li><a href="/articles/mahjong-guangdong-push-rules.html" data-zh="广东推倒胡：最简快的麻将玩法之一" data-en="Cantonese Push-Down Mahjong: One of the Simplest and Fastest">广东推倒胡：最简快的麻将玩法之一</a></li>
-          <li><a href="/articles/mahjong-zhejiang-rules.html" data-zh="浙江麻将：玩法分支与特色" data-en="Zhejiang Mahjong: Branches and Characteristics">浙江麻将：玩法分支与特色</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="番种与算分" data-en="Scoring &amp; Hands">番种与算分</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-pinghu-tanyao.html" data-zh="平和与断幺九：最常见的基础番种" data-en="All-Chows and All-Simples: The Basic Patterns">平和与断幺九：最常见的基础番种</a></li>
-          <li><a href="/articles/mahjong-pure-mixed-one-suit.html" data-zh="清一色与混一色：花色集中的威力" data-en="Pure and Mixed One-Suit: The Power of Suit Focus">清一色与混一色：花色集中的威力</a></li>
-          <li><a href="/articles/mahjong-ittsu-straight.html" data-zh="一气通贯（一条龙）：1 到 9 的浪漫" data-en="Ittsu: The 1-to-9 Straight Run">一气通贯（一条龙）：1 到 9 的浪漫</a></li>
-          <li><a href="/articles/mahjong-all-triplets.html" data-zh="碰碰胡：全刻子的痛快" data-en="All-Triplets: The Satisfaction of Pure Triplets">碰碰胡：全刻子的痛快</a></li>
-          <li><a href="/articles/mahjong-seven-pairs-scores.html" data-zh="七对子与龙七对：算分与区别" data-en="Seven Pairs and Dragon Seven Pairs: Scoring and Difference">七对子与龙七对：算分与区别</a></li>
-          <li><a href="/articles/mahjong-kong-flower-win.html" data-zh="杠上开花：杠出来的额外收益" data-en="Win on the Replacement Tile: Extra Value from a Kong">杠上开花：杠出来的额外收益</a></li>
-          <li><a href="/articles/mahjong-robbing-kong.html" data-zh="抢杠和：加杠时的致命一击" data-en="Robbing the Kong: The Fatal Strikes on an Added Kong">抢杠和：加杠时的致命一击</a></li>
-          <li><a href="/articles/mahjong-last-tile-win.html" data-zh="海底捞月：最后一张牌的和牌" data-en="Winning on the Last Tile: The Final Draw">海底捞月：最后一张牌的和牌</a></li>
-          <li><a href="/articles/mahjong-daisangen.html" data-zh="大三元与小三元：箭牌的极致" data-en="Big and Small Dragons: The Pinnacle of Honor Triplets">大三元与小三元：箭牌的极致</a></li>
-          <li><a href="/articles/mahjong-daisuushi.html" data-zh="大四喜与小四喜：四风的牌型" data-en="Big and Small Winds: Hands Around the Four Winds">大四喜与小四喜：四风的牌型</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="策略技巧" data-en="Strategy &amp; Tactics">策略技巧</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-opening-hand-direction.html" data-zh="起手定方向：如何规划一手牌" data-en="Reading the Opening: How to Plan a Hand">起手定方向：如何规划一手牌</a></li>
-          <li><a href="/articles/mahjong-tile-efficiency.html" data-zh="牌效：麻将效率的核心概念" data-en="Tile Efficiency: The Core of Good Mahjong">牌效：麻将效率的核心概念</a></li>
-          <li><a href="/articles/mahjong-safe-discard-suji.html" data-zh="舍牌安全与筋牌：怎么打才不点炮" data-en="Safe Discards and Suji: How Not to Deal In">舍牌安全与筋牌：怎么打才不点炮</a></li>
-          <li><a href="/articles/mahjong-danger-tile-reading.html" data-zh="危险牌预测：读懂对手的听牌" data-en="Predicting Danger: Reading Opponents&#x27; Waits">危险牌预测：读懂对手的听牌</a></li>
-          <li><a href="/articles/mahjong-open-vs-concealed-speed.html" data-zh="副露还是门清？速度与价值的权衡" data-en="Open or Concealed? Weighing Speed Against Value">副露还是门清？速度与价值的权衡</a></li>
-          <li><a href="/articles/mahjong-reading-opponents.html" data-zh="如何读牌：从对手舍牌推断牌型" data-en="How to Read Discards: Inferring Opponents&#x27; Hands">如何读牌：从对手舍牌推断牌型</a></li>
-          <li><a href="/articles/mahjong-wait-selection.html" data-zh="听牌选择：听得多还是听得巧？" data-en="Choosing Your Wait: More Tiles or Better Position?">听牌选择：听得多还是听得巧？</a></li>
-          <li><a href="/articles/mahjong-attack-defense-judgment.html" data-zh="攻守判断：什么时候该冲，什么时候该守" data-en="Attack or Defend: When to Push and When to Fold">攻守判断：什么时候该冲，什么时候该守</a></li>
-          <li><a href="/articles/mahjong-score-situation-strategy.html" data-zh="点数状况策略：领先与落后的不同打法" data-en="Score Situations: Playing When Ahead vs Behind">点数状况策略：领先与落后的不同打法</a></li>
-          <li><a href="/articles/mahjong-common-efficiency-mistakes.html" data-zh="牌效的常见误区：你以为的快其实是慢" data-en="Common Efficiency Mistakes: Fast That&#x27;s Actually Slow">牌效的常见误区：你以为的快其实是慢</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="牌型与听牌" data-en="Hand Shapes &amp; Waits">牌型与听牌</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-multi-sided-wait.html" data-zh="多面听：听得越宽，和得越快" data-en="Multi-Sided Waits: Wider Waits Win Faster">多面听：听得越宽，和得越快</a></li>
-          <li><a href="/articles/mahjong-edge-closed-pair-wait.html" data-zh="边张、嵌张、单骑：听牌形态入门" data-en="Edge, Closed and Pair Waits: Wait Shapes 101">边张、嵌张、单骑：听牌形态入门</a></li>
-          <li><a href="/articles/mahjong-shanten-concepts.html" data-zh="几向听：判断你离胡牌还有多远" data-en="Shanten: How Far Are You from Winning?">几向听：判断你离胡牌还有多远</a></li>
-          <li><a href="/articles/mahjong-good-bad-shape.html" data-zh="好形与恶形：面子质量决定效率" data-en="Good vs Bad Shapes: Meld Quality Drives Efficiency">好形与恶形：面子质量决定效率</a></li>
-          <li><a href="/articles/mahjong-wait-tile-counting.html" data-zh="听牌张数怎么算？" data-en="How to Count Your Waiting Tiles">听牌张数怎么算？</a></li>
-          <li><a href="/articles/mahjong-flush-hand-building.html" data-zh="一色手怎么构建？花色集中的技巧" data-en="Building a Flush Hand: Tactics for Suit Focus">一色手怎么构建？花色集中的技巧</a></li>
-          <li><a href="/articles/mahjong-sequence-vs-triplet.html" data-zh="顺子还是刻子？面子构成的取舍" data-en="Run or Triplet? Choosing Your Melds">顺子还是刻子？面子构成的取舍</a></li>
-          <li><a href="/articles/mahjong-lone-tiles-floating.html" data-zh="孤张与浮牌：先扔哪张？" data-en="Lone Tiles and Floaters: What to Discard First?">孤张与浮牌：先扔哪张？</a></li>
-          <li><a href="/articles/mahjong-kokushi-musou.html" data-zh="国士无双（十三幺）：最稀有的和牌" data-en="Thirteen Orphans: The Rarest Winning Hand">国士无双（十三幺）：最稀有的和牌</a></li>
-          <li><a href="/articles/mahjong-chuuren-nine-gates.html" data-zh="九莲宝灯：清一色的极限形态" data-en="Nine Gates: The Ultimate Pure One-Suit">九莲宝灯：清一色的极限形态</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="立直麻将" data-en="Riichi Mahjong">立直麻将</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-riichi-yaku-overview.html" data-zh="立直麻将役种总览：和牌的通行证" data-en="Riichi Yaku Overview: Your Pass to Win">立直麻将役种总览：和牌的通行证</a></li>
-          <li><a href="/articles/mahjong-riichi-timing.html" data-zh="立直时机：什么时候该宣告听牌" data-en="Riichi Timing: When to Declare Ready">立直时机：什么时候该宣告听牌</a></li>
-          <li><a href="/articles/mahjong-furiten-rule.html" data-zh="振听规则：为什么对手打出的牌我不能和" data-en="Furiten: Why You Can&#x27;t Win on That Discard">振听规则：为什么对手打出的牌我不能和</a></li>
-          <li><a href="/articles/mahjong-dora-value.html" data-zh="宝牌（ドラ）：立刻提升手牌价值" data-en="Dora: Instantly Raising Hand Value">宝牌（ドラ）：立刻提升手牌价值</a></li>
-          <li><a href="/articles/mahjong-riichi-dan-points.html" data-zh="段位与点棒：日麻的等级与积分系统" data-en="Dan Ranks and Score Sticks: Riichi&#x27;s Rating System">段位与点棒：日麻的等级与积分系统</a></li>
-          <li><a href="/articles/mahjong-riichi-concealed-focus.html" data-zh="为什么日麻如此重视门清？" data-en="Why Does Riichi Value Concealment So Much?">为什么日麻如此重视门清？</a></li>
-          <li><a href="/articles/mahjong-riichi-defense-basics.html" data-zh="日麻防守基础：别人立直了怎么办" data-en="Riichi Defence Basics: What to Do When Others Declare">日麻防守基础：别人立直了怎么办</a></li>
-          <li><a href="/articles/mahjong-riichi-push-fold.html" data-zh="押与引：日麻的攻守艺术" data-en="Push and Fold: The Art of Riichi Judgement">押与引：日麻的攻守艺术</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="麻将文化" data-en="Culture &amp; History">麻将文化</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-origin-history.html" data-zh="麻将的起源与流变" data-en="The Origin and Evolution of Mahjong">麻将的起源与流变</a></li>
-          <li><a href="/articles/mahjong-wind-dragon-meaning.html" data-zh="风牌与箭牌的含义" data-en="The Meaning of Winds and Dragons">风牌与箭牌的含义</a></li>
-          <li><a href="/articles/mahjong-number-symbolism.html" data-zh="数牌背后的数字讲究" data-en="The Symbolism Behind the Number Tiles">数牌背后的数字讲究</a></li>
-          <li><a href="/articles/mahjong-introduced-to-japan.html" data-zh="麻将如何传入日本" data-en="How Mahjong Came to Japan">麻将如何传入日本</a></li>
-          <li><a href="/articles/mahjong-etiquette-taboos.html" data-zh="麻将桌上的礼仪与忌讳" data-en="Etiquette and Taboos at the Table">麻将桌上的礼仪与忌讳</a></li>
-          <li><a href="/articles/mahjong-tile-names-chinese-english.html" data-zh="麻将牌的中英文对照" data-en="Mahjong Tile Names in Chinese and English">麻将牌的中英文对照</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="AI 与麻将" data-en="AI &amp; Mahjong">AI 与麻将</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-ai-how-it-plays.html" data-zh="AI 是怎么打麻将的？" data-en="How Does an AI Actually Play Mahjong?">AI 是怎么打麻将的？</a></li>
-          <li><a href="/articles/mahjong-ai-imperfect-info.html" data-zh="不完全信息下的决策难题" data-en="The Hard Problem of Imperfect Information">不完全信息下的决策难题</a></li>
-          <li><a href="/articles/mahjong-review-with-ai.html" data-zh="用 AI 复盘，牌技进步更快" data-en="Review Games with AI to Improve Faster">用 AI 复盘，牌技进步更快</a></li>
-          <li><a href="/articles/mahjong-ai-assistant-benefits.html" data-zh="麻将 AI 助手能帮你什么" data-en="What a Mahjong AI Assistant Does for You">麻将 AI 助手能帮你什么</a></li>
-          <li><a href="/articles/mahjong-ai-vs-human-players.html" data-zh="AI 与人类，谁更会打麻将？" data-en="AI vs Humans: Who Plays Mahjong Better?">AI 与人类，谁更会打麻将？</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="竞技与赛事" data-en="Competition &amp; Play">竞技与赛事</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/mahjong-world-championship.html" data-zh="世界麻将锦标赛是什么" data-en="What Is the World Mahjong Championship?">世界麻将锦标赛是什么</a></li>
-          <li><a href="/articles/mahjong-sport-rules-competition.html" data-zh="竞技麻将的规则特点" data-en="How Competitive Mahjong Rules Differ">竞技麻将的规则特点</a></li>
-          <li><a href="/articles/mahjong-online-platforms-guide.html" data-zh="线上打麻将的平台怎么选" data-en="Choosing an Online Mahjong Platform">线上打麻将的平台怎么选</a></li>
-        </ul>
-      </section>
-      <section class="hub-group">
-        <h2 data-zh="新手指南" data-en="Beginner Guides">新手指南</h2>
-        <ul class="hub-list">
-          <li><a href="/articles/how-to-learn-mahjong-beginner-guide.html" data-zh="新手如何学打麻将：从零开始的完整路线" data-en="How to Learn Mahjong from Scratch: A Complete Roadmap">新手如何学打麻将：从零开始的完整路线</a></li>
-          <li><a href="/articles/mahjong-beginner-common-mistakes.html" data-zh="麻将新手最常见的 10 个错误" data-en="The 10 Most Common Beginner Mahjong Mistakes">麻将新手最常见的 10 个错误</a></li>
-          <li><a href="/articles/mahjong-how-many-tiles-players.html" data-zh="麻将一共多少张牌？几个人玩？" data-en="How Many Tiles Are in Mahjong? How Many Players?">麻将一共多少张牌？几个人玩？</a></li>
-          <li><a href="/articles/mahjong-basic-terms-glossary.html" data-zh="麻将术语入门：吃、碰、杠、听、胡" data-en="Mahjong Terms 101: Chow, Pung, Kong, Ready, Win">麻将术语入门：吃、碰、杠、听、胡</a></li>
-          <li><a href="/articles/mahjong-how-to-score-beginner.html" data-zh="麻将怎么算分？新手也能看懂的点数入门" data-en="How Mahjong Scoring Works: A Beginner&#x27;s Guide">麻将怎么算分？新手也能看懂的点数入门</a></li>
-          <li><a href="/articles/mahjong-three-player-rules.html" data-zh="三人麻将怎么玩？规则与新手技巧" data-en="How to Play Three-Player Mahjong: Rules and Tips">三人麻将怎么玩？规则与新手技巧</a></li>
-          <li><a href="/articles/mahjong-beginner-practice-plan.html" data-zh="麻将新手 30 天练习计划" data-en="A 30-Day Practice Plan for New Mahjong Players">麻将新手 30 天练习计划</a></li>
-          <li><a href="/articles/mahjong-app-recommendation.html" data-zh="2026 年值得一试的麻将练习 App" data-en="Mahjong Practice Apps Worth Trying in 2026">2026 年值得一试的麻将练习 App</a></li>
-          <li><a href="/articles/mahjong-brain-training.html" data-zh="打麻将会变聪明吗？关于脑力训练的真相" data-en="Does Mahjong Make You Smarter? The Truth About Brain Training">打麻将会变聪明吗？关于脑力训练的真相</a></li>
-          <li><a href="/articles/mahjong-vs-poker-difference.html" data-zh="麻将和扑克有什么区别？" data-en="Mahjong vs Poker: What&#x27;s the Difference?">麻将和扑克有什么区别？</a></li>
-          <li><a href="/articles/mahjong-first-game-walkthrough.html" data-zh="跟着走一遍：我的第一局麻将" data-en="Walkthrough: My First Game of Mahjong">跟着走一遍：我的第一局麻将</a></li>
-          <li><a href="/articles/mahjong-how-to-read-tiles-beginner.html" data-zh="新手如何看牌：一眼读懂自己的手牌" data-en="Reading Your Hand: A Beginner&#x27;s Guide to Tiles">新手如何看牌：一眼读懂自己的手牌</a></li>
-        </ul>
+      <section class="hub-app" id="mahjong">
+        <div class="hub-app-head">
+          <img class="hub-app-icon" src="/assets/img/apps/mahjong-ai/icon.jpg" alt="Mahjong AI app icon" width="40" height="40" loading="lazy">
+          <h2 class="hub-app-name" data-zh="麻将 AI" data-en="Mahjong AI">麻将 AI</h2>
+        </div>
+
+        <section class="hub-group">
+          <h3 data-zh="规则入门" data-en="Rules &amp; Basics">规则入门</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-tile-composition.html" data-zh="麻将牌面构成详解：万筒条与字牌" data-en="Mahjong Tiles Explained: Suits and Honor Tiles">麻将牌面构成详解：万筒条与字牌</a></li>
+            <li><a href="/articles/mahjong-seats-winds-dealer.html" data-zh="座位、庄家与风向：麻将的方向规则" data-en="Seats, Dealer and Winds: Mahjong&#x27;s Direction Rules">座位、庄家与风向：麻将的方向规则</a></li>
+            <li><a href="/articles/mahjong-draw-discard-flow.html" data-zh="摸牌、打牌与轮转：一局的基本流程" data-en="Draw, Discard, Repeat: The Basic Flow of a Hand">摸牌、打牌与轮转：一局的基本流程</a></li>
+            <li><a href="/articles/mahjong-winning-hand-basics.html" data-zh="什么是胡牌？和牌基本型全解" data-en="What Counts as a Winning Hand? The Basic Shapes">什么是胡牌？和牌基本型全解</a></li>
+            <li><a href="/articles/mahjong-concealed-vs-open.html" data-zh="门清与副露：闭门造车还是敞开手脚？" data-en="Concealed vs Open Hands: Closed Door or Calling Tiles?">门清与副露：闭门造车还是敞开手脚？</a></li>
+            <li><a href="/articles/mahjong-chow-pung-kong.html" data-zh="吃、碰、杠到底怎么区分？" data-en="Chow, Pung and Kong: What&#x27;s the Difference?">吃、碰、杠到底怎么区分？</a></li>
+            <li><a href="/articles/mahjong-kong-types.html" data-zh="杠的种类：明杠、暗杠、加杠" data-en="Kinds of Kong: Open, Concealed and Added">杠的种类：明杠、暗杠、加杠</a></li>
+            <li><a href="/articles/mahjong-tenpai-ready.html" data-zh="听牌与报听：离胡牌只差一张" data-en="Tenpai and Declaration: One Tile from Winning">听牌与报听：离胡牌只差一张</a></li>
+            <li><a href="/articles/mahjong-fan-points-basics.html" data-zh="番与点数：麻将分数的两块基石" data-en="Fan and Points: The Two Pillars of Mahjong Scoring">番与点数：麻将分数的两块基石</a></li>
+            <li><a href="/articles/mahjong-setup-dice-wall.html" data-zh="开局规则：骰子、牌墙与开门" data-en="Setup Rules: Dice, Walls and Opening the Door">开局规则：骰子、牌墙与开门</a></li>
+            <li><a href="/articles/mahjong-flower-tiles.html" data-zh="花牌怎么算？春夏秋冬与梅兰竹菊" data-en="How Flower Tiles Work: Seasons and Plants">花牌怎么算？春夏秋冬与梅兰竹菊</a></li>
+            <li><a href="/articles/mahjong-special-winning-hands.html" data-zh="特殊和牌型：七对、十三幺与更多" data-en="Special Winning Hands: Seven Pairs, Thirteen Orphans and More">特殊和牌型：七对、十三幺与更多</a></li>
+            <li><a href="/articles/mahjong-draw-game-exhaustive.html" data-zh="流局与荒牌：没人和牌时怎么算？" data-en="Draws and Exhaustive Draws: When Nobody Wins">流局与荒牌：没人和牌时怎么算？</a></li>
+            <li><a href="/articles/mahjong-settlement-payment.html" data-zh="结算与支付：自摸、点炮、流局怎么算钱" data-en="Settling Up: Self-Draw, Dealing In and Draws">结算与支付：自摸、点炮、流局怎么算钱</a></li>
+            <li><a href="/articles/mahjong-forbidden-actions.html" data-zh="犯规与禁手：这些动作会被罚" data-en="Fouls and Prohibitions: Actions That Get You Penalised">犯规与禁手：这些动作会被罚</a></li>
+            <li><a href="/articles/mahjong-turn-order-rules.html" data-zh="出牌顺序与优先级：谁先谁后？" data-en="Turn Order and Priority: Who Goes First?">出牌顺序与优先级：谁先谁后？</a></li>
+            <li><a href="/articles/mahjong-self-draw-vs-discard.html" data-zh="自摸与点炮：两种和牌方式的意义" data-en="Self-Draw vs Discard Win: What Each Means">自摸与点炮：两种和牌方式的意义</a></li>
+            <li><a href="/articles/mahjong-seven-pairs-rules.html" data-zh="七对子规则：不起眼的高效牌型" data-en="Seven Pairs: The Underrated Efficient Hand">七对子规则：不起眼的高效牌型</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="地方玩法" data-en="Regional Variants">地方玩法</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-chinese-official-rules.html" data-zh="国标麻将入门：竞技麻将的标准规则" data-en="Chinese Official Mahjong: The Competitive Standard">国标麻将入门：竞技麻将的标准规则</a></li>
+            <li><a href="/articles/mahjong-cantonese-rules.html" data-zh="广东麻将怎么玩？规则与特色" data-en="Cantonese Mahjong: Rules and Characteristics">广东麻将怎么玩？规则与特色</a></li>
+            <li><a href="/articles/mahjong-sichuan-bloody-rules.html" data-zh="四川血战到底：不封顶的疯狂玩法" data-en="Sichuan Bloody Mahjong: Play to the Bitter End">四川血战到底：不封顶的疯狂玩法</a></li>
+            <li><a href="/articles/mahjong-shanghai-rules.html" data-zh="上海麻将：清混碰的讲究" data-en="Shanghai Mahjong: The Art of Pure and Mixed Suits">上海麻将：清混碰的讲究</a></li>
+            <li><a href="/articles/mahjong-hongkong-rules.html" data-zh="香港麻将怎么玩？规则速览" data-en="Hong Kong Mahjong: A Quick Rule Overview">香港麻将怎么玩？规则速览</a></li>
+            <li><a href="/articles/mahjong-taiwanese-rules.html" data-zh="台湾麻将：16 张牌的独特玩法" data-en="Taiwanese Mahjong: The 16-Tile Game">台湾麻将：16 张牌的独特玩法</a></li>
+            <li><a href="/articles/mahjong-hubei-hongzhong-rules.html" data-zh="湖北麻将：红中赖子杠怎么玩" data-en="Hubei Mahjong: Red Dragon, Joker and Kong">湖北麻将：红中赖子杠怎么玩</a></li>
+            <li><a href="/articles/mahjong-changsha-rules.html" data-zh="长沙麻将：红中与起手的讲究" data-en="Changsha Mahjong: Red Dragons and Opening Rules">长沙麻将：红中与起手的讲究</a></li>
+            <li><a href="/articles/mahjong-riichi-rules-intro.html" data-zh="日本立直麻将入门：役种、立直与点数" data-en="Riichi Mahjong for Beginners: Yaku, Riichi and Points">日本立直麻将入门：役种、立直与点数</a></li>
+            <li><a href="/articles/mahjong-kansai-kanto-difference.html" data-zh="关东与关西麻将的打法差异" data-en="Kanto vs Kansai Mahjong: How Play Differs">关东与关西麻将的打法差异</a></li>
+            <li><a href="/articles/mahjong-american-nmjl.html" data-zh="美国麻将：NMJL 与牌型卡片玩法" data-en="American Mahjong: NMJL and the Card System">美国麻将：NMJL 与牌型卡片玩法</a></li>
+            <li><a href="/articles/mahjong-southeast-asia.html" data-zh="东南亚麻将：新马泰玩法概览" data-en="Southeast Asian Mahjong: Singapore, Malaysia and Thailand">东南亚麻将：新马泰玩法概览</a></li>
+            <li><a href="/articles/mahjong-wuhan-rules.html" data-zh="武汉麻将：口口翻与赖子的玩法" data-en="Wuhan Mahjong: Multiplier Play and Jokers">武汉麻将：口口翻与赖子的玩法</a></li>
+            <li><a href="/articles/mahjong-shenyang-rules.html" data-zh="沈阳麻将：东北玩法的节奏" data-en="Shenyang Mahjong: The Northeast Rhythm">沈阳麻将：东北玩法的节奏</a></li>
+            <li><a href="/articles/mahjong-tianjin-rules.html" data-zh="天津麻将：本地番种与打法" data-en="Tianjin Mahjong: Local Patterns and Play">天津麻将：本地番种与打法</a></li>
+            <li><a href="/articles/mahjong-japanese-riichi-variants.html" data-zh="日本麻将的地方变体：三麻与规则差异" data-en="Japanese Mahjong Variants: Sanma and Rule Differences">日本麻将的地方变体：三麻与规则差异</a></li>
+            <li><a href="/articles/mahjong-guangdong-push-rules.html" data-zh="广东推倒胡：最简快的麻将玩法之一" data-en="Cantonese Push-Down Mahjong: One of the Simplest and Fastest">广东推倒胡：最简快的麻将玩法之一</a></li>
+            <li><a href="/articles/mahjong-zhejiang-rules.html" data-zh="浙江麻将：玩法分支与特色" data-en="Zhejiang Mahjong: Branches and Characteristics">浙江麻将：玩法分支与特色</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="番种与算分" data-en="Scoring &amp; Hands">番种与算分</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-pinghu-tanyao.html" data-zh="平和与断幺九：最常见的基础番种" data-en="All-Chows and All-Simples: The Basic Patterns">平和与断幺九：最常见的基础番种</a></li>
+            <li><a href="/articles/mahjong-pure-mixed-one-suit.html" data-zh="清一色与混一色：花色集中的威力" data-en="Pure and Mixed One-Suit: The Power of Suit Focus">清一色与混一色：花色集中的威力</a></li>
+            <li><a href="/articles/mahjong-ittsu-straight.html" data-zh="一气通贯（一条龙）：1 到 9 的浪漫" data-en="Ittsu: The 1-to-9 Straight Run">一气通贯（一条龙）：1 到 9 的浪漫</a></li>
+            <li><a href="/articles/mahjong-all-triplets.html" data-zh="碰碰胡：全刻子的痛快" data-en="All-Triplets: The Satisfaction of Pure Triplets">碰碰胡：全刻子的痛快</a></li>
+            <li><a href="/articles/mahjong-seven-pairs-scores.html" data-zh="七对子与龙七对：算分与区别" data-en="Seven Pairs and Dragon Seven Pairs: Scoring and Difference">七对子与龙七对：算分与区别</a></li>
+            <li><a href="/articles/mahjong-kong-flower-win.html" data-zh="杠上开花：杠出来的额外收益" data-en="Win on the Replacement Tile: Extra Value from a Kong">杠上开花：杠出来的额外收益</a></li>
+            <li><a href="/articles/mahjong-robbing-kong.html" data-zh="抢杠和：加杠时的致命一击" data-en="Robbing the Kong: The Fatal Strikes on an Added Kong">抢杠和：加杠时的致命一击</a></li>
+            <li><a href="/articles/mahjong-last-tile-win.html" data-zh="海底捞月：最后一张牌的和牌" data-en="Winning on the Last Tile: The Final Draw">海底捞月：最后一张牌的和牌</a></li>
+            <li><a href="/articles/mahjong-daisangen.html" data-zh="大三元与小三元：箭牌的极致" data-en="Big and Small Dragons: The Pinnacle of Honor Triplets">大三元与小三元：箭牌的极致</a></li>
+            <li><a href="/articles/mahjong-daisuushi.html" data-zh="大四喜与小四喜：四风的牌型" data-en="Big and Small Winds: Hands Around the Four Winds">大四喜与小四喜：四风的牌型</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="策略技巧" data-en="Strategy &amp; Tactics">策略技巧</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-opening-hand-direction.html" data-zh="起手定方向：如何规划一手牌" data-en="Reading the Opening: How to Plan a Hand">起手定方向：如何规划一手牌</a></li>
+            <li><a href="/articles/mahjong-tile-efficiency.html" data-zh="牌效：麻将效率的核心概念" data-en="Tile Efficiency: The Core of Good Mahjong">牌效：麻将效率的核心概念</a></li>
+            <li><a href="/articles/mahjong-safe-discard-suji.html" data-zh="舍牌安全与筋牌：怎么打才不点炮" data-en="Safe Discards and Suji: How Not to Deal In">舍牌安全与筋牌：怎么打才不点炮</a></li>
+            <li><a href="/articles/mahjong-danger-tile-reading.html" data-zh="危险牌预测：读懂对手的听牌" data-en="Predicting Danger: Reading Opponents&#x27; Waits">危险牌预测：读懂对手的听牌</a></li>
+            <li><a href="/articles/mahjong-open-vs-concealed-speed.html" data-zh="副露还是门清？速度与价值的权衡" data-en="Open or Concealed? Weighing Speed Against Value">副露还是门清？速度与价值的权衡</a></li>
+            <li><a href="/articles/mahjong-reading-opponents.html" data-zh="如何读牌：从对手舍牌推断牌型" data-en="How to Read Discards: Inferring Opponents&#x27; Hands">如何读牌：从对手舍牌推断牌型</a></li>
+            <li><a href="/articles/mahjong-wait-selection.html" data-zh="听牌选择：听得多还是听得巧？" data-en="Choosing Your Wait: More Tiles or Better Position?">听牌选择：听得多还是听得巧？</a></li>
+            <li><a href="/articles/mahjong-attack-defense-judgment.html" data-zh="攻守判断：什么时候该冲，什么时候该守" data-en="Attack or Defend: When to Push and When to Fold">攻守判断：什么时候该冲，什么时候该守</a></li>
+            <li><a href="/articles/mahjong-score-situation-strategy.html" data-zh="点数状况策略：领先与落后的不同打法" data-en="Score Situations: Playing When Ahead vs Behind">点数状况策略：领先与落后的不同打法</a></li>
+            <li><a href="/articles/mahjong-common-efficiency-mistakes.html" data-zh="牌效的常见误区：你以为的快其实是慢" data-en="Common Efficiency Mistakes: Fast That&#x27;s Actually Slow">牌效的常见误区：你以为的快其实是慢</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="牌型与听牌" data-en="Hand Shapes &amp; Waits">牌型与听牌</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-multi-sided-wait.html" data-zh="多面听：听得越宽，和得越快" data-en="Multi-Sided Waits: Wider Waits Win Faster">多面听：听得越宽，和得越快</a></li>
+            <li><a href="/articles/mahjong-edge-closed-pair-wait.html" data-zh="边张、嵌张、单骑：听牌形态入门" data-en="Edge, Closed and Pair Waits: Wait Shapes 101">边张、嵌张、单骑：听牌形态入门</a></li>
+            <li><a href="/articles/mahjong-shanten-concepts.html" data-zh="几向听：判断你离胡牌还有多远" data-en="Shanten: How Far Are You from Winning?">几向听：判断你离胡牌还有多远</a></li>
+            <li><a href="/articles/mahjong-good-bad-shape.html" data-zh="好形与恶形：面子质量决定效率" data-en="Good vs Bad Shapes: Meld Quality Drives Efficiency">好形与恶形：面子质量决定效率</a></li>
+            <li><a href="/articles/mahjong-wait-tile-counting.html" data-zh="听牌张数怎么算？" data-en="How to Count Your Waiting Tiles">听牌张数怎么算？</a></li>
+            <li><a href="/articles/mahjong-flush-hand-building.html" data-zh="一色手怎么构建？花色集中的技巧" data-en="Building a Flush Hand: Tactics for Suit Focus">一色手怎么构建？花色集中的技巧</a></li>
+            <li><a href="/articles/mahjong-sequence-vs-triplet.html" data-zh="顺子还是刻子？面子构成的取舍" data-en="Run or Triplet? Choosing Your Melds">顺子还是刻子？面子构成的取舍</a></li>
+            <li><a href="/articles/mahjong-lone-tiles-floating.html" data-zh="孤张与浮牌：先扔哪张？" data-en="Lone Tiles and Floaters: What to Discard First?">孤张与浮牌：先扔哪张？</a></li>
+            <li><a href="/articles/mahjong-kokushi-musou.html" data-zh="国士无双（十三幺）：最稀有的和牌" data-en="Thirteen Orphans: The Rarest Winning Hand">国士无双（十三幺）：最稀有的和牌</a></li>
+            <li><a href="/articles/mahjong-chuuren-nine-gates.html" data-zh="九莲宝灯：清一色的极限形态" data-en="Nine Gates: The Ultimate Pure One-Suit">九莲宝灯：清一色的极限形态</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="立直麻将" data-en="Riichi Mahjong">立直麻将</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-riichi-yaku-overview.html" data-zh="立直麻将役种总览：和牌的通行证" data-en="Riichi Yaku Overview: Your Pass to Win">立直麻将役种总览：和牌的通行证</a></li>
+            <li><a href="/articles/mahjong-riichi-timing.html" data-zh="立直时机：什么时候该宣告听牌" data-en="Riichi Timing: When to Declare Ready">立直时机：什么时候该宣告听牌</a></li>
+            <li><a href="/articles/mahjong-furiten-rule.html" data-zh="振听规则：为什么对手打出的牌我不能和" data-en="Furiten: Why You Can&#x27;t Win on That Discard">振听规则：为什么对手打出的牌我不能和</a></li>
+            <li><a href="/articles/mahjong-dora-value.html" data-zh="宝牌（ドラ）：立刻提升手牌价值" data-en="Dora: Instantly Raising Hand Value">宝牌（ドラ）：立刻提升手牌价值</a></li>
+            <li><a href="/articles/mahjong-riichi-dan-points.html" data-zh="段位与点棒：日麻的等级与积分系统" data-en="Dan Ranks and Score Sticks: Riichi&#x27;s Rating System">段位与点棒：日麻的等级与积分系统</a></li>
+            <li><a href="/articles/mahjong-riichi-concealed-focus.html" data-zh="为什么日麻如此重视门清？" data-en="Why Does Riichi Value Concealment So Much?">为什么日麻如此重视门清？</a></li>
+            <li><a href="/articles/mahjong-riichi-defense-basics.html" data-zh="日麻防守基础：别人立直了怎么办" data-en="Riichi Defence Basics: What to Do When Others Declare">日麻防守基础：别人立直了怎么办</a></li>
+            <li><a href="/articles/mahjong-riichi-push-fold.html" data-zh="押与引：日麻的攻守艺术" data-en="Push and Fold: The Art of Riichi Judgement">押与引：日麻的攻守艺术</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="麻将文化" data-en="Culture &amp; History">麻将文化</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-origin-history.html" data-zh="麻将的起源与流变" data-en="The Origin and Evolution of Mahjong">麻将的起源与流变</a></li>
+            <li><a href="/articles/mahjong-wind-dragon-meaning.html" data-zh="风牌与箭牌的含义" data-en="The Meaning of Winds and Dragons">风牌与箭牌的含义</a></li>
+            <li><a href="/articles/mahjong-number-symbolism.html" data-zh="数牌背后的数字讲究" data-en="The Symbolism Behind the Number Tiles">数牌背后的数字讲究</a></li>
+            <li><a href="/articles/mahjong-introduced-to-japan.html" data-zh="麻将如何传入日本" data-en="How Mahjong Came to Japan">麻将如何传入日本</a></li>
+            <li><a href="/articles/mahjong-etiquette-taboos.html" data-zh="麻将桌上的礼仪与忌讳" data-en="Etiquette and Taboos at the Table">麻将桌上的礼仪与忌讳</a></li>
+            <li><a href="/articles/mahjong-tile-names-chinese-english.html" data-zh="麻将牌的中英文对照" data-en="Mahjong Tile Names in Chinese and English">麻将牌的中英文对照</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="AI 与麻将" data-en="AI &amp; Mahjong">AI 与麻将</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-ai-how-it-plays.html" data-zh="AI 是怎么打麻将的？" data-en="How Does an AI Actually Play Mahjong?">AI 是怎么打麻将的？</a></li>
+            <li><a href="/articles/mahjong-ai-imperfect-info.html" data-zh="不完全信息下的决策难题" data-en="The Hard Problem of Imperfect Information">不完全信息下的决策难题</a></li>
+            <li><a href="/articles/mahjong-review-with-ai.html" data-zh="用 AI 复盘，牌技进步更快" data-en="Review Games with AI to Improve Faster">用 AI 复盘，牌技进步更快</a></li>
+            <li><a href="/articles/mahjong-ai-assistant-benefits.html" data-zh="麻将 AI 助手能帮你什么" data-en="What a Mahjong AI Assistant Does for You">麻将 AI 助手能帮你什么</a></li>
+            <li><a href="/articles/mahjong-ai-vs-human-players.html" data-zh="AI 与人类，谁更会打麻将？" data-en="AI vs Humans: Who Plays Mahjong Better?">AI 与人类，谁更会打麻将？</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="竞技与赛事" data-en="Competition &amp; Play">竞技与赛事</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/mahjong-world-championship.html" data-zh="世界麻将锦标赛是什么" data-en="What Is the World Mahjong Championship?">世界麻将锦标赛是什么</a></li>
+            <li><a href="/articles/mahjong-sport-rules-competition.html" data-zh="竞技麻将的规则特点" data-en="How Competitive Mahjong Rules Differ">竞技麻将的规则特点</a></li>
+            <li><a href="/articles/mahjong-online-platforms-guide.html" data-zh="线上打麻将的平台怎么选" data-en="Choosing an Online Mahjong Platform">线上打麻将的平台怎么选</a></li>
+          </ul>
+        </section>
+        <section class="hub-group">
+          <h3 data-zh="新手指南" data-en="Beginner Guides">新手指南</h3>
+          <ul class="hub-list">
+            <li><a href="/articles/how-to-learn-mahjong-beginner-guide.html" data-zh="新手如何学打麻将：从零开始的完整路线" data-en="How to Learn Mahjong from Scratch: A Complete Roadmap">新手如何学打麻将：从零开始的完整路线</a></li>
+            <li><a href="/articles/mahjong-beginner-common-mistakes.html" data-zh="麻将新手最常见的 10 个错误" data-en="The 10 Most Common Beginner Mahjong Mistakes">麻将新手最常见的 10 个错误</a></li>
+            <li><a href="/articles/mahjong-how-many-tiles-players.html" data-zh="麻将一共多少张牌？几个人玩？" data-en="How Many Tiles Are in Mahjong? How Many Players?">麻将一共多少张牌？几个人玩？</a></li>
+            <li><a href="/articles/mahjong-basic-terms-glossary.html" data-zh="麻将术语入门：吃、碰、杠、听、胡" data-en="Mahjong Terms 101: Chow, Pung, Kong, Ready, Win">麻将术语入门：吃、碰、杠、听、胡</a></li>
+            <li><a href="/articles/mahjong-how-to-score-beginner.html" data-zh="麻将怎么算分？新手也能看懂的点数入门" data-en="How Mahjong Scoring Works: A Beginner&#x27;s Guide">麻将怎么算分？新手也能看懂的点数入门</a></li>
+            <li><a href="/articles/mahjong-three-player-rules.html" data-zh="三人麻将怎么玩？规则与新手技巧" data-en="How to Play Three-Player Mahjong: Rules and Tips">三人麻将怎么玩？规则与新手技巧</a></li>
+            <li><a href="/articles/mahjong-beginner-practice-plan.html" data-zh="麻将新手 30 天练习计划" data-en="A 30-Day Practice Plan for New Mahjong Players">麻将新手 30 天练习计划</a></li>
+            <li><a href="/articles/mahjong-app-recommendation.html" data-zh="2026 年值得一试的麻将练习 App" data-en="Mahjong Practice Apps Worth Trying in 2026">2026 年值得一试的麻将练习 App</a></li>
+            <li><a href="/articles/mahjong-brain-training.html" data-zh="打麻将会变聪明吗？关于脑力训练的真相" data-en="Does Mahjong Make You Smarter? The Truth About Brain Training">打麻将会变聪明吗？关于脑力训练的真相</a></li>
+            <li><a href="/articles/mahjong-vs-poker-difference.html" data-zh="麻将和扑克有什么区别？" data-en="Mahjong vs Poker: What&#x27;s the Difference?">麻将和扑克有什么区别？</a></li>
+            <li><a href="/articles/mahjong-first-game-walkthrough.html" data-zh="跟着走一遍：我的第一局麻将" data-en="Walkthrough: My First Game of Mahjong">跟着走一遍：我的第一局麻将</a></li>
+            <li><a href="/articles/mahjong-how-to-read-tiles-beginner.html" data-zh="新手如何看牌：一眼读懂自己的手牌" data-en="Reading Your Hand: A Beginner&#x27;s Guide to Tiles">新手如何看牌：一眼读懂自己的手牌</a></li>
+          </ul>
+        </section>
       </section>
 </main>
 <footer class="site-footer">
@@ -361,9 +520,9 @@
     <nav class="footer-nav" aria-label="页脚导航">
       <a href="/" data-zh="首页" data-en="Home">首页</a>
       <a href="/articles/" data-zh="文章" data-en="Articles">文章</a>
+      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
       <a href="/apps/rss-reader.html" data-zh="知了" data-en="知了 RSS">知了</a>
       <a href="/apps/mahjong-ai.html" data-zh="Mahjong AI" data-en="Mahjong AI">Mahjong AI</a>
-      <a href="/apps/noteit.html" data-zh="Noteit" data-en="Noteit">Noteit</a>
     </nav>
     <p class="footer-legal">
       <span data-zh="© 2026 oBlank. 保留所有权利。" data-en="© 2026 Yuhao Deng. All rights reserved.">© 2026 oBlank. 保留所有权利。</span>

@@ -173,23 +173,6 @@ PAGE_STYLE = """<style>
   </style>"""
 
 
-HUB_STYLE = """<style>
-    .hub-hero { padding-block: var(--sp-16) var(--sp-10); background: linear-gradient(160deg, color-mix(in srgb, #FF9F0A 8%, var(--surface)) 0%, var(--surface) 100%); }
-    .hub-hero-inner { max-width: 760px; }
-    .hub-eyebrow { font-size: var(--size-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #FF9F0A; margin-bottom: var(--sp-4); }
-    .hub-title { font-size: clamp(var(--size-2xl), 4vw, var(--size-4xl)); margin-bottom: var(--sp-6); }
-    .hub-sub { font-size: var(--size-md); color: var(--text-secondary); max-width: 58ch; }
-    .hub-wrap { max-width: 820px; margin-inline: auto; padding-block: var(--sp-12); }
-    .hub-group { margin-bottom: var(--sp-10); }
-    .hub-group h2 { font-size: var(--size-xl); margin-bottom: var(--sp-4); }
-    .hub-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2) var(--sp-6); }
-    .hub-list li { padding: var(--sp-2) 0; border-bottom: 1px solid var(--border-subtle); }
-    .hub-list a { color: var(--text-secondary); font-size: var(--size-sm); }
-    .hub-list a:hover { color: var(--blue); }
-    @media (max-width: 640px) { .hub-list { grid-template-columns: 1fr; } }
-  </style>"""
-
-
 def attr(text: str) -> str:
     """Escape text for use inside an HTML attribute."""
     return html.escape(text, quote=True)
@@ -565,133 +548,6 @@ def render_article(a: dict, lang: str) -> str:
 """
 
 
-def render_hub(lang: str) -> str:
-    zh_url = f"{SITE}/articles/"
-    en_url = f"{SITE}/en/articles/"
-    url = zh_url if lang == "zh" else en_url
-    link_prefix = "/articles/" if lang == "zh" else "/en/articles/"
-    n = len(ALL_ARTICLES)
-
-    by_cat: dict[str, list[dict]] = {}
-    for a in ALL_ARTICLES:
-        by_cat.setdefault(a["cat"], []).append(a)
-
-    blocks = []
-    for key, (label_zh, label_en) in CATEGORIES.items():
-        items = by_cat.get(key)
-        if not items:
-            continue
-        links = "".join(
-            f'\n          <li><a href="{link_prefix}{a["slug"]}.html" '
-            f'{bi_attr(a["title"][0], a["title"][1], lang)}>'
-            f'{bi_text(a["title"][0], a["title"][1], lang)}</a></li>'
-            for a in items
-        )
-        blocks.append(
-            f"""
-      <section class="hub-group">
-        <h2 {bi_attr(label_zh, label_en, lang)}>{bi_text(label_zh, label_en, lang)}</h2>
-        <ul class="hub-list">{links}
-        </ul>
-      </section>"""
-        )
-
-    ld_name = "麻将文章 · Mahjong Articles" if lang == "zh" else "Mahjong Articles Hub"
-    ld = {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": ld_name,
-        "url": url,
-        "inLanguage": "zh-Hans" if lang == "zh" else "en",
-        "author": {"@type": "Person", "name": "Yuhao Deng", "alternateName": "oBlank", "url": f"{SITE}/"},
-        "publisher": {"@type": "Organization", "name": "Too Apps", "url": f"{SITE}/"},
-    }
-
-    if lang == "zh":
-        html_attr, oglocale, oglocale_alt = 'lang="zh-Hans" data-lang="zh"', "zh_CN", "en_US"
-        doc_title = "麻将文章总览 | Mahjong Articles Hub"
-        meta_desc = (f"{n}+ 篇麻将规则、玩法、番种、策略与 AI 教学文章，中英双语。升级你的麻将技术。"
-                     "| 100+ bilingual articles on mahjong rules, variants, scoring, strategy and AI coaching.")
-        og_desc = "100+ 篇中英双语麻将文章：规则、玩法、番种、策略与 AI 教学。"
-        tw_title = "Mahjong Articles Hub"
-        tw_desc = "100+ bilingual articles on mahjong rules, variants, scoring and strategy."
-        rss_link = '  <link rel="alternate" type="application/rss+xml" title="麻将文章 · Mahjong Articles" href="/feed.xml">\n'
-        breadcrumb = """  <nav class="breadcrumb" aria-label="面包屑导航">
-    <a href="/" data-zh="首页" data-en="Home">首页</a>
-    <span class="breadcrumb-sep" aria-hidden="true">/</span>
-    <span aria-current="page" data-zh="麻将文章" data-en="Mahjong Articles">麻将文章</span>
-  </nav>"""
-    else:
-        html_attr, oglocale, oglocale_alt = 'lang="en" data-lang="en"', "en_US", "zh_CN"
-        doc_title = "Mahjong Articles Hub | Too Apps"
-        meta_desc = (f"{n}+ bilingual articles on mahjong rules, variants, scoring, strategy and AI coaching. "
-                     "Level up your mahjong game.")
-        og_desc = meta_desc
-        tw_title = "Mahjong Articles Hub"
-        tw_desc = meta_desc
-        rss_link = ""
-        breadcrumb = """  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="/en/">Home</a>
-    <span class="breadcrumb-sep" aria-hidden="true">/</span>
-    <span aria-current="page">Mahjong Articles</span>
-  </nav>"""
-
-    body = "".join(blocks)
-    return f"""<!DOCTYPE html>
-<html {html_attr}>
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{html.escape(doc_title)}</title>
-  <meta name="description" content="{attr(meta_desc)}">
-  <meta name="author" content="Yuhao Deng · oBlank">
-  <link rel="canonical" href="{url}">
-{hreflang_block(zh_url, en_url)}{rss_link}
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="{url}">
-  <meta property="og:title" content="{attr(doc_title)}">
-  <meta property="og:description" content="{attr(og_desc)}">
-  <meta property="og:image" content="{OG_IMAGE}">
-  <meta property="og:locale" content="{oglocale}">
-  <meta property="og:locale:alternate" content="{oglocale_alt}">
-  <meta property="og:site_name" content="Too Apps">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{attr(tw_title)}">
-  <meta name="twitter:description" content="{attr(tw_desc)}">
-  <meta name="twitter:image" content="{OG_IMAGE}">
-  <meta name="theme-color" content="#FF9F0A">
-  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
-  <script type="application/ld+json">
-  {json.dumps(ld, ensure_ascii=False, indent=2)}
-  </script>
-  <link rel="stylesheet" href="/assets/css/site.css">
-  {HUB_STYLE}
-</head>
-<body>
-{header_nav(lang, zh_url)}
-<div class="container">
-{breadcrumb}
-</div>
-<section class="hub-hero">
-  <div class="container hub-hero-inner">
-    <p class="hub-eyebrow" {bi_attr("麻将 · 规则 · 策略 · AI", "Mahjong · Rules · Strategy · AI", lang)}>{bi_text("麻将 · 规则 · 策略 · AI", "Mahjong · Rules · Strategy · AI", lang)}</p>
-    <h1 class="hub-title" {bi_attr("麻将文章总览", "Mahjong Articles Hub", lang)}>{bi_text("麻将文章总览", "Mahjong Articles Hub", lang)}</h1>
-    <p class="hub-sub" {bi_attr(f"从入门规则到地方玩法、番种算法与进阶策略，共 {n} 篇中英双语文章，帮你系统提升麻将技术。", f"From beginner rules to regional variants, scoring, and advanced strategy — {n} bilingual articles to level up your game.", lang)}>
-      {bi_text(f"从入门规则到地方玩法、番种算法与进阶策略，共 {n} 篇中英双语文章，帮你系统提升麻将技术。", f"From beginner rules to regional variants, scoring, and advanced strategy — {n} bilingual articles to level up your game.", lang)}
-    </p>
-    {app_callout(APP["cta_top_zh"], APP["cta_top_en"], "免费下载", "Free Download", lang)}
-  </div>
-</section>
-<main class="container hub-wrap">
-{body}
-</main>
-{footer(lang, zh_url)}
-<script src="/assets/js/site.js"></script>
-</body>
-</html>
-"""
-
-
 # ── Sitemap ───────────────────────────────────────────────────────────────
 # Every page that has an English twin is listed twice (zh + en) and both
 # entries carry reciprocal hreflang links, which is what tells Google the two
@@ -719,79 +575,6 @@ SOLO_URLS = [
 ]
 
 
-def write_sitemap() -> None:
-    def url_entry(loc: str, lastmod: str, freq: str, priority: str, pair=None) -> list[str]:
-        out = [
-            "  <url>",
-            f"    <loc>{loc}</loc>",
-            f"    <lastmod>{lastmod}</lastmod>",
-            f"    <changefreq>{freq}</changefreq>",
-            f"    <priority>{priority}</priority>",
-        ]
-        if pair:
-            zh, en = pair
-            out.append(f'    <xhtml:link rel="alternate" hreflang="zh-Hans" href="{zh}"/>')
-            out.append(f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
-            out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{zh}"/>')
-        out.append("  </url>")
-        out.append("")
-        return out
-
-    pairs = list(PAGE_PAIRS)
-    for a in ALL_ARTICLES:
-        zh_path = f"/articles/{a['slug']}.html"
-        pairs.append((zh_path, f"/en{zh_path}", PUBLISHED, "0.6", "monthly"))
-
-    parts = [
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-        '        xmlns:xhtml="http://www.w3.org/1999/xhtml">',
-        "",
-    ]
-    for zh_path, en_path, lastmod, priority, freq in pairs:
-        zh_url, en_url = SITE + zh_path, SITE + en_path
-        parts += url_entry(zh_url, lastmod, freq, priority, pair=(zh_url, en_url))
-        parts += url_entry(en_url, lastmod, freq, priority, pair=(zh_url, en_url))
-    for path, lastmod, priority, freq in SOLO_URLS:
-        parts += url_entry(SITE + path, lastmod, freq, priority)
-    parts.append("</urlset>")
-    parts.append("")
-    SITEMAP.write_text("\n".join(parts), encoding="utf-8")
-
-
-def write_feed() -> None:
-    """Emit an RSS 2.0 feed for the article set (discovery + aggregators)."""
-    pub = "Sat, 15 Nov 2026 00:00:00 +0800"
-    items = []
-    for a in ALL_ARTICLES:
-        link = f"{SITE}/articles/{a['slug']}.html"
-        desc = f"{a['summary'][0]} — {a['summary'][1]}"
-        items.append(
-            "    <item>\n"
-            f"      <title>{html.escape(a['title'][0])}</title>\n"
-            f"      <link>{link}</link>\n"
-            f'      <guid isPermaLink="true">{link}</guid>\n'
-            f"      <description>{html.escape(desc)}</description>\n"
-            f"      <pubDate>{pub}</pubDate>\n"
-            "    </item>"
-        )
-    feed = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
-        "  <channel>\n"
-        "    <title>麻将文章 · Mahjong Articles — Too Apps</title>\n"
-        f"    <link>{SITE}/articles/</link>\n"
-        "    <description>中英双语麻将文章：规则、地方玩法、番种算分、策略技巧与 AI 教学。"
-        "Bilingual mahjong articles on rules, variants, scoring, strategy and AI.</description>\n"
-        "    <language>zh-cn</language>\n"
-        f'    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
-        f"    <lastBuildDate>{pub}</lastBuildDate>\n"
-        + "\n".join(items)
-        + "\n  </channel>\n</rss>\n"
-    )
-    FEED.write_text(feed, encoding="utf-8")
-
-
 def main() -> None:
     ARTICLES_DIR.mkdir(exist_ok=True)
     EN_ARTICLES_DIR.mkdir(parents=True, exist_ok=True)
@@ -806,12 +589,13 @@ def main() -> None:
         (ARTICLES_DIR / f"{slug}.html").write_text(render_article(a, "zh"), encoding="utf-8")
         (EN_ARTICLES_DIR / f"{slug}.html").write_text(render_article(a, "en"), encoding="utf-8")
 
-    (ARTICLES_DIR / "index.html").write_text(render_hub("zh"), encoding="utf-8")
-    (EN_ARTICLES_DIR / "index.html").write_text(render_hub("en"), encoding="utf-8")
-    write_sitemap()
-    write_feed()
+    # The combined hub + sitemap + feed span every article set, so they are
+    # owned by site_build and rebuilt from all sets here.
+    import site_build
 
-    print(f"generated {len(ALL_ARTICLES)} articles x2 languages + hubs + sitemap + feed")
+    site_build.write_all()
+
+    print(f"generated {len(ALL_ARTICLES)} mahjong articles x2 languages + shared hub/sitemap/feed")
 
 
 if __name__ == "__main__":
